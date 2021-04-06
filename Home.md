@@ -37,6 +37,7 @@ Företaget Sensative har en plattform Yggio som är till för internet of things
 
 Baskrav:
 1: Integration med Twitter via Yggio´s API.
+2: Att automatiskt kunna Twittra ut IoT data.
 
 
 ## Länkar
