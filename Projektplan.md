@@ -38,3 +38,12 @@ Gruppen använder Slack som diskussionsplattform och planerar arbetet i GitHub P
 ## Projektorganisation
 
 ## Ansvarsfördelning
+Projektet har en projektledare, testansvarig, kund/kravansvarig och en tekniskt ansvarig.
+
+**Projektledare:** Adam Karlsten
+
+**Testansvarig:** Johannes Segerlund
+
+**Kund/kravansvarig:** Lisa Veltman Hellinger
+
+**Tekniskt ansvarig:** Filippa Jakobsson
