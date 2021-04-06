@@ -1,31 +1,31 @@
 Johannes Segerlund:
- | Datum | tid | Arbetsuppgift   |   
-|---|---|---|
-| 30/3  | 15-18  |  Studerat API |   
-| 4/4   | 12-15  |  Studerat |   
-|   |   |   |   
+ | Vecka | Uppskattad tid | Arbetsuppgift   | Faktisk tid | Total tid |   
+|---|---|---|---|---|
+| 13  | 2h |  Studerat API | 4h | 4h |  
+| 13   | 3h |  Studerat |  4h | 8h  |     
+
 
 Filippa Jakobsson:
- | Datum | tid | Arbetsuppgift   |   
-|---|---|---|
-| 31/3 | 09.00-15.00  |  Utforska Yggio, testa API:et  |   
-| 4/6  | 09.00-15.00  | Arbeta med projektplan och teknisk specifikation  |   
-|   |   |   |  
+ | Vecka | Uppskattad tid | Arbetsuppgift   | Faktisk tid | Total tid |   
+|---|---|---|---|---|
+| 13  | 4h |  Utforska Yggio, testa API:et | 6h | 6h |  
+| 13   |  5h |  Arbeta med projektplan och teknisk specifikation|  6h | 12h  | 
 
 Lisa Veltman:
- | Datum | tid | Arbetsuppgift   |   
-|---|---|---|
-| 1/4   |  12.00-16.00 | Tidplan, risklista, projektplan  |   
-| 6/4  |  9-11 |  Utforska tekniker, yggio platform |   
-|   |   |   |  
-
+ | Vecka | Uppskattad tid | Arbetsuppgift   | Faktisk tid | Total tid |   
+|---|---|---|---|---|
+| 13  | 2h |  Tidplan, risklista, projektplan  | 4h | 4h |  
+| 13   |  2h |  Utforska tekniker, yggio platform |  3h | 7h  | 
 
 Adam Karlsten:
- | Datum | tid | Arbetsuppgift   |   
-|---|---|---|  
-|  5/4 | 13-18  | Utforska Yggio-plattform, service example  |
-| 6/4  |  11-13 | Förbereda projektplanering, verktyg, etc. |    
-|   |   |   |  
+ | Vecka | Uppskattad tid | Arbetsuppgift   | Faktisk tid | Total tid |   
+|---|---|---|---|---|
+| 13  | 4h | Utforska Yggio-plattform, service example  | 5h | 5h |  
+| 13   |  2h |   Förbereda projektplanering, verktyg, etc. |  2h | 7h  | 
 
+
+
+
+ 
 
 
