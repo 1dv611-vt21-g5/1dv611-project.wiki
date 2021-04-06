@@ -4,7 +4,9 @@ Grupp 5 - 1dv611 VT21
 ### Kund
 ![Sensative Logo](https://j6h3v6f2.rocketcdn.me/wp-content/uploads/2019/12/Sensative_logo.BRG_.svg)
 Sensative AB
+
 https://sensative.com/
+
 Kontaktperson: Fredrik Westman, fredrik.westman@sensative.com
 
 ## Vision
