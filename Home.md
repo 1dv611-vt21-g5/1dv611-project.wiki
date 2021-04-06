@@ -49,4 +49,4 @@ Baskrav:
 
 [Risklista](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Risklista)
 
-[Mjukvaruarkitektur och Teknisk Dokumentation](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Mjukvaruarkitektur-och-Teknisk-Dokumentation)
+[Teknisk Dokumentation](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation)
