@@ -22,9 +22,9 @@ Lisa Veltman:
 
 Adam Karlsten:
  | Datum | tid | Arbetsuppgift   |   
-|---|---|---|
-|   |   |   |   
-|   |   |   |   
+|---|---|---|  
+|  5/4 | 13-18  | Utforska Yggio-plattform, service example  |
+| 6/4  |  11-13 | Förbereda projektplanering, verktyg, etc. |    
 |   |   |   |  
 
 
