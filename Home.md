@@ -12,6 +12,7 @@ Individuellt numrerade baskrav: Ett baskrav är ett krav på en väldigt hög ni
 ## Länkar
 
 [Projektplan](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Projektplan)
+[Time Log](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Time-log)
 
 [Tidsplan](https://docs.google.com/spreadsheets/d/1AQXtHW4mvW6z73T20wnRPK9zvk6GGy0q9LLhydP6Jk0/edit?ts=6065aeea#gid=0)
 
