@@ -22,6 +22,7 @@ Filippa Jakobsson, fj222nq@student.lnu.se
 ## Projektets övergripande mål
 
 ## Resursplan
+Projektets tidresurs är 20h per person och vecka, vilket innebär 800h totalt efter avslutat projekt.
 
 ## Tidplan för projektet, med milstolpar för deadlines, beakta speciellt hårda deadlines som inte går att flytta på
 
