@@ -48,3 +48,5 @@ Baskrav:
 [Tidsplan](https://docs.google.com/spreadsheets/d/1AQXtHW4mvW6z73T20wnRPK9zvk6GGy0q9LLhydP6Jk0/edit?usp=sharing)
 
 [Risklista](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Risklista)
+
+[Mjukvaruarkitektur och Teknisk Dokumentation](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Mjukvaruarkitektur-och-Teknisk-Dokumentation)
