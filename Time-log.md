@@ -15,8 +15,8 @@ Lisa Veltman:
  | Iteration | Uppskattad tid | Arbetsuppgift   | Faktisk tid | Total tid |   
 |---|---|---|---|---|
 | 1  | 2h |  Tidplan, risklista, projektplan  | 4h | 4h |  
-| 2   |  2h |  Utforska tekniker, yggio platform |  3h | 7h  | 
-| 2   |  - |  Kravspecifikation |  2h | 9h  | 
+| 2   |  2h |  Utforska tekniker, yggio platform |  4h | 8h  | 
+| 2   |  - |  Kravspecifikation, risklista |  3h | 11h  | 
 
 Adam Karlsten:
  | Iteration | Uppskattad tid | Arbetsuppgift   | Faktisk tid | Total tid |   
