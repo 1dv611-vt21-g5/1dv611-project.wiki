@@ -8,8 +8,8 @@ Johannes Segerlund:
 Filippa Jakobsson:
  | Datum | tid | Arbetsuppgift   |   
 |---|---|---|
-|   |   |   |   
-|   |   |   |   
+| 31/3 | 09.00-15.00  |  Utforska Yggio, testa API:et  |   
+| 4/6  | 11.00-14.00  | Arbeta med projektplan och teknisk specifikation  |   
 |   |   |   |  
 
 Lisa Veltman:
