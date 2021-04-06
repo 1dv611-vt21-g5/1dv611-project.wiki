@@ -9,6 +9,16 @@ https://sensative.com/
 
 Kontaktperson: Fredrik Westman, fredrik.westman@sensative.com
 
+### Uppdragstagare
+
+Filippa Jakobsson, fj222nq@student.lnu.se
+
+Johannes Segerlund, js224em@student.lnu.se
+
+Adam Karlsten, ak222ye@student.lnu.se
+
+Lisa Veltman, lv222fz@student.lnu.se
+
 ## Vision
 Våran vision med arbetet är att hjälpa företaget Sensative kunna koppla ihop sin plattform till Twitter. 
 
