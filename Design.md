@@ -2,3 +2,5 @@
 Serversidan - 
 
 Klientsidan - 
+
+Databasdesign 
