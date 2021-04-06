@@ -12,7 +12,7 @@ För datalagring kommer MongoDB att användas
 
 
 ### Produktion
-Applikationens backend-del kommer att produktionssättas på Heroku och frontend-delen på Netlify.
+Applikationens serversida kommer att produktionssättas på Heroku och klientsidan på Netlify.
 
 
 
