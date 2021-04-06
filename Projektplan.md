@@ -32,7 +32,7 @@ Projektets tidresurs är 20h per person och vecka, vilket innebär 800h totalt e
 #### Mot uppdragsgivare
 Veckovis avstämningsmöte varje onsdag. Det finns också möjlighet att ställa frågor i Slack eller via mail.
 
-### Inom gruppen
+#### Inom gruppen
 Gruppen använder Slack som diskussionsplattform och planerar arbetet i GitHub Projects. Gruppen har möte på tisdagsförmiddagar där veckans arbete planeras och även ett möte med handledare på tisdagseftermiddagar för att få tips och råd.
 
 ## Projektorganisation
