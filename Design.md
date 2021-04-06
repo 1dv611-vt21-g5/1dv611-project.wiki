@@ -1,0 +1,4 @@
+### Arkitektur
+Serversidan - 
+
+Klientsidan - 
