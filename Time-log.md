@@ -12,7 +12,7 @@ Filippa Jakobsson:
 |   |   |   |   
 |   |   |   |  
 
-Filippa Jakobsson:
+Lisa Veltman:
  | Datum | tid | Arbetsuppgift   |   
 |---|---|---|
 | 1/4   |  12.00-16.00 | Tidplan, risklista, projektplan  |   
