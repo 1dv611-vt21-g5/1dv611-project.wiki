@@ -1,5 +1,7 @@
 # Vision
-Våran vision med arbetet är att hjälpa företaget sensative kunna koppla ihop sin plattform till sociala medier. 
+Företaget sensetive har en plattform för internet of things prylar. Den datan som man kan se via deras plattform skulle de vilja integrera med sociala medier och hämsidor via deras API. 
+Våran vision med arbetet är att hjälpa företaget sensative kunna koppla ihop sin plattform till twitter. 
+
 
 Bakgrund och problembeskrivning
 Användargrupper
