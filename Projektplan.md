@@ -1,23 +1,34 @@
-Projektnamn
+# Ysocial
 
-Kund med kontaktuppgifter
+## Kund med kontaktuppgifter
+Uppdragsgivare: **Sensative AB**
 
-Uppdragstagare med kontaktuppgifter
+Kontaktperson: Fredrik Westman, fredrik@sensative.com
 
-Bakgrund till projektets uppkomst
+## Uppdragstagare med kontaktuppgifter
+Lisa Veltman Hellinger, lv222fz@student.lnu.se
 
-Syfte med projektet
+Adam Karlsten, ak222ye@student.lnu.se
 
-Projektets övergripande mål
+Johannes Segerlund, js224em@student.lnu.se
 
-Resursplan
+Filippa Jakobsson, fj222nq@student.lnu.se
 
-Tidplan för projektet, med milstolpar för deadlines, beakta speciellt hårda deadlines som inte går att flytta på
 
-Storleksuppskattningar av systemet, t.ex. antal rader kod, antal klasser, antal use cases, antal funktioner, antal sidor etc.
+## Bakgrund till projektets uppkomst
 
-Kommunikationsplan
+## Syfte med projektet
 
-Projektorganisation
+## Projektets övergripande mål
 
-Ansvarsfördelning
+## Resursplan
+
+## Tidplan för projektet, med milstolpar för deadlines, beakta speciellt hårda deadlines som inte går att flytta på
+
+## Storleksuppskattningar av systemet, t.ex. antal rader kod, antal klasser, antal use cases, antal funktioner, antal sidor etc.
+
+## Kommunikationsplan
+
+## Projektorganisation
+
+## Ansvarsfördelning
