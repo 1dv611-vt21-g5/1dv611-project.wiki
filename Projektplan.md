@@ -29,6 +29,11 @@ Projektets tidresurs är 20h per person och vecka, vilket innebär 800h totalt e
 ## Storleksuppskattningar av systemet, t.ex. antal rader kod, antal klasser, antal use cases, antal funktioner, antal sidor etc.
 
 ## Kommunikationsplan
+#### Mot uppdragsgivare
+Veckovis avstämningsmöte varje onsdag. Det finns också möjlighet att ställa frågor i Slack eller via mail.
+
+### Inom gruppen
+Gruppen använder Slack som diskussionsplattform och planerar arbetet i GitHub Projects. Gruppen har möte på tisdagsförmiddagar där veckans arbete planeras och även ett möte med handledare på tisdagseftermiddagar för att få tips och råd.
 
 ## Projektorganisation
 
