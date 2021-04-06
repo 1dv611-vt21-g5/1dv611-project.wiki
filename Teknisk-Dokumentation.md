@@ -9,6 +9,7 @@ För datalagring kommer MongoDB att användas
 - HTML5
 - CSS3
 - OAuth
+- GitHub Projects
 
 
 ### Produktion
