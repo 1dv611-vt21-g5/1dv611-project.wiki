@@ -36,6 +36,7 @@ Våran vision med arbetet är att hjälpa företaget Sensative kunna koppla ihop
 Företaget Sensative har en plattform Yggio som är till för internet of things prylar. Den data som man kan se via deras plattform skulle de vilja integrera med sociala medier och hemsidor via deras API. Detta skulle göra det möjligt för deras kunder, så som användare av IoT att publicera data som deras IoT tagit fram. Som exempel vattentemperaturer i en bassäng eller inomhus temperaturer. De intressenter för arbetet är främst företag som vill visa relevant data för dess kunder men också för privatpersoner, som exempelvis via kommunens Twitter se vad för temperatur Kalmar badet har. Konkurrensen är måttlig i detta arbete, då det inte finns någon populär plattform som tillåter alla sina användare fritt visa data och hämta data från deras plattform. Ofta är kunder låsta med en viss IoT som passar en viss plattform, men på Sensative tillåts man använda sina egna teknologier och prylar för att pusha sin data till Yggio plattformen. Det är denna data som vi ska integrera med sociala medier så att användare kan publicera sina resultat på andra sidor med hjälp av Yggios API. 
 
 Baskrav:
+
 1: Integration med Twitter via Yggio´s API.
 
 2: Att automatiskt kunna Twittra ut IoT data.
