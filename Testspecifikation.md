@@ -1,6 +1,6 @@
 ### Testning
 
-Det första testarna kommer att göra är en kravspecifikation om vilka områden som måste testas och godkännas först. 
+Det första testarna kommer att göra är en kravspecifikation om vilka områden som måste testas och godkännas. 
 Testarna kommer att utföra en utforskande testning till en början, då söker man problem genom att utforska programmet.
 Sedan kommer manuella tester utföras tillsammans med automatiska tester gjorda i Jest alternativt mocka . 
 Dessa tester kommer vi att skriva upp i Test Cases för att senare dokumentera resultaten i en tabell och en matrix.
