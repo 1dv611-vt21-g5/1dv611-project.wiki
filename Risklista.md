@@ -9,3 +9,4 @@ Problem med kundens API|	Teknik|	En del av kundens system är nytt och otestat|	
 |Problem med utvecklingsverktyg|	Teknik	|"Utvecklarna får problem med google docs, egna datorer eller linkande"|	Måttlig	|Tolerabel	|Dela arbetet på platformar (gitlab) och eventuellt på egna datorer så inget kan ""komma bort"""|
 |Ändring av krav|	Krav	|"Kravändringar som gör att mycket måste göras om "	|Låg	|Tolerabel	|Ha tydliga och uppdelade krav samt bra kommunikation med kund |
 |Feluppskattning av projekt|	Uppskattning	|"Utvecklarna underskattar projektets storlek och komplexitet"|	Låg	|Tolerabel	|"Planera väl, lär känna kundens platform och undersök tekniker. Ha en bra arkitektur som gör det lätt för många att arbeta med projektet"|
+|Problem med hårdvara|	Teknik |	"Hårdvara som inte fungerar "| medel |Måttlig | Försöka ha en backup plan |
