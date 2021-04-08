@@ -16,4 +16,5 @@ För datalagring kommer MongoDB att användas
 Applikationens serversida kommer att produktionssättas på Heroku och klientsidan på Netlify.
 
 
-
+### Versionshantering
+Vi kommer att jobba med GitHub både när det kommer till kod och planering för det är bra när det kommer till versionshantering. Alla kan jobba med samma dokument, det finns en historik och man kan se vem som gjort vad.
