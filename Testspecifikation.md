@@ -1,9 +1,12 @@
 ### Testning
 
-Det första testarna kommer att göra är en kravspecifikation om vilka områden som måste testas och godkännas. 
+Det första testarna kommer att göra är en kravspecifikation om vilka områden som måste testas och godkännas först. 
 Testarna kommer att utföra en utforskande testning till en början, då söker man problem genom att utforska programmet.
-Sedan kommer manuella tester utföras tillsammans med automatiska tester gjorda i Jest alternativt mocka . 
+Sedan kommer manuella tester utföras tillsammans med automatiska tester skrivna med hjälp av testverktyget Jest alternativt mocka. 
+Det kommer att ske tester löpande genom projektets gång och då kommer även fler verktyg att användas. 
 Dessa tester kommer vi att skriva upp i Test Cases för att senare dokumentera resultaten i en tabell och en matrix.
+Vi kommer testa allt ifrån säkerhet, prestanda till belastning med mer. Dokumentation om detta kommer uppdateras med tiden.
+
 
 ### Exempel Test Cases
 
