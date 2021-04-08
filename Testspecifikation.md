@@ -1,7 +1,8 @@
 ### Testning
 
-Först kommer testarna att utföra en utforskande testning, då söker man problem genom att utforska programmet.
-Sedan kommer manuella tester utföras tillsammans med automatiska tester gjorda i Jest. 
+Det första testarna kommer att göra är en krav specifikation om vilka områden som måste testas och godkännas först. 
+Testarna kommer att utföra en utforskande testning till en början, då söker man problem genom att utforska programmet.
+Sedan kommer manuella tester utföras tillsammans med automatiska tester gjorda i Jest alternativt mocka . 
 Dessa tester kommer vi att skriva upp i Test Cases för att senare dokumentera resultaten i en tabell och en matrix.
 
 ### Exempel Test Cases
@@ -23,7 +24,7 @@ Förväntat resultat:
 | ------------- |:-------------:| -----:|:-----:|
 |  1.1/Starta server  |  X  |   | OK |
 |  1.2/ Hämta Api  |    | X  | OK |
-|   1.3/Skicka data | x   |   | !OK |
+|   1.3/Skicka data |  X  |   | !OK |
 
 
 
@@ -32,6 +33,6 @@ Förväntat resultat:
 | Krav ID  | Krav testade  | Krav 1 | Krav 2  |
 | ------------- |:-------------:| -----:|:-----:|
 |  Test Cases  |  3  | 2  | 1  |
-|  1.1 | 1  |  x |  |
-|  1.2 | 1 |  x |  |
-|  1.3 | 1  |   |x  |
+|  1.1 | 1  | x |  |
+|  1.2 | 1 | x |  |
+|  1.3 | 1  |   | x |
