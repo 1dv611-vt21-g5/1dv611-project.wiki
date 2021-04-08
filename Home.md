@@ -53,3 +53,5 @@ Baskrav:
 [Risklista](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Risklista)
 
 [Teknisk Dokumentation](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation)
+
+[Testspecifikation](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Testspecifikation)
