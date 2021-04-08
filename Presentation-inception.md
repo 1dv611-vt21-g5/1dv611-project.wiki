@@ -10,6 +10,7 @@ Vi jobbar med GitHub projects och har en slags Kanban planering med kort som pla
 
 * [Iterationsplanering](https://github.com/1dv611-vt21-g5/1dv611-project/projects) 
 * [Tidsplanering](https://docs.google.com/spreadsheets/d/1AQXtHW4mvW6z73T20wnRPK9zvk6GGy0q9LLhydP6Jk0/edit#gid=0) (Ska vara tillgänglig för  Linnéuniversitetet)
+* Vi rapporterar individuell tid i [tidsrapporten](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Tidsrapport)
 
 ## Teknisk dokumentation
 * [Teknisk dokumentation](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation)
