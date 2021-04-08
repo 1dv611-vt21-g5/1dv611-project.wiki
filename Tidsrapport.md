@@ -1,9 +1,13 @@
 Johannes Segerlund:
  | Iteration | Uppskattad tid | Arbetsuppgift   | Faktisk tid | Total tid |   
 |---|---|---|---|---|
-| 1-2  | 2h |  Studerat API | 4h | 4h |  
-| 1-2   | 3h |  Studerat |  4h | 8h  |     
-
+| 1  | 2h |  Studerat API | 4h | 4h |  
+| 1  | 3h |  Studerat |  4h | 8h  |     
+| 2  | 2h |  Möte | 3h | 3h |  
+| 2   | 1h |  Testspecification | 2h | 5h |  
+| 2   | 3h | vision | 2h | 7h |
+| 2   | 1h |  studerat zappier | 2h | 9h |
+| 2   | 1h | fixat sklett kod  | 3h | 12h |      
 
 Filippa Jakobsson:
  | Iteration | Uppskattad tid | Arbetsuppgift   | Faktisk tid | Total tid |   
