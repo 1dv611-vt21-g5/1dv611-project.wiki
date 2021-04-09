@@ -13,6 +13,7 @@ Vi jobbar med GitHub projects och har en slags Kanban planering med kort som pla
 * Vi rapporterar individuell tid i [tidsrapporten](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Tidsrapport)
 
 ## Teknisk dokumentation
+Den tekniska dokumentationen kommer att fyllas på allt eftersom projektet fortskrider.
 * [Teknisk dokumentation](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation)
 
 ## Kravspecifikationen
