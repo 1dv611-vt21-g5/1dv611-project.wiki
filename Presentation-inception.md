@@ -24,4 +24,5 @@ Risklistan är inte helt färdigställd men de största riskerna är listade sam
 * [Risklista](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Risklista)
 
 ## Testspecifikationen
-- Inom kort
+Påbörjad testspecifikation
+* [Testspecifikation](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Testspecifikation)
