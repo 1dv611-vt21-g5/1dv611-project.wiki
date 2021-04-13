@@ -22,6 +22,8 @@ Lisa Veltman:
 | 2   |  2h |  Utforska tekniker, yggio platform |  4h | 8h  | 
 | 2   |  - |  Kravspecifikation, risklista |  3h | 11h  | 
 | 2   |  - |  Zappier, möten, github |  6h | 17h  | 
+| 3   |  2h |  möten |  2h | 19h  | 
+| 3   |  3h |  undersök zappier, diagram |  3h | 22h  | 
 
 Adam Karlsten:
  | Iteration | Uppskattad tid | Arbetsuppgift   | Faktisk tid | Total tid |   
