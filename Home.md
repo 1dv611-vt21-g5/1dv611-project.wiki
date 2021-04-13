@@ -1,6 +1,9 @@
 # Ysocial
 Grupp 5 - 1dv611 VT21
 
+![Ysocial Logo](https://github.com/1dv611-vt21-g5/1dv611-project/blob/master/frontend/public/img/logo.png)
+
+
 ### Kund
 ![Sensative Logo](https://j6h3v6f2.rocketcdn.me/wp-content/uploads/2019/12/Sensative_logo.BRG_.svg)
 Sensative AB
