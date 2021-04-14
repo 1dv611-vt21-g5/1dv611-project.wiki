@@ -12,8 +12,7 @@
 **Kurskrav** = Obligatoriska krav för att uppnå målen i kursen 1dv611
 
 # Begränsningar
-finns det något som begränsar hur vi kan designa eller implementera systemet. T.ex. ett viss språk, en viss teknik etc.
-* Tid
+Den främsta begränsningen i projektet är tiden eftersom vi har relativt fria händer när det kommer till teknik men Sensative har önskemål om att integrera Zapier och har vissa begränsningar i sitt API. 
 
 # Projektkrav
 Finns det några krav på projektmodell, struktur eller dokumentation?
@@ -53,12 +52,14 @@ vilka funktioner skall systemet ha? Ofta i form av användningsfall.
 | ID | Namn | Beskrivning | Typ | Beroenden | Referenser | Testfall | Status |
 | ----| ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | f1 | Lista sensorer | Användaren ska kunna lista vilka sensorer de kan använda i appen. | Funktionellt krav | - | Av: Kund, utvecklarteam | | Ej påbörjad |
-| f2 | Skapa en "delnings-inställning" | Användaren ska kunna välja vilken data som ska delas med Twitter och på vilket sätt. | Funktionellt krav | - | Av: Kund, utvecklarteam | - | Ej påbörjad |
-| f3 | Logga in Oauth |  Användaren ska logga in på Yggio och twitter genom Oauth. | Funktionellt krav  | - | Av: Kund, utvecklarteam | - | Ej påbörjad |
+| f2 | Skapa en "delnings-inställning" | Användaren ska kunna välja vilken data som ska delas med Zappier och hur ofta. | Funktionellt krav | - | Av: Kund, utvecklarteam | - | Ej påbörjad |
+| f3 | Logga in Oauth |  Användaren ska logga in på Yggio och genom Oauth. | Funktionellt krav  | - | Av: Kund, utvecklarteam | - | Ej påbörjad |
+| f31 | Logga in med API-key |  Användaren ska logga in på Zapier och genom att ange API-key. | Funktionellt krav  | - | Av: Kund, utvecklarteam | - | Ej påbörjad |
 | f4 | Lista delnings-inställningar | Användaren ska kunna lista sina "delnings-inställningar" | Funktionellt krav  | f1, f2, f3 | Av: Kund, utvecklarteam | - | Ej påbörjad |
-| f5 | Avsluta en "delnings-inställning" | Användaren ska kunna avsluta en "delnings-inställning". | Funktionellt krav | f4 | Av: Kund, utvecklarteam | - | Ej påbörjad  |
+| f5 | Avsluta en "delnings-inställning" | Användaren ska kunna ta bort en "delnings-inställning". | Funktionellt krav | f4 | Av: Kund, utvecklarteam | - | Ej påbörjad  |
 | f6 | Logga ut | Användaren ska kunna logga ut (yggio token revoke?) | Funktionellt krav  | f3 |  Av: Kund, utvecklarteam | - | Ej påbörjad |
 | f7 | Information | Användaren ska kunna läsa om projektet och applikationen på applikationens web | Funktionellt krav |  | Av: Utvecklarteam | | Ej påbörjad |
 | f8 | Ändra en en "delnings-inställning"| Ska användaren kunna ändra en "delnings-inställning"? Eller bara ta bort och lägga till? | Funktionellt krav  | f4 | Av: Utvecklarteam  | - | Ej påbörjad |
+| f9 | Koppla Zapier med YSocial| Användaren ska kunna välja YSocial som "trigger" på Zapiers plattform för att ställa in zaps. | Funktionellt krav  | f2, f3, f31 | Av: Utvecklarteam  | - | Ej påbörjad |
 
 ...
