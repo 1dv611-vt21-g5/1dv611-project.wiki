@@ -27,7 +27,7 @@ Finns det några krav på projektmodell, struktur eller dokumentation?
 | p6 | Testplan | Det ska finnas en testplan som specificerar alla tester och resultat. | Projektkrav | - | Av: Kurskrav | - | Ej påbörjad |
 | p7 | Testspecifikation | Det ska finnas en testplan som motiverar val a testningstekniker, specificerar alla tester och resultat. | Projektkrav, kvalitetskrav | - | Av: Kurskrav | - | Ej påbörjad |
 | p8 | Projektplan | Det ska finnas en projektplan som uppfyller kursens krav för testplan. | Projektkrav | - | Av: Kurskrav | - | Påbörjad |
-| p9 | Zappier? | Måste Zappier användas? | Projektkrav | - | Av: Kund | - | Ej Påbörjad |
+| p9 | Zapier | Yggios användare ska kunna dela sin data med Zapier | Projektkrav | - | Av: Kund | - | Ej Påbörjad |
 | p10 | Kravspecifikation | En kravspecifikation ska finnas tillgänglig med krav, id och beskrivningar | Projektkrav | - | Av: Kurskrav | - | Påbörjad |
 | p11 | Dokumentation | Dokumentationen ska finnas tillgänglig för alla intressenter under hela projektets gång | Projektkrav | - | Av: Kurskrav | - | Påbörjad |
 
