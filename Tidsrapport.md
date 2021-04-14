@@ -18,13 +18,13 @@ Filippa Jakobsson:
 Lisa Veltman:
  | Iteration | Uppskattad tid | Arbetsuppgift   | Faktisk tid | Total tid | Krav ID | 
 |---|---|---|---|---|---|
-| 1  | 2h |  Tidplan, risklista, projektplan  | 4h | 4h |  |
+| 1  | 2h |  Tidplan, risklista, projektplan  | 4h | 4h | p8,p5 |
 | 2   |  2h |  Utforska tekniker, yggio platform |  4h | 8h  | |
-| 2   |  - |  Kravspecifikation, risklista |  3h | 11h  | |
-| 2   |  - |  Zappier, möten, github |  6h | 17h  | |
+| 2   |  - |  Kravspecifikation, risklista |  3h | 11h  | p10,p5 |
+| 2   |  - |  Zappier, möten, github |  6h | 17h  | p9 |
 | 3   |  2h |  möten |  2h | 19h  | |
-| 3   |  3h |  undersök zappier, diagram |  3h | 22h  | |
-| 3   |  - |  möte, kravspecifikation, övrigt |  3h | 24h  | |
+| 3   |  3h |  undersök zappier, diagram |  3h | 22h  | p11 |
+| 3   |  - |  möte, kravspecifikation, övrigt |  3h | 24h  | p10, p8 |
 
 Adam Karlsten:
  | Iteration | Uppskattad tid | Arbetsuppgift   | Faktisk tid | Total tid | Krav ID | 
