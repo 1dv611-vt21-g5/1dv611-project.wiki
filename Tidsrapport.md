@@ -31,6 +31,8 @@ Lisa Veltman:
 | 3   |  2h |  möten |  2h | 19h  | |
 | 3   |  3h |  undersök zappier, diagram |  3h | 22h  | p11 |
 | 3   |  - |  möte, kravspecifikation, övrigt |  3h | 24h  | p10, p8 |
+| 4   |  3h |  möten, git, utforska kod |  3h | 27h  |   |
+| 4   |  3h | installation databas, scheman |  3h | 30h  | p2 |
 
 Adam Karlsten:
  | Iteration | Uppskattad tid | Arbetsuppgift   | Faktisk tid | Total tid | Krav ID | 
