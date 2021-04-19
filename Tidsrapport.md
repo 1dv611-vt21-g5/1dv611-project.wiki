@@ -38,11 +38,13 @@ Adam Karlsten:
  | Iteration | Uppskattad tid | Arbetsuppgift   | Faktisk tid | Total tid | Krav ID | 
 |---|---|---|---|---|---|
 | 1  | 4h | Utforska Yggio-plattform, service example  | 5h | 5h |  |
-| 2   |  2h |   Förbereda projektplanering, verktyg, etc. |  2h | 7h  | |
-| 2 | 8h | Refaktorera frontend till Hooks | 8h | 8h| p1 |
-| 3   |  2h |  möten |  2h | 19h  | |
-| 3   |  3h |  undersök zappier, diagram |  3h | 22h  | p11 |
-| 3 | 8h | Refaktorera frontend till Hooks | 8h | 8h| p1 |
+| 1   |  2h |  möten |  2h | 7h  | |
+| 3   |  2h |  möten |  2h | 9h  | |
+| 2   |  2h |   Förbereda projektplanering, verktyg, etc. |  2h | 11h  | |
+| 2 | 8h | Refaktorera frontend till Hooks | 8h | 19h | p1 |
+| 3   |  2h |  möten |  2h | 21h  | |
+| 3   |  3h |  undersök zappier, diagram |  3h | 24h  | p11 |
+| 3 | 8h | Refaktorera frontend till Hooks | 8h | 36h| p1 |
 
 
 
