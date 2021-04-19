@@ -39,10 +39,10 @@ Adam Karlsten:
 |---|---|---|---|---|---|
 | 1  | 4h | Utforska Yggio-plattform, service example  | 5h | 5h |  |
 | 2   |  2h |   Förbereda projektplanering, verktyg, etc. |  2h | 7h  | |
-| 2 | 8h | Refaktorera frontend till Hooks | 8h | 8h| |
+| 2 | 8h | Refaktorera frontend till Hooks | 8h | 8h| p1 |
 | 3   |  2h |  möten |  2h | 19h  | |
 | 3   |  3h |  undersök zappier, diagram |  3h | 22h  | p11 |
-| 3 | 8h | Refaktorera frontend till Hooks | 8h | 8h| |
+| 3 | 8h | Refaktorera frontend till Hooks | 8h | 8h| p1 |
 
 
 
