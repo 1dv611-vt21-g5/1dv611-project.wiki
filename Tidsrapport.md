@@ -8,6 +8,12 @@ Johannes Segerlund:
 | 2   | 3h | vision | 2h | 7h ||
 | 2   | 1h |  studerat zappier | 2h | 9h ||
 | 2   | 1h | fixat sklett kod  | 3h | 12h | |
+| 3   | 3h |  Läst grupp 6 inception | 4h | 4h |  |
+| 3   | 3h | Skrivit feedback till grupp 6 | 4h | 8h ||
+| 3   | 4h | möten  | 5h | 13h ||
+| 3   | 3h | studera zappier  | 3h | 16h | |
+| 3   | 1h | ändrat i documentation  | 1h | 17h | |
+| 3   | 4h | experimenterat i kod  | 3h | 20h | |
 
 Filippa Jakobsson:
  | Iteration | Uppskattad tid | Arbetsuppgift   | Faktisk tid | Total tid |  Krav ID | 
