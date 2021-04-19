@@ -37,6 +37,7 @@ Adam Karlsten:
 |---|---|---|---|---|---|
 | 1  | 4h | Utforska Yggio-plattform, service example  | 5h | 5h |  |
 | 2   |  2h |   Förbereda projektplanering, verktyg, etc. |  2h | 7h  | |
+| 2 | 8h | Refaktorera frontend till Hooks | 8h | 8h| |
 
 
 
