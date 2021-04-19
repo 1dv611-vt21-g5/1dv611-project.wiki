@@ -34,15 +34,17 @@ Vi är 4 studenter som har 10 veckor på oss att utveckla denna tjänst.
 
 
 ## Vision
-Våran vision med arbetet är att hjälpa företaget Sensative att kunna koppla ihop sin plattform med en annan plattform, till exempel sociala medier.
+Våran vision med arbetet är att hjälpa företaget Sensative att kunna koppla ihop sin plattform med andra plattformar, till exempel sociala medier.
+Detta kommer att ske via Zappier som kommer att verka som en mellanhand till att integrera med olika andra plattformar, i zappier kan man som kund välja vad för slags data som ska delas. 
 
 Företaget Sensative har en plattform Yggio som är till för internet of things prylar. Den data som man kan se via deras plattform skulle de vilja integrera med sociala medier och andra plattformar via deras API. Detta skulle göra det möjligt för deras kunder att publicera data som deras IoT tagit fram, på externa applikationer. Som exempel skulle vattentemperaturer i en bassäng eller inomhus temperaturer kunna delas via Twitter. 
 
 De intressenter för arbetet är främst företag som vill visa relevant data för dess kunder men också för privatpersoner, som exempelvis via kommunens Twitter kan se vad för temperatur ett badhus har. Konkurrensen är måttlig i detta arbete, då det inte finns någon populär plattform som tillåter alla sina användare fritt visa data och hämta data från deras plattform. Ofta är kunder låsta med en viss IoT som passar en viss plattform, men på Sensative tillåts man använda sina egna teknologier och prylar för att pusha sin data till Yggio plattformen. Det är denna data som vi ska integrera med sociala medier så att användare kan dela sin data för att få bättre kommunikation med kunder och användare.
 
 Baskrav:
-1. Integration med andra plattformar via Yggio´s API.
-2. Att automatiskt kunna dela IoT data.
+1. Integrera Yggio´s API med Zappier.
+2. Integration med andra plattformar via Yggio´s API.
+3. Att automatiskt kunna dela IoT data.
 
 
 ## Länkar
