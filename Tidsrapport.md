@@ -54,6 +54,7 @@ Adam Karlsten:
 | 3   |  3h |  undersök zappier, diagram |  3h | 24h  | p11 |
 | 3 | 8h | Refaktorera frontend till Hooks | 8h | 36h| p1 |
 | 4   |  2h |  möten |  2h | 38h  | |
+| 4   |  1h |  lägg till routes för Zapier webhooks |  1h | 39h  | |
 
 
 
