@@ -19,13 +19,13 @@ Filippa Jakobsson:
  | Iteration | Uppskattad tid | Arbetsuppgift   | Faktisk tid | Total tid |  Krav ID | 
 |---|---|---|---|---|---|
 | 1  | 4h |  Utforska Yggio, testa API:et, läsa på om Sensative | 8h | 8h |  |
-| 2   |  5h |  Arbeta med projektplan och teknisk specifikation|  6h | 14h  | |
-| 2  |  2h | Dokumentation | 1h | 15h |  |
+| 2   |  5h |  Arbeta med projektplan och teknisk specifikation|  6h | 14h  | p11 |
+| 2  |  2h | Dokumentation | 1h | 15h | p11 |
 | 3 | 2h | Möten | 2h | 17h |  |
-| 3 | 2h | Dokumentation | 3h | 20h |  |
-| 3 | 2h | Läsa på om Zaperintegration | 2h | 22h |  |
+| 3 | 2h | Dokumentation | 3h | 20h | p11 |
+| 3 | 2h | Läsa på om Zaperintegration | 2h | 22h | p9 |
 | 4 | 3h | Möten | 3h | 24h |  |
-| 4 | 3h | Implementation MongoDB databas | 5h | 29h |  |
+| 4 | 3h | Implementation MongoDB databas | 5h | 29h | p2 |
 
 Lisa Veltman:
  | Iteration | Uppskattad tid | Arbetsuppgift   | Faktisk tid | Total tid | Krav ID | 
