@@ -39,6 +39,8 @@ Lisa Veltman:
 | 3   |  - |  möte, kravspecifikation, övrigt |  3h | 24h  | p10, p8 |
 | 4   |  3h |  möten, git, utforska kod |  3h | 27h  |   |
 | 4   |  3h | installation databas, scheman |  3h | 30h  | p2 |
+| 4   |  2h | lära mig React |  3h | 33h  | p1 |
+| 4   |  1h | exprimentera stil |  2h | 35h  | p1, k4 |
 
 Adam Karlsten:
  | Iteration | Uppskattad tid | Arbetsuppgift   | Faktisk tid | Total tid | Krav ID | 
