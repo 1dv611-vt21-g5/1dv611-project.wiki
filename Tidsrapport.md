@@ -14,6 +14,7 @@ Johannes Segerlund:
 | 3   | 3h | studera zappier  | 3h | 16h | |
 | 3   | 1h | ändrat i documentation  | 1h | 17h | |
 | 3   | 4h | experimenterat i kod  | 3h | 20h | |
+| 4   | 5h | React/jest  | 7h | 7h | |
 
 Filippa Jakobsson:
  | Iteration | Uppskattad tid | Arbetsuppgift   | Faktisk tid | Total tid |  Krav ID | 
