@@ -56,6 +56,7 @@ Adam Karlsten:
 | 3 | 8h | Refaktorera frontend till Hooks | 8h | 36h| p1 |
 | 4   |  2h |  möten |  2h | 38h  | |
 | 4   |  1h |  lägg till routes för Zapier webhooks |  1h | 39h  | |
+| 4   | 3h | diverse kodning | 3h | 42 h | |
 
 
 
