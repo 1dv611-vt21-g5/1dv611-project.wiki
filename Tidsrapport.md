@@ -59,6 +59,7 @@ Adam Karlsten:
 | 4   |  1h |  lägg till routes för Zapier webhooks |  1h | 39h  | |
 | 4   | 3h | diverse kodning | 3h | 42 h | |
 | 4 | 3h | konfigurera och sätta upp frontend-testning | 3h | 45h | |
+| 4 | 4h | koda controllers och extra routes för integration med Zapier | 4h | 49h | |
 
 
 
