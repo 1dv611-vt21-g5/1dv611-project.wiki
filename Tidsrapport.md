@@ -14,7 +14,10 @@ Johannes Segerlund:
 | 3   | 3h | studera zappier  | 3h | 16h | |
 | 3   | 1h | ändrat i documentation  | 1h | 17h | |
 | 3   | 4h | experimenterat i kod  | 3h | 20h | |
-| 4   | 5h | React/jest  | 7h | 7h | |
+| 4   | 5h | React/jest studera  | 7h | 7h | |
+| 4   | 6h | jest setup eniviroment| 3h | 10h | |
+| 4   | 6h | Arbetat med jest bugg| 7h | 17h | |
+| 4   | 4h | Pluggat testning jest| 4h | 21h | |
 
 Filippa Jakobsson:
  | Iteration | Uppskattad tid | Arbetsuppgift   | Faktisk tid | Total tid |  Krav ID | 
