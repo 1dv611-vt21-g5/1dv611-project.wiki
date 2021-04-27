@@ -47,7 +47,7 @@ Lisa Veltman:
 | 4   |  3h | installation databas, scheman |  3h | 30h  | p2 |
 | 4   |  2h | lära mig React |  3h | 33h  | p1 |
 | 4   |  1h | exprimentera stil |  2h | 35h  | p1, k4 |
-| 5   |  6h | möten, implementera |  6h | 41h  | f2, f9 |
+| 5   |  6h | möten, stil, implementera |  6h | 41h  | f2, f9 |
 | 5   |  8h | implementera |  8h | 49h  | f2, f9 |
 
 Adam Karlsten:
