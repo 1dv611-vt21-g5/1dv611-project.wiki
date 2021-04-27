@@ -1,4 +1,4 @@
-### Testning
+# Testning
 
 Det första testarna kommer att göra är en kravspecifikation om vilka områden som måste testas och godkännas först. 
 Testarna kommer att utföra en utforskande testning till en början, då söker man problem genom att utforska programmet.
@@ -7,6 +7,12 @@ Det kommer att ske tester löpande genom projektets gång och då kommer även f
 Dessa tester kommer vi att skriva upp i Test Cases för att senare dokumentera resultaten i en tabell och en matrix.
 Vi kommer testa allt ifrån säkerhet, prestanda till belastning med mer. Dokumentation om detta kommer uppdateras med tiden.
 
+## Postman
+En postman kollektion finns tillgänglig i [/backend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test) för att testa delar APIt.
+
+## Unit tests
+Test-data finns tillgänglig i [/backend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test).
+TODO: specificera mera
 
 ### Exempel Test Cases
 
