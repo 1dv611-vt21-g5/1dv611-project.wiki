@@ -20,20 +20,41 @@ Stilen ska efterliknas referensen [Lime](http://phantom-themes.com/lime/theme/te
 
 # Utveckling
 
-## Starta appen
-För att starta appen lokalt för utvecklingssyfte, starta appen enligt följande:
+1. Skapa ett konto via GitHub för att få tillgång till Ysocial´s organisation.
 
-`cd 1dv611-project/backend`
+2. Klona ner repot med hjälp utav SSH-nyckel [Lägg till SSH](https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
 
-`npm start`
+3. Via IDE terminalen skriv: git clone git@github.com:1dv611-vt21-g5/1dv611-project.git
+
+4. Gå in i rätt katalog, skriv i terminalen cd 1dv611-project
+
+5. Skapa en egen branch via din IDE,  skriv i terminalen “git checkout -b dev-DittNamn”
+
+6. Skriver git branch i din terminal för att se så du är rätt.
+Exempel utskrift: 
+
+*dev-DittNamn
+
+master
+
+7. Pusha koden till din personliga branch.
+
+8. För att undvika konflikter berätta när du mergar din kod med master/origin.
+
+9. För att starta appen lokalt för utvecklingssyfte, starta appen enligt följande:
+
+cd 1dv611-project/backend
+
+npm start
 
 och
 
-`cd 1dv611-project/frontend `
+cd 1dv611-project/frontend
 
-`npm run dev`
+npm run dev
 
-Öppna webbläsaren, navigera till http://localhost:3000. Logga in med YGGIO_ACCOUNT_USERNAME och YGGIO_ACCOUNT_PASSWORD som finns i [backend/src/config/common.js](https://github.com/1dv611-vt21-g5/1dv611-project/blob/master/backend/src/config/common.js) (kommer att flyttas till en .env fil).
+10. Öppna webbläsaren, navigera till http://localhost:3000. Logga in med YGGIO_ACCOUNT_USERNAME och YGGIO_ACCOUNT_PASSWORD som finns i backend/src/config/common.js (kommer att flyttas till en .env fil).
+
 
 
 
