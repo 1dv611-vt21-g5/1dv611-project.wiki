@@ -42,10 +42,10 @@ Företaget Sensative har en plattform Yggio som är till för internet of things
 De intressenter för arbetet är främst företag som vill visa relevant data för dess kunder men också för privatpersoner, som exempelvis via kommunens Twitter kan se vad för temperatur ett badhus har. Konkurrensen är måttlig i detta arbete, då det inte finns någon populär plattform som tillåter alla sina användare fritt visa data och hämta data från deras plattform. Ofta är kunder låsta med en viss IoT som passar en viss plattform, men på Sensative tillåts man använda sina egna teknologier och prylar för att pusha sin data till Yggio plattformen. Det är denna data som vi ska integrera med sociala medier så att användare kan dela sin data för att få bättre kommunikation med kunder och användare.
 
 Baskrav:
-1. Integrera Yggio´s API med Zappier.
-2. Integration med andra plattformar via Yggio´s API.
-3. Att automatiskt kunna dela IoT data.
-
+1. Integrera Yggio´s plattforms API med Zappier´s API.
+2. Att kunna med lätthet dela data från Yggio via Zappier i form av Zappar till andra plattformar, så som Twitter.
+3. Med enkelhet kunna välja hur data från det olika sensorer ska presenteras, tex badtemperaturer som en graf.
+4. Att via uppdaterad data från sensorerna automatiskt rendera den presenterade data som visas.
 
 ## Länkar
 
