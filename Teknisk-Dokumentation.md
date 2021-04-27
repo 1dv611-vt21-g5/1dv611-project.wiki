@@ -17,6 +17,10 @@ Komponent-bibliotek front end för React: [Chakra UI](https://chakra-ui.com/)
 
 Stilen ska efterliknas referensen [Lime](http://phantom-themes.com/lime/theme/templates/admin1/) i så stor utsträckning som möjligt.
 
+## Kommunikation
+
+All kommunikation inom arbetsgruppen kommer ske via [Slack](https://slack.com/intl/en-se/downloads/windows) kanal: 1dv611-grupp-5.  
+Kommunikation via kund och Ysocial sker via mejl korrespondens samt via en inbjudbar Slack kanal. 
 
 # Utveckling
 
