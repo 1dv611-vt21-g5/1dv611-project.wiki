@@ -64,7 +64,7 @@ Adam Karlsten:
 | 4 | 3h | konfigurera och sätta upp frontend-testning | 3h | 45h | |
 | 4 | 4h | koda controllers och extra routes för integration med Zapier | 4h | 49h | |
 | 4 | 2h | mer arbete med Zapier integration, models, controllers | 2h | 51h | |
-
+| 5 | 4h | implementera Updates controller | 4h | 55h | |
 
 
 
