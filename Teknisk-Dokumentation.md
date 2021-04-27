@@ -31,11 +31,12 @@ Stilen ska efterliknas referensen [Lime](http://phantom-themes.com/lime/theme/te
 5. Skapa en egen branch via din IDE,  skriv i terminalen “git checkout -b dev-DittNamn”
 
 6. Skriver git branch i din terminal för att se så du är rätt.
+
 Exempel utskrift: 
 
-*dev-DittNamn
+ *dev-DittNamn
 
-master
+  master
 
 7. Pusha koden till din personliga branch.
 
