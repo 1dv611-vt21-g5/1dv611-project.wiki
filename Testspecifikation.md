@@ -14,6 +14,9 @@ En postman kollektion finns tillgänglig i [/backend/test](https://github.com/1d
 Test-data finns tillgänglig i [/backend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test).
 TODO: specificera mera
 
+### Guide för att köra automatiska testerna
+TODO
+
 ### Exempel Test Cases
 
 TC 1.1 
