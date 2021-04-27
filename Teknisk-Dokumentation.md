@@ -22,7 +22,7 @@ Stilen ska efterliknas referensen [Lime](http://phantom-themes.com/lime/theme/te
 All kommunikation inom arbetsgruppen kommer ske via [Slack](https://slack.com/intl/en-se/downloads/windows) kanal: 1dv611-grupp-5.  
 Kommunikation via kund och Ysocial sker via mejl korrespondens samt via en inbjudbar Slack kanal. 
 
-# Utveckling
+# Vidare utveckling
 
 1. Skapa ett konto via GitHub för att få tillgång till Ysocial´s organisation.
 
@@ -57,6 +57,18 @@ och
 `npm run dev`
 
 10. Öppna webbläsaren, navigera till http://localhost:3000. Logga in med YGGIO_ACCOUNT_USERNAME och YGGIO_ACCOUNT_PASSWORD som finns i backend/src/config/common.js (kommer att flyttas till en .env fil).
+
+11. Välj en uppgift i "To Do" listan under [projects](https://github.com/1dv611-vt21-g5/1dv611-project/projects).
+
+12. Markera uppgiften som påbörjad (In Progress).
+
+13. Committa och Pusha koden till din branch under arbetsgången.
+
+14. När uppgiften är klar merga till master.
+
+15. Lös eventuella konflikter som uppstått.
+
+16. Markera uppgiften som avslutad i [projects](https://github.com/1dv611-vt21-g5/1dv611-project/projects).
 
 ##  
 
