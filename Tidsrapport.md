@@ -31,6 +31,7 @@ Filippa Jakobsson:
 | 4 | 3h | Möten | 3h | 24h |  |
 | 4 | 3h | Implementation MongoDB databas | 5h | 29h | p2 |
 | 4 | 4h | Implementation navbar | 8h | 37 h | f6 |
+| 5 | 2h | Möten | 3h | 40h |  |
 
 Lisa Veltman:
  | Iteration | Uppskattad tid | Arbetsuppgift   | Faktisk tid | Total tid | Krav ID | 
