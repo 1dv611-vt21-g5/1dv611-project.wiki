@@ -22,7 +22,9 @@ Stilen ska efterliknas referensen [Lime](http://phantom-themes.com/lime/theme/te
 All kommunikation inom arbetsgruppen kommer ske via [Slack](https://slack.com/intl/en-se/downloads/windows) kanal: 1dv611-grupp-5.  
 Kommunikation via kund och Ysocial sker via mejl korrespondens samt via en inbjudbar Slack kanal. 
 
-# Vidare utveckling
+# För utvecklare
+
+### Clona git-repot
 
 1. Skapa ett konto via GitHub för att få tillgång till Ysocial´s organisation.
 
@@ -40,11 +42,10 @@ Exempel utskrift:
 `*dev-DittNamn`
 `master`
 
-7. Pusha koden till din personliga branch.
 
-8. För att undvika konflikter berätta när du mergar din kod med master/origin.
+### Kör appen lokalt
 
-9. För att starta appen lokalt för utvecklingssyfte, starta appen enligt följande:
+7. För att starta appen lokalt för utvecklingssyfte, starta appen enligt följande:
 
 `cd 1dv611-project/backend`
 
@@ -56,19 +57,21 @@ och
 
 `npm run dev`
 
-10. Öppna webbläsaren, navigera till http://localhost:3000. Logga in med YGGIO_ACCOUNT_USERNAME och YGGIO_ACCOUNT_PASSWORD som finns i backend/src/config/common.js (kommer att flyttas till en .env fil).
+8. Öppna webbläsaren, navigera till http://localhost:3000. Logga in med YGGIO_ACCOUNT_USERNAME och YGGIO_ACCOUNT_PASSWORD som finns i backend/src/config/common.js (kommer att flyttas till en .env fil).
 
-11. Välj en uppgift i "To Do" listan under fliken [projects](https://github.com/1dv611-vt21-g5/1dv611-project/projects).
+### Välj arbetsuppgifter 
 
-12. Markera uppgiften som påbörjad (In Progress).
+9. Välj nuvarande iteration och välj en uppgift "To Do" i listan i [projects](https://github.com/1dv611-vt21-g5/1dv611-project/projects).
 
-13. Använd `git add .` `git commit -m 'passande text'` och `git push` föra att spara ändringar till din branch under arbetes gång.
+10. Markera uppgiften som påbörjad (In Progress) i nuvarande iteration och arbeta med uppgiften.
 
-14. När uppgiften är klar merga till master via GitHub.
+11. När du är klar, markera uppgiften som avslutad i [projects](https://github.com/1dv611-vt21-g5/1dv611-project/projects), i nuvarande iteration.
 
-15. Lös eventuella konflikter som uppstått.
+### Uppdatera repo
 
-16. Markera uppgiften som avslutad i [projects](https://github.com/1dv611-vt21-g5/1dv611-project/projects).
+12. Använd `git add .` `git commit -m 'passande text'` och `push -u origin dev-DittNamn` föra att spara ändringar till din branch under arbetes gång.
+
+13. För att undvika konflikter måste en pull request skapas manuellt på Github och jämföras med master branch. Godkänn eller ändra.
 
 
 # Produktion
