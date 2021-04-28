@@ -46,6 +46,7 @@ Baskrav:
 2. Med lätthet dela data från Yggio via Zappier i form av Zappar till andra plattformar, så som Twitter.
 3. Med enkelhet kunna välja hur data från det olika sensorer ska presenteras, tex badtemperaturer som en graf.
 4. Att via uppdaterad data från sensorerna automatiskt rendera den presenterade data som visas.
+----
 
 
 1. YSocial ska kunna autentisera en Yggio-användare och ta del av dess sensordata via Yggio’s API.
