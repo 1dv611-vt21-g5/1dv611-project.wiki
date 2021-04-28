@@ -27,11 +27,13 @@ Integrera Yggios´s API med Zappier.
 3. Automatisera delandet av data via andra plattformar.
 
 ## Resursplan
-Projektets tidresurs är 20h per person och vecka, vilket innebär 800h totalt efter avslutat projekt.
+TODO: Förklara lite om resurser från kunden
 
-## Tidplan för projektet, med milstolpar för deadlines, beakta speciellt hårda deadlines som inte går att flytta på
+## Tidplan för projektet
+Projektets tidsresurs är 20h per person och vecka, vilket innebär 800h totalt efter avslutat projekt.
 
-28/4 2021 - En prototyp demo ska vara på plats.
+- Länk till [tidsplanen](https://docs.google.com/spreadsheets/d/1AQXtHW4mvW6z73T20wnRPK9zvk6GGy0q9LLhydP6Jk0/edit#gid=0) 
+- Länk till [iterationsplanerna](https://github.com/1dv611-vt21-g5/1dv611-project/projects) 
 
 ## Storleksuppskattningar av systemet, t.ex. antal rader kod, antal klasser, antal use cases, antal funktioner, antal sidor etc.
 
