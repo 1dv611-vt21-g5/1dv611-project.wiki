@@ -35,7 +35,9 @@ Projektets tidsresurs är 20h per person och vecka, vilket innebär 800h totalt 
 - Länk till [tidsplanen](https://docs.google.com/spreadsheets/d/1AQXtHW4mvW6z73T20wnRPK9zvk6GGy0q9LLhydP6Jk0/edit#gid=0) 
 - Länk till [iterationsplanerna](https://github.com/1dv611-vt21-g5/1dv611-project/projects) 
 
-## Storleksuppskattningar av systemet, t.ex. antal rader kod, antal klasser, antal use cases, antal funktioner, antal sidor etc.
+## Storleksuppskattningar av systemet
+Storleksuppskattningar av systemet, t.ex. antal rader kod, antal klasser, antal use cases, antal funktioner, antal sidor etc.
+TODO?
 
 ## Kommunikationsplan
 #### Mot uppdragsgivare
