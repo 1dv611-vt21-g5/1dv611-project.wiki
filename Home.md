@@ -29,8 +29,8 @@ Företag får anmäla sig för att ge uppdrag till studenter som ska utveckla ny
 
 Sensative AB var intresserade av att utveckla en ny funktion till deras befintliga platform Yggio. Yggio är en plattform för IoT dit olika sensorer av olika slag kan kopplas, oavsett protocol och man kan få en överblick av sina IoT, deras status samt administrera dem. Plattformen har också ett API som man jobba mot. 
 Den nya funktionen som Sensative AB önskade var att användarna av deras plattform på något sätt skulle kunna aktivera att data delades från någon sensor via sociala medier eller liknande, när något specifikt hände eller vid en viss tid.
-Den kanal som var mest önskvärd var Twitter men de var öppna för förslag.
-Vi är 4 studenter som har 10 veckor på oss att utveckla denna tjänst.
+Den kanal som var mest önskvärd var Zapier men de var öppna för förslag. I Zapier kan en användare dela datan till flera olika plattformar.
+Vi är 4 studenter som har 10 veckor på oss (halvtid) att utveckla denna tjänst.
 
 
 ## Vision
@@ -43,7 +43,7 @@ De intressenter för arbetet är främst företag som vill visa relevant data f�
 
 Baskrav:
 1. Integrera Yggio´s plattforms API med Zappier´s API.
-2. Att kunna med lätthet dela data från Yggio via Zappier i form av Zappar till andra plattformar, så som Twitter.
+2. Med lätthet dela data från Yggio via Zappier i form av Zappar till andra plattformar, så som Twitter.
 3. Med enkelhet kunna välja hur data från det olika sensorer ska presenteras, tex badtemperaturer som en graf.
 4. Att via uppdaterad data från sensorerna automatiskt rendera den presenterade data som visas.
 
