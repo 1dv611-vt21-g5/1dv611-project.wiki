@@ -4,8 +4,11 @@ Testarna kommer inledningsvis att göra en utforskande testning, då man söker 
 Testerna kommer att dokumenteras med test cases för att senare sammanställa resultaten i tabeller och i en matrix.
 Allt från säkerhet, prestanda och belastning kommer att testas. Dokumentationen utökas löpande.
 
-## [Postman](https://www.postman.com/)
-En postman-kollektion finns tillgänglig i [/backend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test) för att testa delar av API:et.
+## Buggar
+De buggar som upptäcks genom testningen, läggs till som uppgifter att lösa i backlog. Där prioriteras de sen utefter vad som anses vara viktigast att lösa först.
+
+## Postman
+En [Postman](https://www.postman.com/)-kollektion finns tillgänglig i [/backend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test) för att testa delar av API:et.
 
 ## Automatiska enhetstester
 Test-data finns tillgänglig i [/backend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test).
