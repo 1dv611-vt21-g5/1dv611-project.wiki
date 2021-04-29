@@ -11,7 +11,6 @@
 
 **Kurskrav** = Obligatoriska krav för att uppnå målen i kursen 1dv611
 
-## Krav
 Här hittar ni projektets [krav](https://docs.google.com/spreadsheets/d/19xX8tXiYOTDOwSeemugj4Iogj-kpo5KJi4Ee8MK8spQ/edit?usp=sharing)
 
 # Begränsningar
