@@ -43,7 +43,9 @@ Kommunikation via kund och Ysocial sker via mejlkorrespondens samt via en inbjud
 6. Skriv kommandot `git branch` i terminalen för att kontrollera att du är i rätt branch.
 
 Exempelutskrift: 
+
 `*dev-DittNamn`
+
 `master`
 
 
