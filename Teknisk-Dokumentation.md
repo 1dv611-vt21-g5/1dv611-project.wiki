@@ -10,10 +10,14 @@ För datalagring kommer MongoDB att användas
 - CSS3
 - OAuth
 - GitHub Projects
+- GitHub Wiki
+- Google Sheets
+- Git
+- Ngrok
 
 ## UI och stil
 
-Komponent-bibliotek front end för React: [Chakra UI](https://chakra-ui.com/)
+Komponent-bibliotek frontend för React: [Chakra UI](https://chakra-ui.com/)
 
 Stilen ska efterliknas referensen [Lime](http://phantom-themes.com/lime/theme/templates/admin1/) i så stor utsträckning som möjligt.
 
