@@ -1,16 +1,15 @@
-# Ysocial
-Grupp 5 - 1dv611 VT21
+# Projekt Ysocial
 
 ![Ysocial Logo](https://github.com/1dv611-vt21-g5/1dv611-project/blob/master/frontend/public/img/logo.png)
 
 
 ### Kund
 ![Sensative Logo](https://j6h3v6f2.rocketcdn.me/wp-content/uploads/2019/12/Sensative_logo.BRG_.svg)
-Sensative AB
+[Sensative AB](https://sensative.com/)
 
-https://sensative.com/
+**Kontaktperson:** 
 
-Kontaktperson: Fredrik Westman, fredrik.westman@sensative.com
+Fredrik Westman, fredrik.westman@sensative.com
 
 ### Uppdragstagare
 
@@ -23,15 +22,8 @@ Adam Karlsten, ak222ye@student.lnu.se
 Lisa Veltman, lv222fz@student.lnu.se
 
 ## Bakgrund
-
-Projektet genomförs som en del av kursen 1dv611 (Mjukvaruutvecklingsprojekt i grupp) vid Linnéuniversitetet. 
-Företag får anmäla sig för att ge uppdrag till studenter som ska utveckla nya applikationer eller delar av applikationer. 
-
-Sensative AB var intresserade av att utveckla en ny funktion till deras befintliga platform Yggio. Yggio är en plattform för IoT dit olika sensorer av olika slag kan kopplas, oavsett protocol och man kan få en överblick av sina IoT, deras status samt administrera dem. Plattformen har också ett API som man jobba mot. 
-Den nya funktionen som Sensative AB önskade var att användarna av deras plattform på något sätt skulle kunna aktivera att data delades från någon sensor via sociala medier eller liknande, när något specifikt hände eller vid en viss tid.
-Den kanal som var mest önskvärd var Zapier men de var öppna för förslag. I Zapier kan en användare dela datan till flera olika plattformar.
-Vi är 4 studenter som har 10 veckor på oss (halvtid) att utveckla denna tjänst.
-
+Detta projekt är en del av kursen 1dv611: Mjukvaruutvecklingsprojekt i grupp, vid Linnéuniversitetet VT21. Vår kund, [Sensative AB](https://sensative.com/) arbetar med IoT-teknologi och har även en plattform vid namn [Yggio](https://sensative.com/yggio/yggio-overview/), som agerar som ett integrationslager mellan olika typer av tjänster och de uppkopplade sensorerna. Vårt uppdrag handlar om att utveckla en ny funktion till Yggio, där användare ska kunna välja data från olika sensorer och sedan dela denna data via sociala medier, förslagsvis Twitter.
+För att skapa integrationen mellan Yggio och sociala medier, ansågs det från företagets sida att plattformen [Zapier](https://zapier.com/) gärna kunde användas. Zapier möjliggör nämligen att på ett enkelt sätt kunna skapa ytterligare integrationer till andra sociala medier och på så vis blir det enkelt att utöka funktionaliteten i det arbete vi utför.
 
 ## Vision
 Våran vision med arbetet är att hjälpa företaget Sensative att kunna koppla ihop sin plattform med andra plattformar, till exempel sociala medier.
