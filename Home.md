@@ -54,3 +54,5 @@ Konkurrensen för detta projekt är relativt liten, då det idag inte finns någ
 [Testspecifikation](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Testspecifikation)
 
 [Projektstruktur](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Projektstruktur)
+
+[Flow Diagram](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Flow-diagram)
