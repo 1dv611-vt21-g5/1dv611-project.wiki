@@ -39,6 +39,11 @@ Konkurrensen för detta projekt är relativt liten, då det idag inte finns någ
 3. På Zapier ska användarna kunna välja vilken data som ska delas, när den ska delas och hur. Exempelvis dela badtemperatur en viss tid varje dag till Twitter.
 4. När uppdaterad sensor-data kommer till Ysocial från Yggio så delas den, via Zapier, till alla användarens valda plattformar eller applikationer (punkt 3).
 
+## Avstämningar och presentationer
+För att stämma av med kunden, har vi veckovisa möten för att förklara var vi befinner oss nu och om kunden anser att vi rör oss mot rätt håll eller om det är något som vi bör justera. 
+Halvvägs in i projektet, höll i en presentation för kunden, där vi visade upp koden, hur vi arbetar och hur systemet fungerade då. Kunden ansåg att vi var på rätt väg och tyckte att det verkar bli en bra produkt. 
+Mot slutet av projektet kommer vi hålla en ny presentation för att visa ett i princip färdigt system. Kunden har då möjlighet att påpeka mindre förändringar som vi hinner korrigera innan slutleverans.
+
 ## Länkar
 
 [Projektplan](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Projektplan)
