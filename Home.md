@@ -30,7 +30,7 @@ Syftet med projektet är att skapa en användarvänlig, skalbar och visuellt til
 
 De som kan vara intresserade av denna integration är främst företag och kommuner som på ett enkelt och snyggt sätt vill visa specifik data. Det skulle t.ex. kunna vara en kommun som mäter temperatur i en sjö och sedan skickar ut denna information på Twitter för att informera kommunens invånare. På så vis kommer den också att vara intressant för privatpersoner som är intresserade av att bli informerade om olika typer av sensordata. 
 
-Konkurrensen är måttlig i detta arbete, då det inte finns någon populär plattform som tillåter alla sina användare fritt visa data och hämta data från deras plattform. Ofta är kunder låsta med en viss IoT som passar en viss plattform, men på Sensative tillåts man använda sina egna teknologier och prylar för att pusha sin data till Yggio plattformen. Det är denna data som vi ska integrera med sociala medier så att användare kan dela sin data för att få bättre kommunikation med kunder och användare.
+Konkurrensen för detta projekt är relativt liten, då det idag inte finns någon liknande plattform som tillåter alla sina användare fritt visa, skicka och hämta data från plattformen. Traditionellt är användare ofta låsta med en viss typ av IoT-teknologi för en viss plattform, men Sensative tillåter användare att även skicka sensordata till Yggio från andra typer av IoT-teknologi än från den typ som de själva säljer. Det faktum att idén är unik skapar förutsättningar och genomslagskraft för projektet.
 
 **Baskrav:**
 
