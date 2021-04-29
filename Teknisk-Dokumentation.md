@@ -15,6 +15,7 @@ För datalagring kommer MongoDB att användas
 - [Express](https://expressjs.com/) - Ramverk på serversidan
 - [Postman](https://www.postman.com/) - Under utvecklingen, för att simulera uppdateringar och annat
 - [Jest](https://jestjs.io/) - Testramverk
+- [MongoDB](https://www.mongodb.com/2) - Datalagring
 - [OAuth](https://en.wikipedia.org/wiki/OAuth) - För inloggning
 - [GitHub Projects](https://github.com/features/project-management/) - För iterationsplanering
 - [GitHub Wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis) - För dokumentation av projektet
