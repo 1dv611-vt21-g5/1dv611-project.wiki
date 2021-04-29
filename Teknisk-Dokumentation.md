@@ -3,17 +3,19 @@ Som implementationsspråk kommer JavaScript att användas. Serversidan kommer at
 För datalagring kommer MongoDB att användas
 
 Övriga tekniker och verktyg som kommer användas:
-- Yggio API
-- Twitter API
-- VS Code
-- HTML5
-- CSS3
-- OAuth
-- GitHub Projects
-- GitHub Wiki
-- Google Sheets
-- Git
-- Ngrok
+- [Yggio API](https://docs.ygg.io/sdk/#yggio-service-example)
+- [Twitter API](https://developer.twitter.com/en/docs)
+- [VS Code](https://code.visualstudio.com/)
+- [HTML5](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5)
+- [CSS3](https://www.w3schools.com/css/)
+- [OAuth](https://en.wikipedia.org/wiki/OAuth)
+- [GitHub Projects](https://github.com/features/project-management/)
+- [GitHub Wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis)
+- [Google Sheets](https://www.google.com/sheets/about/)
+- [Git](https://git-scm.com/)
+- [Ngrok](https://ngrok.com/)
+- [Netlify](https://www.netlify.com/)
+- [Heroku](https://www.heroku.com/)
 
 ## UI och stil
 
