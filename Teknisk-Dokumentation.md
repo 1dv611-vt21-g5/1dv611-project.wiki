@@ -91,6 +91,9 @@ och
 
 13. För att undvika konflikter måste en pull request skapas manuellt på Github och jämföras med master branch. Godkänn eller ändra.
 
+# Backend projektstruktur
+[Förklaringsmodell](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Projektstruktur) över hur applikationen är uppbyggd på serversidan.
+
 
 # Produktion
 Applikationens serversida kommer att produktionssättas på Heroku och klientsidan på Netlify.
