@@ -1,16 +1,14 @@
-## Projektets uppbyggnad
-[Allmänt om projektet](https://github.com/1dv611-vt21-g5/1dv611-project/wiki)
+## Projekt Ysocial
+* [Allmänt om projektet](https://github.com/1dv611-vt21-g5/1dv611-project/wiki)
 
-[Projektplan](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Projektplan)
+* [Projektplan](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Projektplan)
 
-## Teknisk dokumentation
-[Teknisk dokumentation](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation)
+* [Flow diagram](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Flow-diagram)
 
-## Kravspecifikationen
-[Kravspecifikation](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Kravspecifikation)
+* [Teknisk dokumentation](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation)
 
-## Risklista
-[Risklista](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Risklista)
+* [Kravspecifikation](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Kravspecifikation)
 
-## Testspecifikationen
-[Testspecifikation](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Testspecifikation)
+* [Risklista](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Risklista)
+
+* [Testspecifikation](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Testspecifikation)
