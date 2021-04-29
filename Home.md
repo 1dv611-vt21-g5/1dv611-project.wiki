@@ -43,7 +43,7 @@ Konkurrensen för detta projekt är relativt liten, då det idag inte finns någ
 
 [Projektplan](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Projektplan)
 
-[Time Log](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Tidsrapport)
+[Time Log](https://docs.google.com/spreadsheets/d/1L07esBqI_rHUda25aomdhmbDP2n5_axXT3eaLJ1sJpA/edit#gid=0)
 
 [Tidsplan](https://docs.google.com/spreadsheets/d/1AQXtHW4mvW6z73T20wnRPK9zvk6GGy0q9LLhydP6Jk0/edit?usp=sharing)
 
