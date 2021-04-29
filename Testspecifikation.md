@@ -1,11 +1,8 @@
 # Testning
-
-Det första testarna kommer att göra är en kravspecifikation om vilka områden som måste testas och godkännas först. 
-Testarna kommer att utföra en utforskande testning till en början, då söker man problem genom att utforska programmet.
-Sedan kommer manuella tester utföras tillsammans med automatiska tester skrivna med hjälp av testverktyget Jest alternativt mocka. 
-Det kommer att ske tester löpande genom projektets gång och då kommer även fler verktyg att användas. 
-Dessa tester kommer vi att skriva upp i Test Cases för att senare dokumentera resultaten i en tabell och en matrix.
-Vi kommer testa allt ifrån säkerhet, prestanda till belastning med mer. Dokumentation om detta kommer uppdateras med tiden.
+För att komma igång med testning, sammanställs en kravspecifikation där det specificeras vilka områden som behöver testas och godkännas först.
+Testarna kommer inledningsvis att göra en utforskande testning, då man söker problem genom att utforska programmet. Därefter utförs manuella tester tillsammans med automatiska tester, skrivna med hjälp av testramverket [Jest](https://jestjs.io/). Tester kommer att ske löpande under projektets gång.
+Testerna kommer att dokumenteras med test cases för att senare sammanställa resultaten i tabeller och i en matrix.
+Allt från säkerhet, prestanda och belastning kommer att testas. Dokumentationen utökas löpande.
 
 ## Postman
 En postman kollektion finns tillgänglig i [/backend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test) för att testa delar APIt.
