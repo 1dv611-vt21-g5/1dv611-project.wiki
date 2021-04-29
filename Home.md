@@ -2,8 +2,7 @@
 
 ![Ysocial Logo](https://github.com/1dv611-vt21-g5/1dv611-project/blob/master/frontend/public/img/logo.png)
 
-
-### Kund
+## Kund
 ![Sensative Logo](https://j6h3v6f2.rocketcdn.me/wp-content/uploads/2019/12/Sensative_logo.BRG_.svg)
 [Sensative AB](https://sensative.com/)
 
@@ -33,7 +32,7 @@ De som kan vara intresserade av denna integration är främst företag och kommu
 
 Konkurrensen är måttlig i detta arbete, då det inte finns någon populär plattform som tillåter alla sina användare fritt visa data och hämta data från deras plattform. Ofta är kunder låsta med en viss IoT som passar en viss plattform, men på Sensative tillåts man använda sina egna teknologier och prylar för att pusha sin data till Yggio plattformen. Det är denna data som vi ska integrera med sociala medier så att användare kan dela sin data för att få bättre kommunikation med kunder och användare.
 
-Baskrav:
+**Baskrav:**
 
 1. YSocial ska kunna autentisera en Yggio-användare och ta del av dess sensordata via Yggios API.
 2. På YSocials plattform ska en användare kunna välja vilka sensorer man vill integrera med Zapier vilket innebär att YSocial får en uppdatering av Yggio om sensor-datan uppdateras.
