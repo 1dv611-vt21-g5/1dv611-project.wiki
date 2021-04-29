@@ -11,6 +11,8 @@ För datalagring kommer MongoDB att användas
 - [JavaScript](https://developer.mozilla.org/sv-SE/docs/Web/JavaScript)
 - [React](https://reactjs.org/)
 - [Express](https://expressjs.com/)
+- [Postman](https://www.postman.com/)
+- [Jest](https://jestjs.io/)
 - [OAuth](https://en.wikipedia.org/wiki/OAuth)
 - [GitHub Projects](https://github.com/features/project-management/)
 - [GitHub Wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis)
