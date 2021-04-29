@@ -3,6 +3,11 @@ Som implementationsspråk kommer JavaScript att användas. Serversidan kommer at
 För datalagring kommer MongoDB att användas
 
 Övriga tekniker och verktyg som kommer användas:
+
+
+// TODO: Beskriv vad de olika teknikerna används för
+
+
 - [Yggio API](https://docs.ygg.io/sdk/#yggio-service-example)
 - [Twitter API](https://developer.twitter.com/en/docs)
 - [VS Code](https://code.visualstudio.com/)
