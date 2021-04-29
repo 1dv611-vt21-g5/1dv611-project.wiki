@@ -18,6 +18,9 @@ Test-data finns tillgänglig i [/backend/test](https://github.com/1dv611-vt21-g5
 ### Guide för att köra automatiska testerna
 // TODO
 
+## Manuella test cases
+// TODO
+
 ### Exempel Test Cases
 
 TC 1.1 
