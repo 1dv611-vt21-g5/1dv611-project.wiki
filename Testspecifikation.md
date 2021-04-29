@@ -4,15 +4,16 @@ Testarna kommer inledningsvis att göra en utforskande testning, då man söker 
 Testerna kommer att dokumenteras med test cases för att senare sammanställa resultaten i tabeller och i en matrix.
 Allt från säkerhet, prestanda och belastning kommer att testas. Dokumentationen utökas löpande.
 
-## Postman
-En postman kollektion finns tillgänglig i [/backend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test) för att testa delar APIt.
+## [Postman](https://www.postman.com/)
+En postman-kollektion finns tillgänglig i [/backend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test) för att testa delar av API:et.
 
-## Unit tests
+## Automatiska enhetstester
 Test-data finns tillgänglig i [/backend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test).
-TODO: specificera mera
+
+// TODO: specificera mera
 
 ### Guide för att köra automatiska testerna
-TODO
+// TODO
 
 ### Exempel Test Cases
 
@@ -20,12 +21,12 @@ TC 1.1
 Scenario: Starta lokal server
 
 Test steg:
-* Öppna programmet i din IDE
-* Kör kommandot i din terminal "npm start"
+* Öppna applikationen i din IDE.
+* Skriv kommandot `cd 1dv611-project/backend` i terminalen.
+* Skriv kommandot `npm start` i terminalen.
 
 Förväntat resultat:
-* Du är uppkopplad till localhost:3000
-*
+* Servern startar på localhost:9999.
 
 ## Exempel tabell
 
