@@ -1,9 +1,9 @@
 # Ysocial
 
 ## Kund med kontaktuppgifter
-Uppdragsgivare: **Sensative AB**
+**Uppdragsgivare:** [Sensative AB](https://sensative.com/)
 
-Kontaktperson: Fredrik Westman, fredrik@sensative.com
+**Kontaktperson:** Fredrik Westman, fredrik@sensative.com
 
 ## Uppdragstagare med kontaktuppgifter
 Lisa Veltman Hellinger, lv222fz@student.lnu.se
@@ -18,13 +18,13 @@ Filippa Jakobsson, fj222nq@student.lnu.se
 ## Bakgrund till projektets uppkomst
 
 ## Syfte med projektet
-Integrera Yggios´s API med Zappier.
+Skapa en integration mellan Yggio API och Twitter med hjälp av Zapier. Användare ska kunna dela specifik sensordata vid specifika tidpunkter från Yggio med Twitter.
 
 
 ## Projektets övergripande mål
-1. Integrera Yggios´s API med Zappier.
-2. Kunna dela data från Yggio med andra plattformar.
-3. Automatisera delandet av data via andra plattformar.
+1. Integrera Yggios API med Zapier.
+2. Kunna dela data från Yggio med Twitter.
+3. Automatisera delandet av data till Twitter.
 
 ## Resursplan
 TODO: Förklara lite om resurser från kunden
@@ -42,6 +42,7 @@ TODO?
 ## Kommunikationsplan
 #### Mot uppdragsgivare
 Veckovis avstämningsmöte varje onsdag. Det finns också möjlighet att ställa frågor i Slack eller via mail.
+Demo av projektet halvvägs in i projektet samt ca två veckor innan projektets slut.
 
 #### Inom gruppen
 Gruppen använder Slack som diskussionsplattform och planerar arbetet i GitHub Projects. Gruppen har möte på tisdagsförmiddagar där veckans arbete planeras och även ett möte med handledare på tisdagseftermiddagar för att få tips och råd.
