@@ -10,6 +10,7 @@ För datalagring kommer MongoDB att användas
 - [HTML5](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5) - Senaste standarden
 - [CSS3](https://www.w3schools.com/css/) - Senaste versionen
 - [JavaScript](https://developer.mozilla.org/sv-SE/docs/Web/JavaScript) - Som utvecklingsspråk
+- [ESLint](https://eslint.org/docs/developer-guide/code-conventions) - Kodstandard
 - [React](https://reactjs.org/) - Ramverk på klientsidan
 - [Express](https://expressjs.com/) - Ramverk på serversidan
 - [Postman](https://www.postman.com/) - Under utvecklingen, för att simulera uppdateringar och annat
