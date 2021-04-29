@@ -23,33 +23,33 @@ Stilen ska efterliknas referensen [Lime](http://phantom-themes.com/lime/theme/te
 
 # Kommunikation
 
-All kommunikation inom arbetsgruppen kommer ske via [Slack](https://slack.com/intl/en-se/downloads/windows) kanal: 1dv611-grupp-5.  
-Kommunikation via kund och Ysocial sker via mejl korrespondens samt via en inbjudbar Slack kanal. 
+All kommunikation inom arbetsgruppen kommer ske via [Slack](https://slack.com/intl/en-se/downloads/windows), kanal: 1dv611-grupp-5.  
+Kommunikation via kund och Ysocial sker via mejlkorrespondens samt via en inbjudbar Slackkanal. 
 
 # För utvecklare
 
-### Clona git-repot
+### Klona git-repot
 
-1. Skapa ett konto via GitHub för att få tillgång till Ysocial´s organisation.
+1. Skapa ett konto via [GitHub](https://github.com/) för att få tillgång till Ysocials organisation.
 
-2. Klona ner repot med hjälp utav SSH-nyckel [Lägg till SSH](https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+2. Klona ner repot med hjälp av SSH-nyckel [Lägg till SSH](https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
 
-3. Via IDE terminalen skriv: `git clone git@github.com:1dv611-vt21-g5/1dv611-project.git`
+3. I IDE-terminalen skriv kommandot `git clone git@github.com:1dv611-vt21-g5/1dv611-project.git`.
 
-4. Gå in i rätt katalog, skriv i terminalen cd 1dv611-project
+4. Gå in i rätt katalog, skriv kommandot `cd 1dv611-project` i terminalen.
 
-5. Skapa en egen branch via din IDE,  skriv i terminalen “`git checkout -b dev-DittNamn`”
+5. Skapa en egen branch via din IDE, skriv i terminalen `git checkout -b dev-DittNamn`.
 
-6. Skriver git branch i din terminal för att se så du är rätt.
+6. Skriv kommandot `git branch` i terminalen för att kontrollera att du är i rätt branch.
 
-Exempel utskrift: 
+Exempelutskrift: 
 `*dev-DittNamn`
 `master`
 
 
 ### Kör appen lokalt
 
-7. För att starta appen lokalt för utvecklingssyfte, starta appen enligt följande:
+7. För att starta appen lokalt, för utvecklingssyfte, starta appen enligt följande kommandon:
 
 `cd 1dv611-project/backend`
 
@@ -65,11 +65,11 @@ och
 
 ### Välj arbetsuppgifter 
 
-9. Välj nuvarande iteration och välj en uppgift "To Do" i listan i [projects](https://github.com/1dv611-vt21-g5/1dv611-project/projects).
+9. Välj nuvarande iteration och välj en uppgift "To Do" i listan i [Projects](https://github.com/1dv611-vt21-g5/1dv611-project/projects).
 
 10. Markera uppgiften som påbörjad (In Progress) i nuvarande iteration och arbeta med uppgiften.
 
-11. När du är klar, markera uppgiften som avslutad i [projects](https://github.com/1dv611-vt21-g5/1dv611-project/projects), i nuvarande iteration.
+11. När du är klar, markera uppgiften som avslutad i [Projects](https://github.com/1dv611-vt21-g5/1dv611-project/projects), i nuvarande iteration.
 
 ### Uppdatera repo
 
@@ -83,4 +83,4 @@ Applikationens serversida kommer att produktionssättas på Heroku och klientsid
 
 
 # Versionshantering
-Vi kommer att jobba med GitHub både när det kommer till kod och planering för det är bra när det kommer till versionshantering. Alla kan jobba med samma dokument, det finns en historik och man kan se vem som gjort vad.
+GitHub används både för kod, dokumentation och planering för att kunna versionshantera allt vi gör. Alla i teamet kan jobba med samma dokument, det finns  historik så att man kan se vem som gjort vad och eventuellt backa tillbaks om det är nödvändigt.
