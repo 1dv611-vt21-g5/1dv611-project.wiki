@@ -1,11 +1,11 @@
 # Tekniker
 Som implementationsspråk kommer JavaScript att användas. Serversidan kommer att utgöras av en NodeJS-plattform med Express som ramverk. Klientsidan kommer att implementeras med React som ramverk.
-För datalagring kommer MongoDB att användas
+För datalagring kommer MongoDB att användas.
 
 Övriga tekniker och verktyg som kommer användas finns länkade nedan. Klicka på ett verktyg eller teknik för att få reda på mer om hur det används:
 
 - [Yggio API](https://docs.ygg.io/sdk/#yggio-service-example) - För att få tag på data från Yggio-plattformen
-- [Zapier](https://zapier.com/) - Som mellanhand i integrationen mellan Yggio och Twitter
+- [Zapier](https://zapier.com/) - Som mellanhand i integrationen mellan Yggio och Twitter (eller andra plattformar)
 - [VS Code IDE](https://code.visualstudio.com/) - Som utvecklingsmiljö
 - [HTML5](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5) - Senaste standarden
 - [CSS3](https://www.w3schools.com/css/) - Senaste versionen
