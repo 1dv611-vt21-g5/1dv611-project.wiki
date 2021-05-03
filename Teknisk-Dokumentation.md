@@ -92,6 +92,8 @@ och
 # Backend projektstruktur
 [Förklaringsmodell](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Projektstruktur) över hur applikationen är uppbyggd på serversidan.
 
+[Flowdiagram](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Flow-diagram) över hur applikationens viktigaste Use Case-flöden ser ut.
+
 
 # Produktion
 Applikationens serversida kommer att produktionssättas på Heroku och klientsidan på Netlify.
@@ -99,3 +101,4 @@ Applikationens serversida kommer att produktionssättas på Heroku och klientsid
 
 # Versionshantering
 GitHub används både för kod, dokumentation och planering för att kunna versionshantera allt vi gör. Alla i teamet kan jobba med samma dokument, det finns  historik så att man kan se vem som gjort vad och eventuellt backa tillbaks om det är nödvändigt.
+Google Docs används också i viss utsträckning och på samma sätt som GitHub med versionshantering.
