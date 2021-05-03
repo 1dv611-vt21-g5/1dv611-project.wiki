@@ -12,3 +12,7 @@
 * [Risklista](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Risklista)
 
 * [Testspecifikation](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Testspecifikation)
+
+* [Tidsplan](https://docs.google.com/spreadsheets/d/1AQXtHW4mvW6z73T20wnRPK9zvk6GGy0q9LLhydP6Jk0/edit#gid=0)
+
+
