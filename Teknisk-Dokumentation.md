@@ -13,7 +13,7 @@ För datalagring kommer MongoDB att användas.
 - [ESLint](https://eslint.org/docs/developer-guide/code-conventions) - Kodstandard
 - [React](https://reactjs.org/) - Ramverk på klientsidan
 - [Express](https://expressjs.com/) - Ramverk på serversidan
-- [Postman](https://www.postman.com/) - Under utvecklingen, för att simulera uppdateringar och annat
+- [Postman](https://www.postman.com/) - Under utvecklingen och testning, för att simulera uppdateringar och annat
 - [Jest](https://jestjs.io/) - Testramverk
 - [MongoDB](https://www.mongodb.com/2) - Datalagring
 - [OAuth](https://en.wikipedia.org/wiki/OAuth) - För inloggning
