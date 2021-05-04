@@ -9,7 +9,7 @@ För datalagring kommer MongoDB att användas.
 - [CSS3](https://www.w3schools.com/css/) - Senaste versionen
 - [JavaScript](https://developer.mozilla.org/sv-SE/docs/Web/JavaScript) - Som utvecklingsspråk
 - [React](https://reactjs.org/) - Ramverk på klientsidan
-- [Next.js](https://jestjs.io/) - Ramverk för react (klientsidan)
+- [Next.js](https://nextjs.org/) - Ramverk för react (klientsidan)
 - [Netlify](https://www.netlify.com/) - Produktionssättning för klientsidan
 - [Chakra UI](https://chakra-ui.com/) - Komponent-bibliotek frontend för React
 
