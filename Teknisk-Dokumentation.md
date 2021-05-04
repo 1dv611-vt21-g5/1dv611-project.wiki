@@ -4,31 +4,43 @@ För datalagring kommer MongoDB att användas.
 
 Övriga tekniker och verktyg som kommer användas finns länkade nedan. Klicka på ett verktyg eller teknik för att få reda på mer om hur det används:
 
-- [Yggio API](https://docs.ygg.io/sdk/#yggio-service-example) - För att få tag på data från Yggio-plattformen
-- [Zapier](https://zapier.com/) - Som mellanhand i integrationen mellan Yggio och Twitter (eller andra plattformar)
-- [VS Code IDE](https://code.visualstudio.com/) - Som utvecklingsmiljö
+## Klientsidan 
 - [HTML5](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5) - Senaste standarden
 - [CSS3](https://www.w3schools.com/css/) - Senaste versionen
 - [JavaScript](https://developer.mozilla.org/sv-SE/docs/Web/JavaScript) - Som utvecklingsspråk
-- [ESLint](https://eslint.org/docs/developer-guide/code-conventions) - Kodstandard
 - [React](https://reactjs.org/) - Ramverk på klientsidan
+- [Next.js](https://jestjs.io/) - Ramverk för react (klientsidan)
+- [Netlify](https://www.netlify.com/) - Produktionssättning för klientsidan
+- [Chakra UI](https://chakra-ui.com/) - Komponent-bibliotek frontend för React
+
+## Serversidan
+- [Node.js](https://nodejs.org/en/) - Server (javascriptmotor)
+- [JavaScript](https://developer.mozilla.org/sv-SE/docs/Web/JavaScript) - Som utvecklingsspråk
 - [Express](https://expressjs.com/) - Ramverk på serversidan
+- [Heroku](https://www.heroku.com/) - Produktionssättning för serversidan
+
+## Utvecklingsverktyg 
+- [VS Code IDE](https://code.visualstudio.com/) - Som utvecklingsmiljö
+- [Git](https://git-scm.com/) - För versionshantering
+- [Ngrok](https://ngrok.com/) - I utvecklingssyfte, eftersom vi kör applikationen lokalt
+
+## Testning
+- [ESLint](https://eslint.org/docs/developer-guide/code-conventions) - Kodstandard
 - [Postman](https://www.postman.com/) - Under utvecklingen och testning, för att simulera uppdateringar och annat
 - [Jest](https://jestjs.io/) - Testramverk
-- [MongoDB](https://www.mongodb.com/2) - Datalagring
-- [OAuth](https://en.wikipedia.org/wiki/OAuth) - För inloggning
+
+## Dokumentation 
 - [GitHub Projects](https://github.com/features/project-management/) - För iterationsplanering
 - [GitHub Wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis) - För dokumentation av projektet
 - [Google Sheets](https://www.google.com/sheets/about/) - För tidsrapportering och tidsplan
-- [Git](https://git-scm.com/) - För versionshantering
-- [Ngrok](https://ngrok.com/) - I utvecklingssyfte, eftersom vi kör applikationen lokalt
-- [Netlify](https://www.netlify.com/) - Produktionssättning för klientsidan
-- [Heroku](https://www.heroku.com/) - Produktionssättning för serversidan
 
-## UI och stil
+## Övrigt
+- [Yggio API](https://docs.ygg.io/sdk/#yggio-service-example) - För att få tag på data från Yggio-plattformen
+- [Zapier](https://zapier.com/) - Som mellanhand i integrationen mellan Yggio och Twitter (eller andra plattformar)
+- [MongoDB](https://www.mongodb.com/2) - Datalagring
+- [OAuth](https://en.wikipedia.org/wiki/OAuth) - För inloggning
 
-Komponent-bibliotek frontend för React: [Chakra UI](https://chakra-ui.com/)
-
+## Stil 
 Stilen ska efterliknas referensen [Lime](http://phantom-themes.com/lime/theme/templates/admin1/) i så stor utsträckning som möjligt.
 
 # Kommunikation
