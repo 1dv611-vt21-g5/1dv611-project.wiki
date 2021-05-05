@@ -77,11 +77,15 @@ Exempelutskrift:
 
 `cd 1dv611-project/backend`
 
+`npm install`
+
 `npm start`
 
 och
 
 `cd 1dv611-project/frontend`
+
+`npm install`
 
 `npm run dev`
 
