@@ -15,4 +15,4 @@
 
 * [Tidsplan](https://docs.google.com/spreadsheets/d/1AQXtHW4mvW6z73T20wnRPK9zvk6GGy0q9LLhydP6Jk0/edit#gid=0)
 
-
+[Power point presentation](https://docs.google.com/presentation/d/1wuKl4Nm9mtpYAZTfrl__NF2nqGidDElDlyMTm5uWk34/edit#slide=id.gd49468ab15_0_126) som användes för grupp-presentationerna for elaboration-fasen.
