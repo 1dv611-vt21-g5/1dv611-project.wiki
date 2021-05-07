@@ -1,2 +1,3 @@
 1. Vi kan inte hitta en implementation av unsubscribe i varken [exempelappen](https://gitlab.com/sensative/yggio-service-example/-/blob/master/backend/src/api/routes/subscriptions/controller.js) eller i [Yggio-connect](https://gitlab.com/sensative/yggio-packages/yggio-connect/-/blob/master/src/routes.js) modulen 
 2. Beskrivningen av "[publisher](https://docs.ygg.io/publisher/)" är lite vag. Svårt att veta vad Object i request body kommer se ut. 
+3. Subscription och channels borde kanske heta samma? 
