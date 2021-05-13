@@ -19,7 +19,7 @@ Test-data finns tillgänglig i [/backend/test](https://github.com/1dv611-vt21-g5
 // TODO
 
 ## Manuella test cases
-// TODO
+[Test cases](https://docs.google.com/document/d/1Sj7wGXmEPzfLWcVRAHK9yTHsFLTwCTUrTu0QWLPHYBc/edit?usp=sharing)
 
 ### Exempel Test Cases
 
