@@ -1,6 +1,8 @@
 # Innehåll
 
 * **[Funktionalitet](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#funktionalitet)** - Hur applikationen fungerar
+  * **[Configuration Flow](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation/_edit#1-configuration-flow)** - Bildlig översikt av hur man konfigurerar och aktiverar en prenumeration på en IoT-device.
+  * **[Device Updates Flow](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation/_edit#2-device-updates-flow)** - Kodnära översikt av vad som sker när en prenumeration till Yggio rapporterar ny data 
 * **[Teknik och verktyg](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#teknik-och-verktyg)** - Vad applikationen är byggd med
 * **[För utvecklare](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#f%C3%B6r-utvecklare)** - Hur vi har jobbat i teamet och hur du kan bidra
 
