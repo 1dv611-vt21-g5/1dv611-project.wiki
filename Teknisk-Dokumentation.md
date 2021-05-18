@@ -216,7 +216,7 @@ Beskriver hierarkin i dataflödet - Yggio skickar sina updates per IoT-device, n
   
 Detta leder i praktiken till en dubbelt nästlad loop när en device update kommer in, vilket kan vara bra att känna till:
 ```JS
-// gravt förenklat, med felaktiga metodnamn, vi använder dessutom await Promise.all(map => ... istället för forEach i riktiga appen
+// gravt förenklat, med felaktiga metodnamn, vi använder dessutom await Promise.all(map istället för forEach i riktiga appen
 
 const sendUpdate = (deviceUpdate) => {
   const nodes = getNodes({ deviceId: deviceUpdate.deviceId })
@@ -244,12 +244,47 @@ Frontend-applikationen är i grunden ganska simpel med bara fyra egentliga use c
 3. Möjlighet att hämta en API-nyckel som kan användas hos Zapier (och resetta denna för att få en ny)
 4. Möjlighet att läsa kort om projektet
 
-Detta speglar sig i implementationen där varje use case har en egen route i `/pages`-mappen:
+Detta speglar sig i implementationen där varje use case har en egen route:
 
 * `/` - För login med OAuth
 * `/devices` - För att se och konfigurera IoT-devices
 * `/user` - För att se sin användareinfo samt API-nyckel
 * `/about` - Där vi kort beskriver projektet och vilka vi är som gjort det
+
+Detta är enkelt i Next.js, där varje `.js`-fil placerad i `/pages`-mappen automatiskt bildar en route beroende på vad den heter (`/about` heter då `about.js`, `/` heter `index.js`). 
+
+I stället för att använda en global state-lösning som Redux förlitar vi oss i stället på vårt datahämtningsbibliotek `swr`. `swr` har en inbyggd global cache för varje anrop den gör, vilket gör att man kan komma åt datan via deras inbyggda hooks även mellan anrop (man kan till och med använda en "hämta data" hook som man explicit säger enbart ska förlita sig på cache och aldrig prata med internet) - man slipper helt enkelt all boilerplate som det innebär att hantera och lagra hämtad data i state.
+
+Relaterat till `swr` så använder vi `axios` för att göra "aktiva" requests mot vårt API, t.ex. POST, PUT, etc.
+Detta leder dock till ett problem: Hur löser vi problemet med att uppdatera UI:t när en POST om att t.ex. aktivera en subscription skickas ut, när `swr` är ett ganska passivt sätt att hämta data på och vi inte har en state store vi kan manipulera?
+
+`swr` har bl. a. möjlighet att automatiskt "polla" efter ny data (att subscriptionen nu är aktiv t.ex.) vid ett visst tidsintervall, men det kan verkar laggigt om intervallet är 5 sekunder och man aktiverar en subscription precis efter en uppdatering - att behöva vänta 4+ sekunder på att UI:t uppdaterar är inte så trevligt. För att få bukt på detta returnar varje swr-hook en funktion som heter `mutate` som man kan använda för att omedelbart mutera cachen samt aktivera en omhämtning. UI:t uppdaterar sig då omedelbart medan den väntar på "bekräftelse" från API:t.
+
+Ett lite konstlat exempel på en React-komponent:
+
+```JS
+...
+const { data, mutate } = useSWR('/devices/23')
+
+const activateSubscription = () => {
+  axios.put('/devices/23', { subscribed: true })
+  mutate('/devices/23', {...data, subscribed: true})
+}
+
+return (
+<div>
+  <p>{data.subscribed}</p> // false till att börja med
+  <button onClick={activateSubscription}>Subscribe</button>
+</div>
+)
+
+// När knappen klickas ändras data.subscribed omedelbart till true medan swr gör ett anrop till API:t för att bekräfta
+// Om anropet gått igenom som det ska bekräftas subscribed: true och det ligger kvar, men om något gått fel fångar omhämtningen detta
+// och ställer tillbaka vår mutation till sitt egentliga värde i API:t (i det här fallet false) 
+```
+
+
+Förutom det har vi ett formulär för device-inställningar som är ganska komplicerat (och borde refaktoreras) och en del UX-relaterade grejer (relaterade till Chakra UI) som ev. är lite kluriga, men i övrigt är det en väldigt standard React-app. 
 
 # Teknik och verktyg
 
@@ -276,7 +311,10 @@ Ett "utility-first" komponentramverk i samma anda som Tailwind CSS, kommer med b
 I stil med Apollo Client eller React Query, hämtar data och använder en intern cache för att lagra denna och göra tillgänglig till hela appen, med automatisk (programmerbar) omhämtning. Tillåter oss att helt skita i globala state-lösningar som Redux, vi använder SWRs cache i stället.
 - [axios](https://www.npmjs.com/package/axios) - HTTP-request bibliotek
 
-Används när vi vill göra "aktiva" HTTP-anrop, typ POST, PUT, etc. SWR lämpar sig enbart för GET. SWR har dock metoder man kan använda i anslutning till POST-requests för att uppdatera den interna cachen direkt medan man väntar på omhämtning. Leder till omedelbara resultat i UIn utan behöva mixtra med state själv. 
+Används när vi vill göra "aktiva" HTTP-anrop, typ POST, PUT, etc. SWR lämpar sig enbart för GET. SWR har dock metoder man kan använda i anslutning till POST-requests för att uppdatera den interna cachen direkt medan man väntar på omhämtning. Leder till omedelbara resultat i UIn utan behöva mixtra med state själv.
+- [react-json-view](https://github.com/mac-s-g/react-json-view) - React-komponent för att rendera JSON
+
+Används i device-listan, både för att enkelt rendera hur den råa datan från en device ser ut, men även i formuläret där man kan välja datapunkter. 
 
 ## Serversidan
 - [Express](https://expressjs.com/) - Ramverk på serversidan
