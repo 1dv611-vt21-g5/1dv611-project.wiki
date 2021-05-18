@@ -64,6 +64,7 @@ Beskriver vad som sker när man konfigurerat en IoT-device och Yggio-plattformen
 När vi skapar en subscription i steg 3 av Configuration Flow ovan sker framför allt två saker:
 - Det skapas ett Node-objekt i vår databas där användarens konfigurationsinställningar sparas, ett Node-objekt kan se ut så här internt:
 ```JS
+// typical Node
 {
 _id: ObjectId,
 owner: ObjectId, // pekar mot en User
@@ -101,7 +102,7 @@ Dessa device updates kommer i formatet:
 
 Där `iotnode` innehåller ett snapshot av hela IoT-devicens state vid tillfället för uppdateringen, således är det egentligen bara den vi är intresserade av. Här är ett exempel på hur ett `iotnode`-objekt kan se ut live:
 ```JSON
-    "iotnode": {
+   "iotnode": {
       "_id": "60892972c07cb300069e4691",
       "nodeType": "SimpleDevice",
       "__v": 0,
@@ -119,6 +120,62 @@ Där `iotnode` innehåller ett snapshot av hela IoT-devicens state vid tillfäll
       "version": 17
     }
 ```
+
+### 2. Querya databasen efter aktiva subscriptions/Nodes
+
+När då en update kommer in, som i exemplet ovan, tar vi ut alla aktiva Nodes ur databasen för just denna device (`yggioId`). Vi itererar sedan över dessa:
+
+### 3. Omvandla data efter vad som finns i Node
+
+För varje Node går vi igenom `iotnode`-objektet och plockar ut dem valda datapunkterna. Det är här `dataValues` i Noden kommer in, för varje `dataValue` använder vi en rekursiv funktion för att hämta ut den aktuella datan i det (ibland djupt nästlade) `iotnode`-objektet. Den funktionen är definierad så här: 
+```JS
+/**
+ * Iterates through a nested object step-by-step to return a value
+ *
+ * @param {object} object A nested object to parse, f.e. `{ a: { b: { c: 25 }}}`
+ * @param {string[]} pathsArray An array of field names to step through, f.e. `['a', 'b', 'c']`
+ * @returns The value of the final key in pathsArray, f.e. `25`
+ */
+const getNestedValue = (object, pathsArray) => {
+  if (pathsArray.length === 1) {
+    return object[pathsArray[0]]
+  }
+  const innerObject = object[pathsArray[0]]
+  const innerArray = [...pathsArray.slice(1)] // returns prev array with first item removed
+  return getNestedValue(innerObject, innerArray)
+}
+```
+_Rekursion valdes framför enklare dot- eller bracket-notering eller en `reduce`-baserad lösning för att enkelt kunna hantera både objekt och arrays av arbiträr längd. Den må vara i O(n) jämfört med enkel dot-noterings O(1), men det verkar även Lodash (object) `_.get` (som vi inte kände till när vi skrev koden) vara så det nöjer vi oss med._
+
+Allting sammanställs i ett slutgiltigt `update`-objekt på detta vis:
+
+```JS
+    const update = {
+      id: node.yggioId,
+      name: node.displayName,
+      data: {}
+    }
+
+    node.dataValues.forEach(dataValue => {
+      update.data[dataValue.name] = { displayName: dataValue.displayName, value: getNestedValue(data, dataValue.path) }
+    })
+
+    // {
+    //   id: ObjectId,
+    //   name: 'Lux 1',
+    //   data: {
+    //     luminance: {
+    //       displayName: 'Luminance',
+    //       value: 0.54
+    //     },
+    //     temperature: {
+    //       displayName: 'Temperature',
+    //       value: 45.6
+    //     }
+    //   }
+    // }
+```
+
 
 
 ## 3. Data Flow Hierarchy
