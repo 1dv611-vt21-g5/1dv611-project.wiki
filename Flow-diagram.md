@@ -7,6 +7,5 @@ OBS! 3A är ännu ej implementerat.
 
 Vi har även ett alternativt diagram som visar på lite samma sak, med tankar kring att skicka uppdateringar även utan att Yggio meddelat baserat på ett MaxInterval (detta är också väldigt provisoriskt och kommer troligen ändras):
 
-[Flow diagram 2](https://files.slack.com/files-pri/T0347K4GQ-F02079T3VQC/image.png)
 
-![Flow diagram 2](https://files.slack.com/files-pri/T0347K4GQ-F02079T3VQC/image.png)
+![Flow diagram 2](https://i.imgur.com/SkZsHku.png)
