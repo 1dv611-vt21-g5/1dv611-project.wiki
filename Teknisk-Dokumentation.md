@@ -1,23 +1,54 @@
 # Tekniker
-Som implementationsspråk kommer JavaScript att användas. Serversidan kommer att utgöras av en NodeJS-plattform med Express som ramverk. Klientsidan kommer att implementeras med React som ramverk.
-För datalagring kommer MongoDB att användas.
 
-Övriga tekniker och verktyg som kommer användas finns länkade nedan. Klicka på ett verktyg eller teknik för att få reda på mer om hur det används:
+Vid projektets start fick vi reda på att Sensative erbjöd ett SDK för sin plattform, denna bestod egentligen av en enklare klient/server-applikation byggd med React och Express tillsammans med ett bibliotek för att kommunicera med deras API. För enkelhets skull valde vi att basera vår applikation på denna SDK, då alla gruppmedlemmar redan var bekanta med Express och ett flertal jobbat med React tidigare. Projektet är alltså helt implementerat i Javascript.
+
+Vid närmre efterforskning visade det sig att frontend-klienten var byggd med en relativt utdaterad version av React, så vi valde att helt skrota den och omimplementera den med den senaste versionen av Next.js (och således senaste versionen av React). Detta för att ge oss tillgång till funktionalitet så som React hooks, Next.js grymma router och möjligheten att statiskt generera vissa routes.
+
+För datalagring valdes MongoDB tillsammans med ORM-biblioteket Mongoose då alla gruppmedlemmar var väl bekanta med detta.
+
+Övriga tekniker och verktyg som kommer användas finns länkade nedan med kort motivering. Klicka på ett verktyg eller teknik för att få reda på mer om hur det används:
 
 ## Klientsidan 
-- [HTML5](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5) - Senaste standarden
-- [CSS3](https://www.w3schools.com/css/) - Senaste versionen
-- [JavaScript](https://developer.mozilla.org/sv-SE/docs/Web/JavaScript) - Som utvecklingsspråk
-- [React](https://reactjs.org/) - Ramverk på klientsidan
-- [Next.js](https://nextjs.org/) - Ramverk för react (klientsidan)
-- [Netlify](https://www.netlify.com/) - Produktionssättning för klientsidan
+- [React](https://reactjs.org/) - Ramverk på klientsidan 
+
+För att snabbt kunna skapa en detaljerad interaktiv frontend.
+- [Next.js](https://nextjs.org/) - Ramverk ovanpå React (klientsidan)
+
+För dess router samt andra smidiga lösningar som underlättar vid utveckling av React-appar, t.ex. statisk generering, bild-optimering, etc.
 - [Chakra UI](https://chakra-ui.com/) - Komponent-bibliotek frontend för React
 
+Ett "utility-first" komponentramverk i samma anda som Tailwind CSS, kommer med bra defaults men är superenkelt att anpassa med hjälp av s.k. style props (`<Box p="2rem" backgroundColor="red.400>Hej</Box>` ger en div med 2 rem padding och röd bakgrundsfärg. Har bra inbyggda verktyg för att minska slutgiltig .css-storlek i appen, då den ansar bort oanvända attribut ur slutgiltiga js-bundeln.
+- [SWR](https://swr.vercel.app/) - Datahämntnings-bibliotek 
+
+I stil med Apollo Client eller React Query, hämtar data och använder en intern cache för att lagra denna och göra tillgänglig till hela appen, med automatisk (programmerbar) omhämtning. Tillåter oss att helt skita i globala state-lösningar som Redux, vi använder SWRs cache i stället.
+- [axios](https://www.npmjs.com/package/axios) - HTTP-request bibliotek
+
+Används när vi vill göra "aktiva" HTTP-anrop, typ POST, PUT, etc. SWR lämpar sig enbart för GET. SWR har dock metoder man kan använda i anslutning till POST-requests för att uppdatera den interna cachen direkt medan man väntar på omhämtning. Leder till omedelbara resultat i UIn utan behöva mixtra med state själv. 
+
 ## Serversidan
-- [Node.js](https://nodejs.org/en/) - Server (javascriptmotor)
-- [JavaScript](https://developer.mozilla.org/sv-SE/docs/Web/JavaScript) - Som utvecklingsspråk
 - [Express](https://expressjs.com/) - Ramverk på serversidan
-- [Heroku](https://www.heroku.com/) - Produktionssättning för serversidan
+
+För enkelhets skull och för att SDK-appen redan var implementerad i Express
+
+- [yggio-connect](https://www.npmjs.com/package/yggio-connect) - API-bibliotek
+
+Tillhandahållet av Sensative, innehåller färdiga metoder för att interagera med Yggios API - inkl. access/refresh-token funktionalitet.
+
+- [axios](https://www.npmjs.com/package/axios) - HTTP-request bibliotek
+
+Används när vi vill göra anrop utanför den vanliga request/response-cykeln, t.ex. när en device-uppdatering kommer in och vi ska POSTa data till alla webhooks.
+
+- [Mongoose och MongoDB](https://www.npmjs.com/package/mongoose) - ODM och DB
+
+Används för datalagring, vald eftersom alla i gruppen var bekväma med det och använt det tidigare.
+
+## Hosting
+- [Netlify](https://www.netlify.com/) - Produktionssättning för klientsidan
+
+Enkel "one-click" deploy via Git, har också generös gratis-tier
+- [Heroku](https://www.heroku.com/) - Produktionssättning för serversidan 
+
+Samma som ovan :)
 
 ## Utvecklingsverktyg 
 - [VS Code IDE](https://code.visualstudio.com/) - Som utvecklingsmiljö
