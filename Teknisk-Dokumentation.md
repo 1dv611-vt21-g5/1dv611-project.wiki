@@ -110,6 +110,18 @@ och
 
 [Flowdiagram](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Flow-diagram) över hur applikationens viktigaste Use Case-flöden ser ut.
 
+# Dataflöde
+Nedan beskriver hur appen fungerar generellt, en uppdaterad version av våra tidigare flödesdiagram, förklaringar nedanför:
+![](https://i.imgur.com/A2tQTCz.png)
+
+### 1. Configuration Flow
+Beskriver hur man inledningsvis loggar in i vår plattform och aktiverar + konfigurerar IoT-sensorer man vill skicka vidare till Zapier.
+### 2. Device Updates Flow
+Beskriver vad som sker när man konfigurerat en IoT-device och Yggio-plattformen skickar en webhook med datauppdatering.
+### 3. Data Flow Hierarchy
+Beskriver hierarkin i dataflödet - Det finns bara en specifik Device (IoT-sensor), men varje användare kan konfigurera denna på olika sätt beroende på vad dem vill använda den till i Zapier, vissa kanske bara vill skicka temperaturen, andra vill skicka temperatur + luftfuktighet, osv. Dessa kallar vi för Nodes. Varje användare kan i sin tur skapa hur många Zaps dem vill, även om dessa använder samma Node - man kanske både vill Twittra och skriva på Slack.
+
+
 
 # Produktion
 Applikationens serversida kommer att produktionssättas på Heroku och klientsidan på Netlify.
