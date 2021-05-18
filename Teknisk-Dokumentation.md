@@ -17,52 +17,51 @@ Detta sker framförallt i vår frontend, stegen ser ut så här (klickar för at
 
 ### 1. Logga in via OAuth:
 
-<a href="https://i.imgur.com/xOS9WmG.png"><img src="https://i.imgur.com/xOS9WmG.png" width="300"></a> => <img src="https://i.imgur.com/JZPz5qu.png" height="500">
+<a href="https://i.imgur.com/xOS9WmG.png"><img src="https://i.imgur.com/xOS9WmG.png" width="300"></a> => <a href="https://i.imgur.com/JZPz5qu.png"><img src="https://i.imgur.com/JZPz5qu.png" height="300"></a>
 
 ### 2. IoT devices hämtas från Yggio:
 
-<img src="https://i.imgur.com/BttOAli.png" height="500">
+<a href="https://i.imgur.com/BttOAli.png"><img src="https://i.imgur.com/BttOAli.png" width="300"></a>
 
 ### 3. Konfigurera en device, här kan man välja att ge den ett bättre displayName samt välja vilka datafält som faktiskt är intressanta (och byta namn på även dessa), sedan aktivera prenumerationen (detta skapar en s.k. Node i vår backend):
 
-<img src="https://i.imgur.com/Gwm7Zxg.png" height="600">
+<a href="https://i.imgur.com/Gwm7Zxg.png"><img src="https://i.imgur.com/Gwm7Zxg.png" width="300"></a>
 
-**3a. Före**
+3a. Före
 
-<img src="https://i.imgur.com/WGhNUZb.png" height="600">
+<a href="https://i.imgur.com/WGhNUZb.png"><img src="https://i.imgur.com/WGhNUZb.png" width="300"></a>
 
-**3b. Efter inställningar**
+3b. Efter inställningar
 
-<img src="https://i.imgur.com/3O2kYik.png" height="600">
+<a href="https://i.imgur.com/3O2kYik.png"><img src="https://i.imgur.com/3O2kYik.png" width="300"></a>
 
-**3c. Efter aktivering**
+3c. Efter aktivering
 
 ### 4. Kopiera API-nyckeln ur vårt UI och lägg till i Zapier för att dem ska kunna autentisera sina API-anrop mot oss:
 
-<img src="https://i.imgur.com/DFnUjDE.png" height="500">
+<a href="https://i.imgur.com/DFnUjDE.png"><img src="https://i.imgur.com/DFnUjDE.png" width="300"></a>
 
 ### 5. Skapa en Zap i Zapier som utnyttjar den nyskapade prenumerationen på en device:
 
-<img src="https://i.imgur.com/qwBmvyl.png" height="600">
+<a href="https://i.imgur.com/qwBmvyl.png"><img src="https://i.imgur.com/qwBmvyl.png" width="300"></a>
 
 **5a. Välj vilken subscribad device att använda**
 
-<img src="https://i.imgur.com/583hqhe.png" height="600">
+<a href="https://i.imgur.com/583hqhe.png"><img src="https://i.imgur.com/583hqhe.png" width="300"></a>
 
 **5b. Verifiera att sample-datan ser ut att vara i rätt format**
 
-<img src="https://i.imgur.com/gnH8J22.png" height="600">
+<a href="https://i.imgur.com/gnH8J22.png"><img src="https://i.imgur.com/gnH8J22.png" width="300"></a>
 
 **5c. Konfigurera en action med triggern, I det här fallet skapar vi en tweet**
 
-<img src="https://i.imgur.com/dcylqD2.png" height="600">
+<a href="https://i.imgur.com/dcylqD2.png"><img src="https://i.imgur.com/dcylqD2.png" width="300"></a>
 
 **5c. Testa och aktivera Zappen**
 
 ### 6. Klart! När Yggio uppdaterar med ny data behandlar vi detta och skickar sedan vidare till Zapier via Webhook (se Device Updates Flow) och Zappen körs.
 
-<img src="https://i.imgur.com/G9OTWqh.png" height="600"> 
-
+<a href="https://i.imgur.com/G9OTWqh.png"><img src="https://i.imgur.com/G9OTWqh.png" width="300"></a>
 
 ## 2. Device Updates Flow
 Beskriver vad som sker när man konfigurerat en IoT-device och Yggio-plattformen skickar en webhook med datauppdatering.
