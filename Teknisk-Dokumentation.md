@@ -204,14 +204,14 @@ Detta leder i praktiken till en dubbelt nästlad loop när en device update komm
 // gravt förenklat, med felaktiga metodnamn, vi använder dessutom await Promise.all(map => ... istället för forEach i riktiga appen
 
 const sendUpdate = (deviceUpdate) => {
-  const nodes = getNodes()
+  const nodes = getNodes({ deviceId: deviceUpdate.deviceId })
 
   nodes.forEach(node => {
     const parsedData = parse(node, deviceUpdate)
-    const zapierHooks = getHooks()
+    const zapierHooks = getHooks({ owner: node.owner, deviceId: node.yggioId })
 
     zapierHooks.forEach(hook => {
-      http.POST(hook.target_url, parsedData)
+      http.POST(hook.target_url, parsedData) // till Zapier
     })
   })
 }
