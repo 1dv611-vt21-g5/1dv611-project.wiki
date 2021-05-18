@@ -1,3 +1,74 @@
+# Funktionalitet
+
+Det huvudsakliga use caset för vår applikation är att möjliggöra kommunikation mellan Sensatives Yggio IoT-plattform och automationsplattformen Zapier - tanken är att när t.ex. en IoT-sensor rapporterar att temperaturen ökat, skickas detta sedan till oss via webhook där vi parsear datan och skickar vidare den till Zapier, där en användare sedan tidigare satt upp en s.k. Zap som tar datan och skriver en tweet om det (eller vad som helst som går att göra via Zapier).
+
+Nedan beskriver hur appen fungerar generellt, en uppdaterad version av våra tidigare flödesdiagram, förklaringar med bilder nedanför:
+
+![](https://i.imgur.com/A2tQTCz.png)
+[Stor version](https://i.imgur.com/A2tQTCz.png)
+
+## 1. Configuration Flow
+Beskriver hur man inledningsvis loggar in i vår plattform och aktiverar + konfigurerar IoT-sensorer man vill skicka vidare till Zapier.
+
+Detta sker framförallt i vår frontend, stegen ser ut så här:
+
+### 0. Välj vår app bland Yggios appar/integrationer:
+<img src="https://i.imgur.com/IxGvKRc.png" height="500">
+
+### 1. Logga in via OAuth:
+
+<img src="https://i.imgur.com/xOS9WmG.png" height="500"> => <img src="https://i.imgur.com/JZPz5qu.png" height="500">
+
+### 2. IoT devices hämtas från Yggio:
+
+<img src="https://i.imgur.com/BttOAli.png" height="500">
+
+### 3. Konfigurera en device, här kan man välja att ge den ett bättre displayName samt välja vilka datafält som faktiskt är intressanta (och byta namn på även dessa), sedan aktivera prenumerationen (detta skapar en s.k. Node i vår backend):
+
+<img src="https://i.imgur.com/Gwm7Zxg.png" height="600">
+
+**3a. Före**
+
+<img src="https://i.imgur.com/WGhNUZb.png" height="600">
+
+**3b. Efter inställningar**
+
+<img src="https://i.imgur.com/3O2kYik.png" height="600">
+
+**3c. Efter aktivering**
+
+### 4. Kopiera API-nyckeln ur vårt UI och lägg till i Zapier för att dem ska kunna autentisera sina API-anrop mot oss:
+
+<img src="https://i.imgur.com/DFnUjDE.png" height="500">
+
+### 5. Skapa en Zap i Zapier som utnyttjar den nyskapade prenumerationen på en device:
+
+<img src="https://i.imgur.com/qwBmvyl.png" height="600">
+
+**5a. Välj vilken subscribad device att använda**
+
+<img src="https://i.imgur.com/583hqhe.png" height="600">
+
+**5b. Verifiera att sample-datan ser ut att vara i rätt format**
+
+<img src="https://i.imgur.com/gnH8J22.png" height="600">
+
+**5c. Konfigurera en action med triggern, I det här fallet skapar vi en tweet**
+
+<img src="https://i.imgur.com/dcylqD2.png" height="600">
+
+**5c. Testa och aktivera Zappen**
+
+### 6. Klart! När Yggio uppdaterar med ny data behandlar vi detta och skickar sedan vidare till Zapier via Webhook (se Device Updates Flow) och Zappen körs.
+
+<img src="https://i.imgur.com/G9OTWqh.png" height="600"> 
+
+
+## 2. Device Updates Flow
+Beskriver vad som sker när man konfigurerat en IoT-device och Yggio-plattformen skickar en webhook med datauppdatering.
+## 3. Data Flow Hierarchy
+Beskriver hierarkin i dataflödet - Det finns bara en specifik Device (IoT-sensor), men varje användare kan konfigurera denna på olika sätt beroende på vad dem vill använda den till i Zapier, vissa kanske bara vill skicka temperaturen, andra vill skicka temperatur + luftfuktighet, osv. Dessa kallar vi för Nodes. Varje användare kan i sin tur skapa hur många Zaps dem vill, även om dessa använder samma Node - man kanske både vill Twittra och skriva på Slack.
+
 # Tekniker
 
 Vid projektets start fick vi reda på att Sensative erbjöd ett SDK för sin plattform, denna bestod egentligen av en enklare klient/server-applikation byggd med React och Express tillsammans med ett bibliotek för att kommunicera med deras API. För enkelhets skull valde vi att basera vår applikation på denna SDK, då alla gruppmedlemmar redan var bekanta med Express och ett flertal jobbat med React tidigare. Projektet är alltså helt implementerat i Javascript.
@@ -12,10 +83,10 @@ För datalagring valdes MongoDB tillsammans med ORM-biblioteket Mongoose då all
 - [React](https://reactjs.org/) - Ramverk på klientsidan 
 
 För att snabbt kunna skapa en detaljerad interaktiv frontend.
-- [Next.js](https://nextjs.org/) - Ramverk ovanpå React (klientsidan)
+- [Next.js](https://nextjs.org/) - Ramverk ovanpå React
 
 För dess router samt andra smidiga lösningar som underlättar vid utveckling av React-appar, t.ex. statisk generering, bild-optimering, etc.
-- [Chakra UI](https://chakra-ui.com/) - Komponent-bibliotek frontend för React
+- [Chakra UI](https://chakra-ui.com/) - Komponent-bibliotek för React
 
 Ett "utility-first" komponentramverk i samma anda som Tailwind CSS, kommer med bra defaults men är superenkelt att anpassa med hjälp av s.k. style props (`<Box p="2rem" backgroundColor="red.400>Hej</Box>` ger en div med 2 rem padding och röd bakgrundsfärg. Har bra inbyggda verktyg för att minska slutgiltig .css-storlek i appen, då den ansar bort oanvända attribut ur slutgiltiga js-bundeln.
 - [SWR](https://swr.vercel.app/) - Datahämntnings-bibliotek 
@@ -140,18 +211,6 @@ och
 [Förklaringsmodell](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Projektstruktur) över hur applikationen är uppbyggd på serversidan.
 
 [Flowdiagram](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Flow-diagram) över hur applikationens viktigaste Use Case-flöden ser ut.
-
-# Dataflöde
-Nedan beskriver hur appen fungerar generellt, en uppdaterad version av våra tidigare flödesdiagram, förklaringar nedanför:
-![](https://i.imgur.com/A2tQTCz.png)
-
-### 1. Configuration Flow
-Beskriver hur man inledningsvis loggar in i vår plattform och aktiverar + konfigurerar IoT-sensorer man vill skicka vidare till Zapier.
-### 2. Device Updates Flow
-Beskriver vad som sker när man konfigurerat en IoT-device och Yggio-plattformen skickar en webhook med datauppdatering.
-### 3. Data Flow Hierarchy
-Beskriver hierarkin i dataflödet - Det finns bara en specifik Device (IoT-sensor), men varje användare kan konfigurera denna på olika sätt beroende på vad dem vill använda den till i Zapier, vissa kanske bara vill skicka temperaturen, andra vill skicka temperatur + luftfuktighet, osv. Dessa kallar vi för Nodes. Varje användare kan i sin tur skapa hur många Zaps dem vill, även om dessa använder samma Node - man kanske både vill Twittra och skriva på Slack.
-
 
 
 # Produktion
