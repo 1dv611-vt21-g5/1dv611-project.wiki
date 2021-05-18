@@ -285,7 +285,7 @@ Samma som ovan :)
 ## Utvecklingsverktyg 
 - [VS Code IDE](https://code.visualstudio.com/) - Som utvecklingsmiljö
 - [Git](https://git-scm.com/) - För versionshantering
-- [Ngrok](https://ngrok.com/) - I utvecklingssyfte, eftersom vi kör applikationen lokalt
+- [Ngrok](https://ngrok.com/) - I utvecklingssyfte, eftersom vi kör applikationen lokalt men ibland behöver göra oss tillgängliga för anrop på internet, webhooksen, etc.
 
 ## Testning
 - [ESLint](https://eslint.org/docs/developer-guide/code-conventions) - Kodstandard
