@@ -231,6 +231,21 @@ const sendUpdate = (deviceUpdate) => {
 }
 
 ```
+## 4. Frontend
+
+Frontend-applikationen är i grunden ganska simpel med bara fyra egentliga use cases:
+
+1. Att kunna autentisera sig mot Yggio via OAuth (och logga ut)
+2. Möjlighet att konfigurera och skapa prenumerationer på IoT-devices hos Yggio (och avsluta dessa)
+3. Möjlighet att hämta en API-nyckel som kan användas hos Zapier (och resetta denna för att få en ny)
+4. Möjlighet att läsa kort om projektet
+
+Detta speglar sig i implementationen där varje use case har en egen route i `/pages`-mappen:
+
+* `/` - För login med OAuth
+* `/devices` - För att se och konfigurera IoT-devices
+* `/user` - För att se sin användareinfo samt API-nyckel
+* `/about` - Där vi kort beskriver projektet och vilka vi är som gjort det
 
 # Teknik och verktyg
 
