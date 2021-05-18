@@ -1,7 +1,7 @@
 # Innehåll
 
 * **[Funktionalitet](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#funktionalitet)** - Hur applikationen fungerar
-* **[Teknik och Verktyg](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#tekniker)** - Vad applikationen är byggd med
+* **[Teknik och Verktyg](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#teknik-och-verktyg)** - Vad applikationen är byggd med
 * **[För utvecklare](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#f%C3%B6r-utvecklare)** - Hur vi har jobbat i teamet och hur du kan bidra
 
 # Funktionalitet
@@ -12,7 +12,7 @@ Tidigare flödesdiagram över hur appen fungerar finns tillgängliga här, det k
 
 [Flowdiagram](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Flow-diagram) över hur applikationens viktigaste Use Case-flöden ser (såg) ut.
 
-[Förklaringsmodell](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Projektstruktur) över hur backenden är uppbyggd i ren mapp-struktur. Denna är mer eller mindre fortfarande aktuell, men skapades innan vi påbörjade genomförandet för att enklare förstå hur Yggios SDK var uppbyggd (se [Teknik](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#tekniker)
+[Förklaringsmodell](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Projektstruktur) över hur backenden är uppbyggd i ren mapp-struktur. Denna är mer eller mindre fortfarande aktuell, men skapades innan vi påbörjade genomförandet för att enklare förstå hur Yggios SDK var uppbyggd (se [Teknik](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#teknik-och-verktyg)).
 
 Nedan beskriver hur appen fungerar generellt nu när den nästan är i färdigt skick, en uppdaterad version av våra tidigare flödesdiagram, förklaringar med bilder nedanför:
 
