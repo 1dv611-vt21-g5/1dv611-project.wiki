@@ -16,7 +16,7 @@ Tidigare flödesdiagram över hur appen fungerar finns tillgängliga här, det k
 
 [Förklaringsmodell](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Projektstruktur) över hur backenden är uppbyggd i ren mapp-struktur. Denna är mer eller mindre fortfarande aktuell, men skapades innan vi påbörjade genomförandet för att enklare förstå hur Yggios SDK var uppbyggd (se [Teknik](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#teknik-och-verktyg)).
 
-Nedan beskriver hur appen fungerar generellt nu när den nästan är i färdigt skick, en uppdaterad version av våra tidigare flödesdiagram, förklaringar med bilder nedanför:
+Nedan beskriver hur appen fungerar generellt nu när den nästan är i färdigt skick, en uppdaterad version av våra tidigare flödesdiagram. Förklaringar med bilder nedanför:
 
 ![](https://i.imgur.com/A2tQTCz.png)
 [Stor version](https://i.imgur.com/A2tQTCz.png)
