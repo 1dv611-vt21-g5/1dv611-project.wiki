@@ -10,7 +10,7 @@ Nedan beskriver hur appen fungerar generellt, en uppdaterad version av våra tid
 ## 1. Configuration Flow
 Beskriver hur man inledningsvis loggar in i vår plattform och aktiverar + konfigurerar IoT-sensorer man vill skicka vidare till Zapier.
 
-Detta sker framförallt i vår frontend, stegen ser ut så här (klickar för att förstora bilderna):
+Detta sker framförallt i vår frontend (för mer "kodnära" info se Data Update Flow) stegen ser ut så här (klickar för att förstora bilderna):
 
 ### 0. Välj vår app bland Yggios appar/integrationer:
 <a href="https://i.imgur.com/IxGvKRc.png"><img src="https://i.imgur.com/IxGvKRc.png" width="300"></a>
