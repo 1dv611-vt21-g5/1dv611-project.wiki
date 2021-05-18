@@ -13,11 +13,11 @@ Beskriver hur man inledningsvis loggar in i vår plattform och aktiverar + konfi
 Detta sker framförallt i vår frontend, stegen ser ut så här:
 
 ### 0. Välj vår app bland Yggios appar/integrationer:
-<img src="https://i.imgur.com/IxGvKRc.png" height="500">
+<a href="url"><img src="https://i.imgur.com/IxGvKRc.png" height="500"></a>
 
 ### 1. Logga in via OAuth:
 
-<img src="https://i.imgur.com/xOS9WmG.png" height="500"> => <img src="https://i.imgur.com/JZPz5qu.png" height="500">
+<a href="url"><img src="https://i.imgur.com/xOS9WmG.png" height="500"></a> => <img src="https://i.imgur.com/JZPz5qu.png" height="500">
 
 ### 2. IoT devices hämtas från Yggio:
 
