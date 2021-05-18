@@ -232,6 +232,9 @@ const sendUpdate = (deviceUpdate) => {
 }
 
 ```
+
+Detta är kanske inte optimalt om appen skulle växa, många anrop innebär fler möjligheter för något att gå fel och vi har ingen möjlighet att återförsöka misslyckade anrop som det är uppbyggt nu. En möjlighet för att göra detta mer robust i framtiden är att implementera en "task/job queue" (t.ex. [Bull](https://github.com/OptimalBits/bull)) och ersätta logiken i updates-routen. I stället för att iterationen och POSTandet sker i själva routen skapar routen i stället bara en `task` med den info som behövs och skickar den till task-kön, som lever i en separat process. Där kan det sedan betas av efterhand, och om något skulle gå fel är det enkelt att försöka på nytt.
+
 ## 4. Frontend
 
 Frontend-applikationen är i grunden ganska simpel med bara fyra egentliga use cases:
