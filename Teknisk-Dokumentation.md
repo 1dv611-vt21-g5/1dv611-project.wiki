@@ -176,10 +176,47 @@ Allting sammanställs i ett slutgiltigt `update`-objekt på detta vis:
     // }
 ```
 
+Vi är nu redo att skicka datan till Zapier.
+
+### 4. Skicka data till Zapier
+
+I steg 5 av Configuration Flow skapar användaren en Zap på Zapiers plattform, när den aktiveras skickar Zapier ett anrop till vår applikation om att skapa en `ZapierHook` (vice versa när en användare stänger av en Zap skickas ett anrop för att radera `ZapierHook`en).
+
+En `ZapierHook` har denna strukturen: 
+```JS
+{
+  owner: ObjectId, // Pekar mot User
+  target_url: String, // Pekar mot en URL hos Zapier
+  deviceId: ObjectId // Pekar mot en device ID
+}
+```
+
+När vi är färdiga med datan i steg 3 och är redo att skicka hämtar vi alla `ZapierHook`s med samma `owner` och `deviceId` som `Node`n (se Data Flow Hierarchy), vi itererar över dessa och gör `POST`-anrop till `target_url` med `update`-objektet som request body. Zapier tar sedan hand om det enligt hur Zapparna är upplagda och t.ex. tweetar ut datan.
+
+<a href="https://i.imgur.com/G9OTWqh.png"><img src="https://i.imgur.com/G9OTWqh.png" width="300"></a>
 
 
 ## 3. Data Flow Hierarchy
-Beskriver hierarkin i dataflödet - Det finns bara en specifik Device (IoT-sensor), men varje användare kan konfigurera denna på olika sätt beroende på vad dem vill använda den till i Zapier, vissa kanske bara vill skicka temperaturen, andra vill skicka temperatur + luftfuktighet, osv. Dessa kallar vi för Nodes. Varje användare kan i sin tur skapa hur många Zaps dem vill, även om dessa använder samma Node - man kanske både vill Twittra och skriva på Slack.
+Beskriver hierarkin i dataflödet - Yggio skickar sina updates per IoT-device, när den sedan landar hos oss behandlar vi den efter vad som står i varje `Node`, varje användare kan dock bara ha en `Node` per device (som det är just nu). Dem kan däremot använda samma `Node` för att trigga ett obegränsat antal Zaps och således ha ett obegränsat antal `ZapierHook`s per `Node`. 
+  
+Detta leder i praktiken till en dubbelt nästlad loop när en device update kommer in, vilket kan vara bra att känna till:
+```JS
+// gravt förenklat, med felaktiga metodnamn, vi använder dessutom await Promise.all(map => ... istället för forEach i riktiga appen
+
+const sendUpdate = (deviceUpdate) => {
+  const nodes = getNodes()
+
+  nodes.forEach(node => {
+    const parsedData = parse(node, deviceUpdate)
+    const zapierHooks = getHooks()
+
+    zapierHooks.forEach(hook => {
+      http.POST(hook.target_url, parsedData)
+    })
+  })
+}
+
+```
 
 # Tekniker
 
