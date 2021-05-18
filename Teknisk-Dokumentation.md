@@ -37,7 +37,7 @@ Detta sker framförallt i vår frontend (för mer "kodnära" info se Data Update
 
 <a href="https://i.imgur.com/BttOAli.png"><img src="https://i.imgur.com/BttOAli.png" width="300"></a>
 
-### 3. Konfigurera en device, här kan man välja att ge den ett bättre displayName samt välja vilka datafält som faktiskt är intressanta (och byta namn på även dessa), sedan aktivera prenumerationen (detta skapar en s.k. Node i vår backend):
+### 3. Konfigurera en device, här kan man välja att ge den ett bättre displayName samt välja vilka datafält som faktiskt är intressanta (och byta namn även på dessa), sedan aktivera prenumerationen (detta skapar en s.k. `Node` i vår backend):
 
 <a href="https://i.imgur.com/Gwm7Zxg.png"><img src="https://i.imgur.com/Gwm7Zxg.png" width="300"></a>
 3a. Före
@@ -61,7 +61,7 @@ Detta sker framförallt i vår frontend (för mer "kodnära" info se Data Update
 5b. Verifiera att sample-datan ser ut att vara i rätt format
 
 <a href="https://i.imgur.com/gnH8J22.png"><img src="https://i.imgur.com/gnH8J22.png" width="300"></a>
-5c. Konfigurera en action med triggern, I det här fallet skapar vi en tweet
+5c. Konfigurera en action med triggern, I det här fallet vill vi skapa en tweet
 
 <a href="https://i.imgur.com/dcylqD2.png"><img src="https://i.imgur.com/dcylqD2.png" width="300"></a>
 5d. Testa och aktivera Zappen (detta gör att Zapier skapar en webhook som vi sedan kan använda i Device Updates Flow)
