@@ -8,7 +8,13 @@
 
 Det huvudsakliga use caset för vår applikation är att möjliggöra kommunikation mellan Sensatives Yggio IoT-plattform och automationsplattformen Zapier - tanken är att när t.ex. en IoT-sensor rapporterar att temperaturen ökat, skickas detta sedan till oss via webhook där vi parsear datan och skickar vidare den till Zapier, där en användare sedan tidigare satt upp en s.k. Zap som tar datan och skriver en tweet om det (eller vad som helst som går att göra via Zapier).
 
-Nedan beskriver hur appen fungerar generellt, en uppdaterad version av våra tidigare flödesdiagram, förklaringar med bilder nedanför:
+Tidigare flödesdiagram över hur appen fungerar finns tillgängliga här:
+
+[Förklaringsmodell](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Projektstruktur) över hur applikationen är uppbyggd på serversidan.
+
+[Flowdiagram](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Flow-diagram) över hur applikationens viktigaste Use Case-flöden ser ut.
+
+Nedan beskriver hur appen fungerar generellt nu när den nästan är i färdigt skick, en uppdaterad version av våra tidigare flödesdiagram, förklaringar med bilder nedanför:
 
 ![](https://i.imgur.com/A2tQTCz.png)
 [Stor version](https://i.imgur.com/A2tQTCz.png)
@@ -355,11 +361,6 @@ och
 12. Använd `git add .` `git commit -m 'passande text'` och `push -u origin dev-DittNamn` föra att spara ändringar till din branch under arbetes gång.
 
 13. För att undvika konflikter måste en pull request skapas manuellt på Github och jämföras med master branch. Godkänn eller ändra.
-
-# Backend projektstruktur
-[Förklaringsmodell](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Projektstruktur) över hur applikationen är uppbyggd på serversidan.
-
-[Flowdiagram](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Flow-diagram) över hur applikationens viktigaste Use Case-flöden ser ut.
 
 ## Kommunikation
 
