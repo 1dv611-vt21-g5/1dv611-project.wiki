@@ -1,18 +1,18 @@
 # Innehåll
 
 * **[Funktionalitet](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#funktionalitet)** - Hur applikationen fungerar
-* **[Tekniker](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#tekniker)** - Vad applikationen är byggd med
+* **[Teknik och Verktyg](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#tekniker)** - Vad applikationen är byggd med
 * **[För utvecklare](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#f%C3%B6r-utvecklare)** - Hur vi har jobbat i teamet och hur du kan bidra
 
 # Funktionalitet
 
 Det huvudsakliga use caset för vår applikation är att möjliggöra kommunikation mellan Sensatives Yggio IoT-plattform och automationsplattformen Zapier - tanken är att när t.ex. en IoT-sensor rapporterar att temperaturen ökat, skickas detta sedan till oss via webhook där vi parsear datan och skickar vidare den till Zapier, där en användare sedan tidigare satt upp en s.k. Zap som tar datan och skriver en tweet om det (eller vad som helst som går att göra via Zapier).
 
-Tidigare flödesdiagram över hur appen fungerar finns tillgängliga här:
+Tidigare flödesdiagram över hur appen fungerar finns tillgängliga här, det kanske kan vara intressant att se hur idéerna utvecklats över tid under genomförandet:
 
-[Förklaringsmodell](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Projektstruktur) över hur backenden är uppbyggd i ren mapp-struktur.
+[Flowdiagram](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Flow-diagram) över hur applikationens viktigaste Use Case-flöden ser (såg) ut.
 
-[Flowdiagram](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Flow-diagram) över hur applikationens viktigaste Use Case-flöden ser ut.
+[Förklaringsmodell](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Projektstruktur) över hur backenden är uppbyggd i ren mapp-struktur. Denna är mer eller mindre fortfarande aktuell, men skapades innan vi påbörjade genomförandet för att enklare förstå hur Yggios SDK var uppbyggd (se [Teknik](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#tekniker)
 
 Nedan beskriver hur appen fungerar generellt nu när den nästan är i färdigt skick, en uppdaterad version av våra tidigare flödesdiagram, förklaringar med bilder nedanför:
 
@@ -230,7 +230,7 @@ const sendUpdate = (deviceUpdate) => {
 
 ```
 
-# Tekniker
+# Teknik och verktyg
 
 Vid projektets start fick vi reda på att Sensative erbjöd ett SDK för sin plattform, denna bestod egentligen av en enklare klient/server-applikation byggd med React och Express tillsammans med ett bibliotek för att kommunicera med deras API. För enkelhets skull valde vi att basera vår applikation på denna SDK, då alla gruppmedlemmar redan var bekanta med Express och ett flertal jobbat med React tidigare. Projektet är alltså helt implementerat i Javascript.
 
