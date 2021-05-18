@@ -2,7 +2,7 @@
 
 * **[Funktionalitet](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#funktionalitet)** - Hur applikationen fungerar
 * **[Tekniker](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#tekniker)** - Vad applikationen är byggd med
-* **[För utvecklare](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation/f%C3%B6r-utvecklare)** - Hur du kan bidra
+* **[För utvecklare](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#f%C3%B6r-utvecklare)** - Hur du kan bidra
 
 # Funktionalitet
 
