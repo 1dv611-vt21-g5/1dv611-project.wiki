@@ -26,15 +26,12 @@ Detta sker framförallt i vår frontend, stegen ser ut så här (klickar för at
 ### 3. Konfigurera en device, här kan man välja att ge den ett bättre displayName samt välja vilka datafält som faktiskt är intressanta (och byta namn på även dessa), sedan aktivera prenumerationen (detta skapar en s.k. Node i vår backend):
 
 <a href="https://i.imgur.com/Gwm7Zxg.png"><img src="https://i.imgur.com/Gwm7Zxg.png" width="300"></a>
-
 3a. Före
 
 <a href="https://i.imgur.com/WGhNUZb.png"><img src="https://i.imgur.com/WGhNUZb.png" width="300"></a>
-
 3b. Efter inställningar
 
 <a href="https://i.imgur.com/3O2kYik.png"><img src="https://i.imgur.com/3O2kYik.png" width="300"></a>
-
 3c. Efter aktivering
 
 ### 4. Kopiera API-nyckeln ur vårt UI och lägg till i Zapier för att dem ska kunna autentisera sina API-anrop mot oss:
@@ -44,20 +41,16 @@ Detta sker framförallt i vår frontend, stegen ser ut så här (klickar för at
 ### 5. Skapa en Zap i Zapier som utnyttjar den nyskapade prenumerationen på en device:
 
 <a href="https://i.imgur.com/qwBmvyl.png"><img src="https://i.imgur.com/qwBmvyl.png" width="300"></a>
-
-**5a. Välj vilken subscribad device att använda**
+5a. Välj vilken subscribad device att använda
 
 <a href="https://i.imgur.com/583hqhe.png"><img src="https://i.imgur.com/583hqhe.png" width="300"></a>
-
-**5b. Verifiera att sample-datan ser ut att vara i rätt format**
+5b. Verifiera att sample-datan ser ut att vara i rätt format
 
 <a href="https://i.imgur.com/gnH8J22.png"><img src="https://i.imgur.com/gnH8J22.png" width="300"></a>
-
-**5c. Konfigurera en action med triggern, I det här fallet skapar vi en tweet**
+5c. Konfigurera en action med triggern, I det här fallet skapar vi en tweet
 
 <a href="https://i.imgur.com/dcylqD2.png"><img src="https://i.imgur.com/dcylqD2.png" width="300"></a>
-
-**5c. Testa och aktivera Zappen**
+5d. Testa och aktivera Zappen
 
 ### 6. Klart! När Yggio uppdaterar med ny data behandlar vi detta och skickar sedan vidare till Zapier via Webhook (se Device Updates Flow) och Zappen körs.
 
