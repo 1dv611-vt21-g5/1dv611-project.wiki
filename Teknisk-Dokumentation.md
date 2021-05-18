@@ -294,16 +294,10 @@ Samma som ovan :)
 ## Övrigt
 - [Yggio API](https://docs.ygg.io/sdk/#yggio-service-example) - För att få tag på data från Yggio-plattformen
 - [Zapier](https://zapier.com/) - Som mellanhand i integrationen mellan Yggio och Twitter (eller andra plattformar)
-- [MongoDB](https://www.mongodb.com/2) - Datalagring
 - [OAuth](https://en.wikipedia.org/wiki/OAuth) - För inloggning
 
 ## Stil 
 Stilen ska efterliknas referensen [Lime](http://phantom-themes.com/lime/theme/templates/admin1/) i så stor utsträckning som möjligt.
-
-# Kommunikation
-
-All kommunikation inom arbetsgruppen kommer ske via [Slack](https://slack.com/intl/en-se/downloads/windows), kanal: 1dv611-grupp-5.  
-Kommunikation via kund och Ysocial sker via mejlkorrespondens samt via en inbjudbar Slackkanal. 
 
 # För utvecklare
 
@@ -367,11 +361,7 @@ och
 
 [Flowdiagram](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Flow-diagram) över hur applikationens viktigaste Use Case-flöden ser ut.
 
+## Kommunikation
 
-# Produktion
-Applikationens serversida kommer att produktionssättas på Heroku och klientsidan på Netlify.
-
-
-# Versionshantering
-GitHub används både för kod, dokumentation och planering för att kunna versionshantera allt vi gör. Alla i teamet kan jobba med samma dokument, det finns  historik så att man kan se vem som gjort vad och eventuellt backa tillbaks om det är nödvändigt.
-Google Docs används också i viss utsträckning och på samma sätt som GitHub med versionshantering.
+All kommunikation inom arbetsgruppen kommer ske via [Slack](https://slack.com/intl/en-se/downloads/windows), kanal: 1dv611-grupp-5.  
+Kommunikation via kund och Ysocial sker via mejlkorrespondens samt via en inbjudbar Slackkanal. 
