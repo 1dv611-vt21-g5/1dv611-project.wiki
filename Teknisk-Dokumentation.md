@@ -10,7 +10,7 @@ Det huvudsakliga use caset för vår applikation är att möjliggöra kommunikat
 
 Tidigare flödesdiagram över hur appen fungerar finns tillgängliga här:
 
-[Förklaringsmodell](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Projektstruktur) över hur applikationen är uppbyggd på serversidan.
+[Förklaringsmodell](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Projektstruktur) över hur applikationen är uppbyggd i ren mapp-struktur.
 
 [Flowdiagram](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Flow-diagram) över hur applikationens viktigaste Use Case-flöden ser ut.
 
