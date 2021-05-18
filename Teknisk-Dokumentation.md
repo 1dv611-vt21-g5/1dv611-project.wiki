@@ -1,5 +1,9 @@
 # Innehåll
-[Funktionalitet](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#funktionalitet)
+
+### [Funktionalitet](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#funktionalitet) - Hur applikationen fungerar
+### [Tekniker](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#tekniker) - Vad applikationen är byggd med
+### [För utvecklare](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation/_edit#f%C3%B6r-utvecklare) - Hur du kan bidra
+
 # Funktionalitet
 
 Det huvudsakliga use caset för vår applikation är att möjliggöra kommunikation mellan Sensatives Yggio IoT-plattform och automationsplattformen Zapier - tanken är att när t.ex. en IoT-sensor rapporterar att temperaturen ökat, skickas detta sedan till oss via webhook där vi parsear datan och skickar vidare den till Zapier, där en användare sedan tidigare satt upp en s.k. Zap som tar datan och skriver en tweet om det (eller vad som helst som går att göra via Zapier).
