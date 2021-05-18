@@ -50,7 +50,7 @@ Detta sker framförallt i vår frontend, stegen ser ut så här (klickar för at
 5c. Konfigurera en action med triggern, I det här fallet skapar vi en tweet
 
 <a href="https://i.imgur.com/dcylqD2.png"><img src="https://i.imgur.com/dcylqD2.png" width="300"></a>
-5d. Testa och aktivera Zappen
+5d. Testa och aktivera Zappen (detta gör att Zapier skapar en webhook som vi sedan kan använda i Device Updates Flow)
 
 ### 6. Klart! När Yggio uppdaterar med ny data behandlar vi detta och skickar sedan vidare till Zapier via Webhook (se Device Updates Flow) och Zappen körs.
 
@@ -58,6 +58,69 @@ Detta sker framförallt i vår frontend, stegen ser ut så här (klickar för at
 
 ## 2. Device Updates Flow
 Beskriver vad som sker när man konfigurerat en IoT-device och Yggio-plattformen skickar en webhook med datauppdatering.
+
+### 1. Data mottas från Yggio
+
+När vi skapar en subscription i steg 3 av Configuration Flow ovan sker framför allt två saker:
+- Det skapas ett Node-objekt i vår databas där användarens konfigurationsinställningar sparas, ett Node-objekt kan se ut så här internt:
+```JS
+{
+_id: ObjectId,
+owner: ObjectId, // pekar mot en User
+yggioId: ObjectId, // IoT-devicens ID hos Yggio
+subscriptionId: ObjectId, // Subscription-webhookens ID hos Yggio (se nedan)
+displayName: "Lux 1",
+dataValues: [
+  {
+   name: "luminance",
+   displayName: "Luminance",
+   path: ["value", "luminance"]
+  },
+  {
+   name: "temperature",
+   displayName: "Temperature",
+   path: ["value", "temperature"]
+  },
+],
+... // + fler ointressanta fält
+}
+```
+
+- Det upprättas också en webhook i Yggios plattform som aktiveras när en device rapporterar ny data. Denna webhook pekar alltid mot vår applikation tillsammans med devicens id: `${process.env.BACKEND_URI}/api/updates/${yggioId}`, vilket låter oss särskilja vilket device den nya datan gäller.
+
+Dessa device updates kommer i formatet: 
+```JS
+{
+  payload: { 
+    event: {...},
+    diff: {...},
+    iotnode: {...}
+  }
+}
+```
+
+Där `iotnode` innehåller ett snapshot av hela IoT-devicens state vid tillfället för uppdateringen, således är det egentligen bara den vi är intresserade av. Här är ett exempel på hur ett `iotnode`-objekt kan se ut live:
+```JSON
+    "iotnode": {
+      "_id": "60892972c07cb300069e4691",
+      "nodeType": "SimpleDevice",
+      "__v": 0,
+      "category": "uncategorized",
+      "createdAt": "2021-01-14T13:44:21.057Z",
+      "description": "The device was successfully included, but we couldn't match the product information with a device name.",
+      "deviceModelName": "N/A",
+      "latlng": [],
+      "name": "lux_1_6142341 Translated",
+      "rabbitRouting": {},
+      "reportedAt": "2021-05-16T22:16:25.178Z",
+      "translatedFrom": "60004a913f93fa0006b57280",
+      "updatedAt": "2021-05-16T22:16:25.202Z",
+      "value": { "luminance": 0.54, "temperature": 45.6, "temperatureUnit": "celsius" },
+      "version": 17
+    }
+```
+
+
 ## 3. Data Flow Hierarchy
 Beskriver hierarkin i dataflödet - Det finns bara en specifik Device (IoT-sensor), men varje användare kan konfigurera denna på olika sätt beroende på vad dem vill använda den till i Zapier, vissa kanske bara vill skicka temperaturen, andra vill skicka temperatur + luftfuktighet, osv. Dessa kallar vi för Nodes. Varje användare kan i sin tur skapa hur många Zaps dem vill, även om dessa använder samma Node - man kanske både vill Twittra och skriva på Slack.
 
