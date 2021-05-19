@@ -255,19 +255,25 @@ Detta är enkelt i Next.js, där varje `.js`-fil placerad i `/pages`-mappen auto
 
 I stället för att använda en global state-lösning som Redux förlitar vi oss i stället på vårt datahämtningsbibliotek `swr`. `swr` har en inbyggd global cache för varje anrop den gör, vilket gör att man kan komma åt datan via deras inbyggda hooks även mellan anrop (man kan till och med använda en "hämta data" hook som man explicit säger enbart ska förlita sig på cache och aldrig prata med internet) - man slipper helt enkelt all boilerplate som det innebär att hantera och lagra hämtad data i state.
 
+Sättet det är upplagt på gör även att man automatiskt får tillgång till ett anrops status i realtid (loading, error, etc.), och kan använda detta i sin komponent för att visa en spinner eller felmeddelande.
+
 Relaterat till `swr` så använder vi `axios` för att göra "aktiva" requests mot vårt API, t.ex. POST, PUT, etc.
 Detta leder dock till ett problem: Hur löser vi problemet med att uppdatera UI:t när en POST om att t.ex. aktivera en subscription skickas ut, när `swr` är ett ganska passivt sätt att hämta data på och vi inte har en state store vi kan manipulera?
 
-`swr` har bl. a. möjlighet att automatiskt "polla" efter ny data (att subscriptionen nu är aktiv t.ex.) vid ett visst tidsintervall, men det kan verkar laggigt om intervallet är 5 sekunder och man aktiverar en subscription precis efter en uppdatering - att behöva vänta 4+ sekunder på att UI:t uppdaterar är inte så trevligt. För att få bukt på detta returnar varje swr-hook en funktion som heter `mutate` som man kan använda för att omedelbart mutera cachen samt aktivera en omhämtning. UI:t uppdaterar sig då omedelbart medan den väntar på "bekräftelse" från API:t.
+`swr` har bl. a. möjlighet att automatiskt "polla" efter ny data (om en subscriptionen är aktiv t.ex.) vid ett visst tidsintervall, men det kan verkar laggigt om intervallet är 5 sekunder och man aktiverar en subscription precis efter en uppdatering - att behöva vänta 4+ sekunder på att UI:t uppdaterar är inte så trevligt. För att få bukt på detta returnar varje swr-hook en funktion som heter `mutate` som man kan använda för att omedelbart mutera cachen samt aktivera en omhämtning. UI:t uppdaterar sig då omedelbart medan den väntar på "bekräftelse" från API:t.
 
 Ett lite konstlat exempel på en React-komponent:
 
 ```JS
 ...
-const { data, mutate } = useSWR('/devices/23')
+const { data, error, mutate} = useSWR('/devices/23')
 
-const activateSubscription = () => {
-  axios.put('/devices/23', { subscribed: true })
+if (error) return <ErrorMessage />
+if (!data) return <LoadingSpinner />
+
+
+const activateSubscription = async () => {
+  await axios.put('/devices/23', { subscribed: true })
   mutate('/devices/23', {...data, subscribed: true})
 }
 
@@ -278,13 +284,16 @@ return (
 </div>
 )
 
-// När knappen klickas ändras data.subscribed omedelbart till true medan swr gör ett anrop till API:t för att bekräfta
-// Om anropet gått igenom som det ska bekräftas subscribed: true och det ligger kvar, men om något gått fel fångar omhämtningen detta
-// och ställer tillbaka vår mutation till sitt egentliga värde i API:t (i det här fallet false) 
+// När knappen klickas ändras data.subscribed omedelbart till true medan swr gör ett anrop till
+// API:t för att bekräfta. Om anropet gått igenom som det ska bekräftas subscribed: true och 
+// det ligger kvar, men om något gått fel fångar omhämtningen detta och ställer tillbaka vår
+// mutation till sitt egentliga värde i API:t (i det här fallet false) 
 ```
 
 
-Förutom det har vi ett formulär för device-inställningar som är ganska komplicerat (och borde refaktoreras) och en del UX-relaterade grejer (relaterade till Chakra UI) som ev. är lite kluriga, men i övrigt är det en väldigt standard React-app. 
+Förutom det har vi ett formulär för device-inställningar som är ganska komplicerat (och borde refaktoreras) och en del UX-relaterade grejer (relaterade till Chakra UI) som ev. är lite kluriga, men i övrigt är det en väldigt standard React-app arkitektur-mässigt.
+
+ 
 
 # Teknik och verktyg
 
