@@ -139,11 +139,11 @@ Där `iotnode` innehåller ett snapshot av hela IoT-devicens state vid tillfäll
 
 ### 2. Querya databasen efter aktiva subscriptions/Nodes
 
-När en update kommer in, som i exemplet ovan, hämtar vi ut alla aktiva Nodes ur databasen för just denna device (`yggioId`). Vi itererar sedan över dessa:
+När en update kommer in, som i exemplet ovan, hämtar vi ut alla aktiva Nodes ur databasen för just denna device (via dess `yggioId`). Vi itererar sedan över dessa:
 
 ### 3. Omvandla data efter vad som finns i Node
 
-För varje Node går vi igenom `iotnode`-objektet och plockar ut dem valda datapunkterna. Det är här `dataValues` i Noden kommer in, för varje `dataValue` använder vi en rekursiv funktion för att hämta ut den aktuella datan i det (ibland djupt nästlade) `iotnode`-objektet. Den funktionen är definierad så här: 
+För varje `Node` går vi igenom `iotnode`-objektet och plockar ut dem valda datapunkterna. Det är här `dataValues` i Noden kommer in, för varje `dataValue` använder vi en rekursiv funktion för att hämta ut den aktuella datan i det (ibland djupt nästlade) `iotnode`-objektet. Den funktionen är definierad så här: 
 ```JS
 /**
  * Iterates through a nested object step-by-step to return a value
