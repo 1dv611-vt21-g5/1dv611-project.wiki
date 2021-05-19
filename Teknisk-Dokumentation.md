@@ -319,7 +319,7 @@ Vid närmre efterforskning visade det sig att frontend-klienten var byggd med en
 
 För datalagring valdes MongoDB tillsammans med ODM-biblioteket Mongoose då alla gruppmedlemmar var väl bekanta med detta.
 
-Övriga tekniker och verktyg som kommer användas finns länkade nedan med kort motivering. Klicka på ett verktyg eller teknik för att få reda på mer om hur det används:
+Övriga tekniker och verktyg som kommer användas finns länkade nedan med kort motivering. Klicka på ett verktyg eller teknik för att få reda på mer information:
 
 ## Klientsidan 
 - [React](https://reactjs.org/) - Ramverk på klientsidan 
