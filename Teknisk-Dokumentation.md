@@ -293,7 +293,22 @@ return (
 
 Förutom det har vi ett formulär för device-inställningar som är ganska komplicerat (och borde refaktoreras) och en del UX-relaterade grejer (relaterade till Chakra UI) som ev. är lite kluriga, men i övrigt är det en väldigt standard React-app arkitektur-mässigt.
 
- 
+### 5. Arkitektur
+
+Översiktligt är applikationen uppbyggd i ett klient-server-förhållande, med en separat hostad frontend single-page-app som kommunicerar med ett REST API.
+
+**Backend**
+
+Till den mån man kan säga att vår applikation är uppbyggd med en specifik arkitektur i åtanke är nog MVC det närmsta (men vi är en bit ifrån). View-lagret består av JSON, och vi har definitivt Controllers, sedan blir det snårigt. Då vi började bygga backend-applikationen efter Yggios SDK fortsatte vi på deras mönster, med `controllers` uppdelade efter `route` snarare än efter `model` (SDKn använde inga egna models alls). Se (Projektstruktur)[https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Projektstruktur] för bild på detta. Vi hade ingen egentlig plan när det gällde arkitekturen utöver det, inte heller några krav på att hålla oss till REST-principer.
+
+Detta har ibland lett till förvirring över var viss funktionalitet "bör" ligga, bör inloggningsfunktionalitet ligga under `/users` eller `/auth`? Bör `/auth` ens existera? Den innehåller en hel del väldigt icke-RESTfulla routes och metoder.
+Hur modellerar man en rutt som Zapier kan anropa för att få "fejkad" device-data för en given device för att kunna visa i sitt gränssnitt? Skapa en ny controller och routes bara för `/samples`?
+
+För ändamålet har det inte spelat någon roll, men för ev. framtida refaktorering bör det hållas i åtanke - applikationens struktur kan förenklas om man håller lite hårdare i principerna.
+
+**Frontend**
+
+Frontenden är, precis som nästan alla React-appar, baserad på [Flux](https://en.wikipedia.org/wiki/React_(JavaScript_library)#Unidirectional_data_flow). Data flödar bara nedåt i komponentträdet, medan handlingar färdas uppåt. Detta kan konstrasteras med andra ramverk som Angular, där data kan flöda åt båda håll.
 
 # Teknik och verktyg
 
