@@ -161,7 +161,7 @@ const getNestedValue = (object, pathsArray) => {
   return getNestedValue(innerObject, innerArray)
 }
 ```
-_Rekursion valdes framför enklare dot- eller bracket-notering eller en `reduce`-baserad lösning för att enkelt kunna hantera både objekt och arrays av arbiträr längd. Den må vara i O(n) jämfört med enkel dot-noterings O(1), men det verkar även Lodash (object) `_.get` (som vi inte kände till när vi skrev koden) vara så det nöjer vi oss med._
+_Rekursion valdes framför enklare dot- eller bracket-notering eller en `reduce`-baserad lösning för att enkelt kunna hantera både objekt och arrays av arbiträr längd. Den må vara i O(n) jämfört med enkel dot-noterings O(1), men det verkar även Lodash (object) `_.get` vara (som vi inte kände till när vi skrev koden) så det nöjer vi oss med._
 
 Allting sammanställs i ett slutgiltigt `update`-objekt på detta vis:
 
