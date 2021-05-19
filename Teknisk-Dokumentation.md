@@ -294,7 +294,7 @@ return (
 
 Förutom det har vi ett formulär för device-inställningar som är ganska komplicerat (och borde refaktoreras) och en del UX-relaterade grejer (relaterade till Chakra UI) som ev. är lite kluriga, men i övrigt är det en väldigt standard React-app arkitektur-mässigt.
 
-### 5. Arkitektur
+## 5. Arkitektur
 
 Översiktligt är applikationen uppbyggd i ett klient-server-förhållande, med en separat hostad frontend single-page-app som kommunicerar med ett REST API.
 
