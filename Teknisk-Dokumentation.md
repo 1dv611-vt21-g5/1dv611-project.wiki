@@ -317,7 +317,7 @@ Vid projektets start fick vi reda på att Sensative erbjöd ett SDK för sin pla
 
 Vid närmre efterforskning visade det sig att frontend-klienten var byggd med en relativt utdaterad version av React, så vi valde att helt skrota den och omimplementera den med den senaste versionen av Next.js (och således senaste versionen av React). Detta för att ge oss tillgång till funktionalitet så som React hooks, Next.js grymma router och möjligheten att statiskt generera vissa routes.
 
-För datalagring valdes MongoDB tillsammans med ORM-biblioteket Mongoose då alla gruppmedlemmar var väl bekanta med detta.
+För datalagring valdes MongoDB tillsammans med ODM-biblioteket Mongoose då alla gruppmedlemmar var väl bekanta med detta.
 
 Övriga tekniker och verktyg som kommer användas finns länkade nedan med kort motivering. Klicka på ett verktyg eller teknik för att få reda på mer om hur det används:
 
