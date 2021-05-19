@@ -139,7 +139,7 @@ Där `iotnode` innehåller ett snapshot av hela IoT-devicens state vid tillfäll
 
 ### 2. Querya databasen efter aktiva subscriptions/Nodes
 
-När då en update kommer in, som i exemplet ovan, tar vi ut alla aktiva Nodes ur databasen för just denna device (`yggioId`). Vi itererar sedan över dessa:
+När en update kommer in, som i exemplet ovan, hämtar vi ut alla aktiva Nodes ur databasen för just denna device (`yggioId`). Vi itererar sedan över dessa:
 
 ### 3. Omvandla data efter vad som finns i Node
 
