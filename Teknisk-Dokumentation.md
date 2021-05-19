@@ -3,7 +3,8 @@
 * **[Funktionalitet](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#funktionalitet)** - Hur applikationen fungerar
   * **[Configuration Flow](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#1-configuration-flow)** - Bildlig översikt av hur man konfigurerar och aktiverar en prenumeration på en IoT-device.
   * **[Device Updates Flow](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#2-device-updates-flow)** - Kodnära översikt av vad som sker när en prenumeration på en IoT-device rapporterar ny data
-  * **[Frontend](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#4-frontend)** - Kort om hur frontend-applikationen är uppbyggd 
+  * **[Frontend](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#4-frontend)** - Hur frontend-applikationen är uppbyggd
+  * **[Arkitektur](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#5-arkitektur)** - Kort om arkitekturen  
 * **[Teknik och verktyg](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#teknik-och-verktyg)** - Vad applikationen är byggd med
 * **[För utvecklare](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Teknisk-Dokumentation#f%C3%B6r-utvecklare)** - Hur vi har jobbat i teamet och hur du kan bidra
 
