@@ -12,11 +12,36 @@ En [Postman](https://www.postman.com/)-kollektion finns tillgänglig i [/backend
 
 ## Automatiska enhetstester
 Test-data finns tillgänglig i [/backend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test).
+Här hittar ni mappar med samma namn för det tester som körs. 
 
+För att hitta dessa i backend gå till mappen test.
+ 
+* Här finns underkatalog med api/routes 
+
+* Under denna katalog hittar ni user 
+
+* Här finner ni alla tester som inkluderar routes/user. 
+
+Detta gäller för alla tester som hör till routes/api i backend.
+
+Frontend:
 // TODO: specificera mera
 
 ### Guide för att köra automatiska testerna
-// TODO
+För att köra det automatiska testerna i backend. 
+
+* öppna terminal 
+
+* Gå till katalogen backend 
+
+* starta backend med npm start
+
+* Gå till en annan terminal
+
+* kör npm run test  
+
+Frontend:
+// TODO: specificera mera
 
 ## Manuella test cases
 [Test cases](https://docs.google.com/document/d/1Sj7wGXmEPzfLWcVRAHK9yTHsFLTwCTUrTu0QWLPHYBc/edit?usp=sharing)
