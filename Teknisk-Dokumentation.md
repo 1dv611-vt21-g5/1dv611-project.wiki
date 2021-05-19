@@ -258,7 +258,7 @@ I stället för att använda en global state-lösning som Redux förlitar vi oss
 Sättet det är upplagt på gör även att man automatiskt får tillgång till ett anrops status i realtid (loading, error, etc.), och kan använda detta i sin komponent för att visa en spinner eller felmeddelande.
 
 Relaterat till `swr` så använder vi `axios` för att göra "aktiva" requests mot vårt API, t.ex. POST, PUT, etc.
-Detta leder dock till ett problem: Hur löser vi problemet med att uppdatera UI:t när en POST om att t.ex. aktivera en subscription skickas ut, när `swr` är ett ganska passivt sätt att hämta data på och vi inte har en state store vi kan manipulera?
+Detta leder dock till ett problem: Hur uppdaterar vi UI:t när en POST om att t.ex. aktivera en subscription skickas ut, när `swr` är ett ganska passivt sätt att hämta data på och vi inte har en state store vi kan manipulera?
 
 `swr` har bl. a. möjlighet att automatiskt "polla" efter ny data (om en subscriptionen är aktiv t.ex.) vid ett visst tidsintervall, men det kan verkar laggigt om intervallet är 5 sekunder och man aktiverar en subscription precis efter en uppdatering - att behöva vänta 4+ sekunder på att UI:t uppdaterar är inte så trevligt. För att få bukt på detta returnar varje swr-hook en funktion som heter `mutate` som man kan använda för att omedelbart mutera cachen samt aktivera en omhämtning. UI:t uppdaterar sig då omedelbart medan den väntar på "bekräftelse" från API:t.
 
