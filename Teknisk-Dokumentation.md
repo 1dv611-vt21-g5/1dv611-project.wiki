@@ -66,7 +66,7 @@ Detta sker framförallt i vår frontend (för mer "kodnära" info se Data Update
 5c. Konfigurera en action med triggern, I det här fallet vill vi skapa en tweet
 
 <a href="https://i.imgur.com/dcylqD2.png"><img src="https://i.imgur.com/dcylqD2.png" width="300"></a>
-5d. Testa och aktivera Zappen (detta gör att Zapier skapar en webhook som vi sedan kan använda i Device Updates Flow)
+5d. Testa och aktivera Zappen (detta gör att Zapier skapar en webhook som sedan används i Device Updates Flow)
 
 ### 6. Klart! När Yggio uppdaterar med ny data behandlar vi detta och skickar sedan vidare till Zapier via Webhook (se Device Updates Flow) och Zappen körs.
 
