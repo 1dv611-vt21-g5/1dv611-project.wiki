@@ -27,24 +27,37 @@ Testerna gör 10 "requests" åt gången tills 5000 "requests" har körts respekt
 Det är ganska extrema värden i sistnämnda testet men går det igenom med bra resultat så tål appen mycket belastning. Detta påverkas förståss av vilken server applikationen körs på och kan därför vara extra intressant efter en ny deployment. 
 
 Följande kommandon utför testerna:
-`ab -n 5000 -c 10 https://ysocial.netlify.app/ `
-`ab -n 500 -c 100 https://ysocial.netlify.app/`
 
-Kan även köras lokal:
+`ab -n 5000 -c 10 https://ysocial.netlify.app/ ` (ändra till aktuell url)
+
+`ab -n 500 -c 100 https://ysocial.netlify.app/` (ändra till aktuell url)
+
+Kan även köras lokalt:
+
 `ab -n 5000 -c 10 http://localhost:3000/`
+
 `ab -n 500 -c 100 http://localhost:3000/`
 
 
-### Prestandatest
+### Hastighetstest
+
+Verktyg online
+
 ### Tillgänglighets testning
+
+Verktyg online
+
 ### Enhetstester
-- Backend
+Automatiska enhetstester skapas med testramverket [Jest](https://jestjs.io/). Det är mycket praktiskt att skapa denna automatisering då det går fort att testa appen vid ändringar. Vilka krav som testas specificeras i test-rapporten.
+
+**Backend**
 Tester finns tillgängliga i [/backend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test).
-- Frontend:
+**Frontend:**
 Tester finns tillgängliga i [/frontend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/frontend/tests).
 
 #### Köra Enhetstester
 **backend**
+1. I en terminal, ställ dig i katalogen /backend/test
 
 * öppna terminal 
 
@@ -71,9 +84,6 @@ En [Postman](https://www.postman.com/)-kollektion finns tillgänglig i [/backend
 # Åtgärder / Strategier
 ### Buggar
 De buggar som upptäcks genom testningen, läggs till som uppgifter (issues) att arbeta vidare med i backlogen. Där prioriteras de sen utefter vad som anses vara viktigast att lösa först.
-
-# Köra tester, guide
-
 
 
 # Testrapport
