@@ -70,22 +70,29 @@ De manuella testerna är till för att testa de funktionella kraven med "hög" o
 
 [De manuella testerna](https://docs.google.com/document/d/1Sj7wGXmEPzfLWcVRAHK9yTHsFLTwCTUrTu0QWLPHYBc/edit?usp=sharing)
 
+För att köra de manuella testerna, följ teststegen i det länkade dokumentet.
+
 ## API-tester
 En del av applikationen kan testas genom att göra anrop till backend API:t. Främst kan Yggios channels uppdateringar simuleras och responsen testas. Krav  [#f10](https://docs.google.com/spreadsheets/d/19xX8tXiYOTDOwSeemugj4Iogj-kpo5KJi4Ee8MK8spQ/edit#gid=1713189078&range=16:16) testas huvudsakligen genom detta test.
 En [Postman](https://www.postman.com/)-kollektion finns tillgänglig i [/backend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test) för att testa delar av API:et.
+
+För att köra testerna, öppna kollektionen i Postman, visa mer info om kollektionen och kör "Run".
 
 ## Säkerhetstester
 
 I [postman-kollektionen i test-mappen](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test) finns det test som försöker komma åt data utan att vara inloggade. Dessa ska ge statusar som indikerar på fel.
 Krav [#k1](https://docs.google.com/spreadsheets/d/19xX8tXiYOTDOwSeemugj4Iogj-kpo5KJi4Ee8MK8spQ/edit#gid=684762344&range=6:6) testas.
 
+För att köra testerna, öppna kollektionen i Postman, visa mer info om kollektionen och kör "Run".
+
 # Åtgärder / Strategier
+
 ### Buggar
-De buggar som upptäcks genom testningen, läggs till som uppgifter (issues) att arbeta vidare med i backlogen. Där prioriteras de sen utefter vad som anses vara viktigast att lösa först.
+De buggar som upptäcks genom testningen åtgärdas direkt, diskuteras med andra utvecklare och åtgärdas eller som sista alternativ så läggs de till som uppgifter (issues) att arbeta vidare med i backlogen. Där prioriteras de sen utefter vad som anses vara viktigast att lösa först.
 
 
 # Testrapport
-
+Länk till tesrapporten.
 
 
 
