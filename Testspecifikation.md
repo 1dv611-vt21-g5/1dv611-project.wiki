@@ -13,7 +13,7 @@ De viktigaste kraven med hög prioritet testas först, om det är möjligt. De f
 Projektkraven är inte krav på applikationen i sig så dessa testas ej. Vissa av projektkraven har inflytande på applikationen men dessa krav testas genom att de funktionella kraven testas, så dessa krav täcks också in på så sätt.
 Ingen Beta-testning eller acceptance-testning kommer att utföras på grund av tidsbegränsning men feedback från andra elever, handledare samt kund kommer att fås.
 
-# Hur testas applikationen (metoder + guider)
+# Testmetoder + guider
 Olika metoder har valts för att testa de olika kraven och delarna i appen. Här listas de olika metoderna, vilka krav som testas och varför de testas med denna metod. 
 
 ## Utforskande testning (exploratory)
@@ -24,7 +24,7 @@ Belastningstest kommer att köras genom att använda verktygen Apache Bench på 
 
 #### Köra belastningstesterna
 Testerna gör 10 "requests" åt gången tills 5000 "requests" har körts respektive 10 "requests" åt gången tills 500 "requests" har körts.
-Det är ganska extrema värden i sistnämnda testet men går det igenom med bra resultat så tål appen mycket belastning. Detta påverkas förståss av vilken server applikationen körs på och kan därför vara extra intressant efter en ny deployment. 
+Det är ganska extrema värden i sistnämnda testet men går det igenom med bra resultat så tål appen mycket belastning. Detta påverkas förstås av vilken server applikationen körs på och kan därför vara extra intressant efter en ny deployment. Appens start-sida testas endast.
 
 Följande kommandon utför testerna:
 
