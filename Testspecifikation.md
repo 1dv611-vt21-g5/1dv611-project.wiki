@@ -52,6 +52,7 @@ Automatiska enhetstester skapas med testramverket [Jest](https://jestjs.io/). De
 
 **Backend**
 Tester finns tillgängliga i [/backend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test).
+
 **Frontend:**
 Tester finns tillgängliga i [/frontend/tests](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/frontend/tests).
 
@@ -65,13 +66,18 @@ Tester finns tillgängliga i [/frontend/tests](https://github.com/1dv611-vt21-g5
 2. kör `npm run test  `
 
 ## Manuella tester
+De manuella testerna är till för att testa de funktionella kraven med "hög" och "medel" prioritet, förutom krav #f31 som testas genom utforskande testning.
+
 [De manuella testerna](https://docs.google.com/document/d/1Sj7wGXmEPzfLWcVRAHK9yTHsFLTwCTUrTu0QWLPHYBc/edit?usp=sharing)
 
 ## API-tester
-En del av applikationen kan testas genom att göra anrop till backend API:t. Främst kan Yggios channels updateringar simuleras och responses testas. Krav  [#f10](https://docs.google.com/spreadsheets/d/19xX8tXiYOTDOwSeemugj4Iogj-kpo5KJi4Ee8MK8spQ/edit#gid=1713189078&range=16:16) testas huvudsakligen genom detta test.
+En del av applikationen kan testas genom att göra anrop till backend API:t. Främst kan Yggios channels uppdateringar simuleras och responsen testas. Krav  [#f10](https://docs.google.com/spreadsheets/d/19xX8tXiYOTDOwSeemugj4Iogj-kpo5KJi4Ee8MK8spQ/edit#gid=1713189078&range=16:16) testas huvudsakligen genom detta test.
 En [Postman](https://www.postman.com/)-kollektion finns tillgänglig i [/backend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test) för att testa delar av API:et.
 
 ## Säkerhetstester
+
+I [postman-kollektionen i test-mappen](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test) finns det test som försöker komma åt data utan att vara inloggade. Dessa ska ge statusar som indikerar på fel.
+Krav [#k1](https://docs.google.com/spreadsheets/d/19xX8tXiYOTDOwSeemugj4Iogj-kpo5KJi4Ee8MK8spQ/edit#gid=684762344&range=6:6) testas.
 
 # Åtgärder / Strategier
 ### Buggar
