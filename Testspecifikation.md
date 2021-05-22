@@ -16,10 +16,10 @@ Ingen Beta-testning eller acceptance-testning kommer att utföras på grund av t
 # Hur testas applikationen
 Olika metoder har valts för att testa de olika kraven och delarna i appen. Här listas de olika metoderna, vilka krav som testas och varför de testas med denna metod. 
 
-### Utforskande testning (exploratory)
+## Utforskande testning (exploratory)
 Denna metod användas fortlöpande under utvecklandet. Varje gång ändringar sker testas dessa nya funktionaliteter och fel kan hittas genom att bara köra appen och använda den. Det finns ingen log för dessa tester utan problemen åtgärdas genast eller, om det inte är en bug utan en implementation som saknas, så blir det en issue i backlogen.
 
-### Belastningstest
+## Belastningstest
 Belastningstest kommer att köras genom att använda verktygen Apache Bench på främst Linux eller Mac. Kravet [#k5](https://docs.google.com/spreadsheets/d/19xX8tXiYOTDOwSeemugj4Iogj-kpo5KJi4Ee8MK8spQ/edit#gid=684762344&range=11:11) testar främst men även [#k3](https://docs.google.com/spreadsheets/d/19xX8tXiYOTDOwSeemugj4Iogj-kpo5KJi4Ee8MK8spQ/edit#gid=684762344&range=9:9) täcks in.
 
 #### Köra belastningstesterna
@@ -39,15 +39,15 @@ Kan även köras lokalt:
 `ab -n 500 -c 100 http://localhost:3000/`
 
 
-### Hastighetstest
+## Hastighetstest
 
 Verktyg online
 
-### Tillgänglighets testning
+## Tillgänglighets testning
 
 Verktyg online
 
-### Enhetstester
+## Enhetstester
 Automatiska enhetstester skapas med testramverket [Jest](https://jestjs.io/). Det är mycket praktiskt att skapa denna automatisering då det går fort att testa appen vid ändringar. Vilka krav som testas specificeras i test-rapporten.
 
 **Backend**
@@ -72,14 +72,14 @@ Tester finns tillgängliga i [/frontend/test](https://github.com/1dv611-vt21-g5/
 **frontend**
 // TODO: specificera mera
 
-### Manuella tester
+## Manuella tester
 [De manuella testerna](https://docs.google.com/document/d/1Sj7wGXmEPzfLWcVRAHK9yTHsFLTwCTUrTu0QWLPHYBc/edit?usp=sharing)
 
-### API-tester
+## API-tester
 En del av applikationen kan testas genom att göra anrop till backend API:t. Främst kan Yggios channels updateringar simuleras och responses testas. Krav  [#f10](https://docs.google.com/spreadsheets/d/19xX8tXiYOTDOwSeemugj4Iogj-kpo5KJi4Ee8MK8spQ/edit#gid=1713189078&range=16:16) testas huvudsakligen genom detta test.
 En [Postman](https://www.postman.com/)-kollektion finns tillgänglig i [/backend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test) för att testa delar av API:et.
 
-### Säkerhetstester
+## Säkerhetstester
 
 # Åtgärder / Strategier
 ### Buggar
