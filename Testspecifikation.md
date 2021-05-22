@@ -92,7 +92,7 @@ De buggar som upptäcks genom testningen åtgärdas direkt, diskuteras med andra
 
 
 # Testrapport
-Länk till testrapporten.
+Länk till [testrapporten](https://docs.google.com/document/d/19Nb7ffPXyTKUrQjGFaMBl3NE8Vd5RfF1NUJCd9Ow6CU/edit#).
 
 
 
