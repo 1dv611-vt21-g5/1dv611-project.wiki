@@ -50,7 +50,7 @@ Detta sker framförallt i vår frontend (för mer "kodnära" info se Data Update
 <a href="https://i.imgur.com/3O2kYik.png"><img src="https://i.imgur.com/3O2kYik.png" width="300"></a>
 3c. Efter aktivering
 
-### 4. Kopiera API-nyckeln ur vårt UI och lägg till i Zapier för att dem ska kunna autentisera sina API-anrop mot oss:
+### 4. Kopiera API-nyckeln ur vårt UI och lägg till i Zapier för att de ska kunna autentisera sina API-anrop mot oss:
 
 <a href="https://i.imgur.com/DFnUjDE.png"><img src="https://i.imgur.com/DFnUjDE.png" width="300"></a>
 
