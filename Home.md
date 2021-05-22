@@ -42,7 +42,7 @@ Konkurrensen för detta projekt är relativt liten, då det idag inte finns någ
 ## Avstämningar och presentationer
 För att stämma av med Sensative, har vi veckovisa möten för att förklara var vi befinner oss nu och om Sensative anser att vi rör oss mot rätt håll eller om det är något som vi bör justera. 
 
-Halvvägs in i projektet, höll i en demo för Sensative, där vi visade upp koden, hur vi arbetar och hur systemet fungerade då. Sensative ansåg att vi var på rätt väg och tyckte att det verkar bli en bra produkt. 
+Halvvägs in i projektet, höll vi en demo för Sensative, där vi visade upp koden, hur vi arbetar och hur systemet fungerade då. Vi fick positiv feedback och Sensative ansåg att vi var på rätt väg och att det verkar bli en bra produkt. 
 
 Mot slutet av projektet hade vi ytterligare en demo för Sensative, där vi framförallt visade upp den färdiga, fungerande funktionaliteten som Sensative ansåg var en bra lösning och de var nöjda med hur vi gjort. Även kod, teknisk dokumentation och slutleverans diskuterades och det gjordes en överenskommelse att Sensatives utvecklare skulle sätta sig in i dokumentationen och koden innan kursens slut, för att ha möjlighet att fråga vid oklarheter och på ett smidigt sätt kunna ta över systemet. 
 
