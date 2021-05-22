@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 # Testplan
 För att komma igång med testning, sammanställs en kravspecifikation där det specificeras vilka områden som behöver testas och godkännas först.
 Testarna kommer inledningsvis att genomför utforskande testning, då man söker problem genom att utforska programmet. Därefter utförs manuella tester tillsammans med automatiska tester, skrivna med hjälp av testramverket [Jest](https://jestjs.io/). Testningen kommer att ske löpande under projektets gång.
@@ -20,7 +22,7 @@ Olika metoder har valts för att testa de olika kraven och delarna i appen. Här
 Denna metod användas fortlöpande under utvecklandet. Varje gång ändringar sker testas dessa nya funktionaliteter och fel kan hittas genom att bara köra appen och använda den. Det finns ingen log för dessa tester utan problemen åtgärdas genast eller, om det inte är en bug utan en implementation som saknas, så blir det en issue i backlogen.
 
 ## Belastningstest
-Belastningstest kommer att köras genom att använda verktygen Apache Bench på främst Linux eller Mac. Kravet [#k5](https://docs.google.com/spreadsheets/d/19xX8tXiYOTDOwSeemugj4Iogj-kpo5KJi4Ee8MK8spQ/edit#gid=684762344&range=11:11) testar främst men även [#k3](https://docs.google.com/spreadsheets/d/19xX8tXiYOTDOwSeemugj4Iogj-kpo5KJi4Ee8MK8spQ/edit#gid=684762344&range=9:9) täcks in.
+Belastningstest kommer att köras genom att använda verktygen Apache Bench på främst Linux eller Mac. Kravet [#k6](https://docs.google.com/spreadsheets/d/19xX8tXiYOTDOwSeemugj4Iogj-kpo5KJi4Ee8MK8spQ/edit#gid=684762344&range=11:11) testar främst men även [#k3](https://docs.google.com/spreadsheets/d/19xX8tXiYOTDOwSeemugj4Iogj-kpo5KJi4Ee8MK8spQ/edit#gid=684762344&range=9:9) täcks in.
 
 #### Köra belastningstesterna
 Testerna gör 10 "requests" åt gången tills 5000 "requests" har körts respektive 10 "requests" åt gången tills 500 "requests" har körts.
