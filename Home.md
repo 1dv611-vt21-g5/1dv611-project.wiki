@@ -40,9 +40,12 @@ Konkurrensen för detta projekt är relativt liten, då det idag inte finns någ
 4. När uppdaterad sensor-data kommer till Ysocial från Yggio så delas den, via Zapier, till alla användarens valda plattformar eller applikationer (punkt 3).
 
 ## Avstämningar och presentationer
-För att stämma av med kunden, har vi veckovisa möten för att förklara var vi befinner oss nu och om kunden anser att vi rör oss mot rätt håll eller om det är något som vi bör justera. 
-Halvvägs in i projektet, höll i en presentation för kunden, där vi visade upp koden, hur vi arbetar och hur systemet fungerade då. Kunden ansåg att vi var på rätt väg och tyckte att det verkar bli en bra produkt. 
-Mot slutet av projektet kommer vi hålla en ny presentation för att visa ett i princip färdigt system. Kunden har då möjlighet att påpeka mindre förändringar som vi hinner korrigera innan slutleverans.
+För att stämma av med Sensative, har vi veckovisa möten för att förklara var vi befinner oss nu och om Sensative anser att vi rör oss mot rätt håll eller om det är något som vi bör justera. 
+
+Halvvägs in i projektet, höll i en demo för Sensative, där vi visade upp koden, hur vi arbetar och hur systemet fungerade då. Sensative ansåg att vi var på rätt väg och tyckte att det verkar bli en bra produkt. 
+
+Mot slutet av projektet hade vi ytterligare en demo för Sensative, där vi framförallt visade upp den färdiga, fungerande funktionaliteten som Sensative ansåg var en bra lösning och de var nöjda med hur vi gjort. Även kod, teknisk dokumentation och slutleverans diskuterades och det gjordes en överenskommelse att Sensatives utvecklare skulle sätta sig in i dokumentationen och koden innan kursens slut, för att ha möjlighet att fråga vid oklarheter och på ett smidigt sätt kunna ta över systemet. 
+
 
 ## Länkar
 
