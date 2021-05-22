@@ -20,6 +20,21 @@ Olika metoder har valts för att testa de olika kraven och delarna i appen. Här
 Denna metod användas fortlöpande under utvecklandet. Varje gång ändringar sker testas dessa nya funktionaliteter och fel kan hittas genom att bara köra appen och använda den. Det finns ingen log för dessa tester utan problemen åtgärdas genast eller, om det inte är en bug utan en implementation som saknas, så blir det en issue i backlogen.
 
 ### Belastningstest
+Belastningstest kommer att köras genom att använda verktygen Apache Bench på främst Linux eller Mac. Kravet [#k5](https://docs.google.com/spreadsheets/d/19xX8tXiYOTDOwSeemugj4Iogj-kpo5KJi4Ee8MK8spQ/edit#gid=684762344&range=11:11) testar främst men även [#k3](https://docs.google.com/spreadsheets/d/19xX8tXiYOTDOwSeemugj4Iogj-kpo5KJi4Ee8MK8spQ/edit#gid=684762344&range=9:9) täcks in.
+
+#### Köra belastningstesterna
+Testerna gör 10 "requests" åt gången tills 5000 "requests" har körts respektive 10 "requests" åt gången tills 500 "requests" har körts.
+Det är ganska extrema värden i sistnämnda testet men går det igenom med bra resultat så tål appen mycket belastning. Detta påverkas förståss av vilken server applikationen körs på och kan därför vara extra intressant efter en ny deployment. 
+
+Följande kommandon utför testerna:
+`ab -n 5000 -c 10 https://ysocial.netlify.app/ `
+`ab -n 500 -c 100 https://ysocial.netlify.app/`
+
+Kan även köras lokal:
+`ab -n 5000 -c 10 http://localhost:3000/`
+`ab -n 500 -c 100 http://localhost:3000/`
+
+
 ### Prestandatest
 ### Tillgänglighets testning
 ### Enhetstester
@@ -28,7 +43,21 @@ Tester finns tillgängliga i [/backend/test](https://github.com/1dv611-vt21-g5/1
 - Frontend:
 Tester finns tillgängliga i [/frontend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/frontend/tests).
 
-Guide för att köra testerna finns [längre ner](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Testspecifikation#k%C3%B6ra-tester-guide) i detta dokument.
+#### Köra Enhetstester
+**backend**
+
+* öppna terminal 
+
+* Gå till katalogen backend 
+
+* starta backend med npm start
+
+* Gå till en annan terminal
+
+* kör npm run test  
+
+**frontend**
+// TODO: specificera mera
 
 ### Manuella tester
 [De manuella testerna](https://docs.google.com/document/d/1Sj7wGXmEPzfLWcVRAHK9yTHsFLTwCTUrTu0QWLPHYBc/edit?usp=sharing)
@@ -45,20 +74,7 @@ De buggar som upptäcks genom testningen, läggs till som uppgifter (issues) att
 
 # Köra tester, guide
 
-### Enhetstester backend
 
-* öppna terminal 
-
-* Gå till katalogen backend 
-
-* starta backend med npm start
-
-* Gå till en annan terminal
-
-* kör npm run test  
-
-### Enhetstester frontend
-// TODO: specificera mera
 
 # Testrapport
 
