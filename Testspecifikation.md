@@ -13,7 +13,7 @@ De viktigaste kraven med hög prioritet testas först, om det är möjligt. De f
 Projektkraven är inte krav på applikationen i sig så dessa testas ej. Vissa av projektkraven har inflytande på applikationen men dessa krav testas genom att de funktionella kraven testas, så dessa krav täcks också in på så sätt.
 Ingen Beta-testning eller acceptance-testning kommer att utföras på grund av tidsbegränsning men feedback från andra elever, handledare samt kund kommer att fås.
 
-# Hur testas applikationen
+# Hur testas applikationen (metoder + guider)
 Olika metoder har valts för att testa de olika kraven och delarna i appen. Här listas de olika metoderna, vilka krav som testas och varför de testas med denna metod. 
 
 ## Utforskande testning (exploratory)
@@ -53,24 +53,16 @@ Automatiska enhetstester skapas med testramverket [Jest](https://jestjs.io/). De
 **Backend**
 Tester finns tillgängliga i [/backend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test).
 **Frontend:**
-Tester finns tillgängliga i [/frontend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/frontend/tests).
+Tester finns tillgängliga i [/frontend/tests](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/frontend/tests).
 
 #### Köra Enhetstester
 **backend**
 1. I en terminal, ställ dig i katalogen /backend/test
-
-* öppna terminal 
-
-* Gå till katalogen backend 
-
-* starta backend med npm start
-
-* Gå till en annan terminal
-
-* kör npm run test  
+2. kör `npm run test  `
 
 **frontend**
-// TODO: specificera mera
+1. I en terminal, ställ dig i katalogen /frontend/tests
+2. kör `npm run test  `
 
 ## Manuella tester
 [De manuella testerna](https://docs.google.com/document/d/1Sj7wGXmEPzfLWcVRAHK9yTHsFLTwCTUrTu0QWLPHYBc/edit?usp=sharing)
