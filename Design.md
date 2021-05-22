@@ -1,6 +1,0 @@
-### Arkitektur
-Serversidan - 
-
-Klientsidan - 
-
-Databasdesign 
