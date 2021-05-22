@@ -4,10 +4,21 @@ Testarna kommer inledningsvis att genomför utforskande testning, då man söker
 Testerna kommer att dokumenteras och sammanställas i tabeller och i en generell matrix med alla resultat.
 Allt från säkerhet, prestanda och belastning kommer att testas. Dokumentationen utökas löpande.
 
+Målet är att alla krav från [kravspecifikationen](https://docs.google.com/spreadsheets/d/19xX8tXiYOTDOwSeemugj4Iogj-kpo5KJi4Ee8MK8spQ/edit#gid=1713189078) ska testas. De med högst prioritet eftersträvas att testas först.
+
 # Vad testas
+De viktigaste kraven med hög prioritet testas först, om det är möjligt. De funktionella kraven är de test som kommer att undersökas och testas i störst utsträckning men kvalitetskraven testas likaså. 
+
 # Vad testas EJ
+Projektkraven är inte krav på applikationen i sig så dessa testas ej. Vissa av projektkraven har inflytande på applikationen men dessa krav testas genom att de funktionella kraven testas, så dessa krav täcks också in på så sätt.
+Ingen Beta-testning eller acceptance-testning kommer att utföras på grund av tidsbegränsning men feedback från andra elever, handledare samt kund kommer att fås.
+
 # Hur testas applikationen
+Olika metoder har valts för att testa de olika kraven och delarna i appen. Här listas de olika metoderna, vilka krav som testas och varför de testas med denna metod. 
+
 ### Utforskande testning (exploratory)
+Denna metod användas fortlöpande under utvecklandet. Varje gång ändringar sker testas dessa nya funktionaliteter och fel kan hittas genom att bara köra appen och använda den. Det finns ingen log för dessa tester utan problemen åtgärdas genast eller, om det inte är en bug utan en implementation som saknas, så blir det en issue i backlogen.
+
 ### Belastningstest
 ### Prestandatest
 ### Tillgänglighets testning
