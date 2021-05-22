@@ -17,7 +17,7 @@ Tester finns tillgängliga i [/backend/test](https://github.com/1dv611-vt21-g5/1
 - Frontend:
 Tester finns tillgängliga i [/frontend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/frontend/tests).
 
-Guide för att köra testerna finns längre ner i detta dokument.
+Guide för att köra testerna finns [längre ner](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Testspecifikation#k%C3%B6ra-tester-guide) i detta dokument.
 
 ### Manuella tester
 [De manuella testerna](https://docs.google.com/document/d/1Sj7wGXmEPzfLWcVRAHK9yTHsFLTwCTUrTu0QWLPHYBc/edit?usp=sharing)
