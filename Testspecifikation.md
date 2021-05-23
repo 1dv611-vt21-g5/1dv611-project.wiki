@@ -43,7 +43,9 @@ Kan även köras lokalt:
 
 ## Hastighetstest
 
-Verktyg online
+[Pingdom Website Speed Test](https://tools.pingdom.com/) ger en överblick av applikationens hastighet och testar olika parametrar. Det är ett smidigt sätt att snabbt testa hastigheten och få snabb feedback.
+
+Kör tested för den deployade versionen genom [denna länk](https://tools.pingdom.com/#5e6620fdbe400000).
 
 ## Tillgänglighets testning
 
