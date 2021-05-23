@@ -55,15 +55,16 @@ Tillgängligheten testas genom utforskande testning och stöter utvecklaren på 
 
 - [Web Accessibility by Level Access](https://www.webaccessibility.com/)
 Kör testet genom att öppna webbsidan och skriv in applikationens Url.
+Målet är att testet inte ska visa några fel.
 
 - [Color Contrast Accessibility Validator](https://color.a11y.com/ )
-Kör testet genom att öppna webbsidan och skriv in applikationens Url.
+Kör testet genom att öppna webbsidan och skriv in applikationens Url. Målet är att testet inte ska visa några fel.
 
 #### Mobilvänlig / responsiv
 
 [Googles verktyg](https://search.google.com/test/mobile-friendly) för att testa mobilanpassning kommer att användas.
 
-Testet körs genom att skriva in applikationens URL i verktyget.
+Testet körs genom att skriva in applikationens URL i verktyget. Målet är att testet ska visa att sidan är mobil-anpassad, även om det kan finnas förbättringsförslag.
 
 ## Enhetstester
 Automatiska enhetstester skapas med testramverket [Jest](https://jestjs.io/). Det är mycket praktiskt att skapa denna automatisering då det går fort att testa appen vid ändringar. Vilka krav som testas specificeras i test-rapporten.
