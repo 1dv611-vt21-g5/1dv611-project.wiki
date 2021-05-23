@@ -52,7 +52,10 @@ Kör tested för den deployade versionen genom [denna länk](https://tools.pingd
 Tillgängligheten testas genom utforskande testning och stöter utvecklaren på problem så åtgärdas det genast. Det finns även några testverktyg online som ska analysera appen automatiskt.
 
 - [Web Accessibility by Level Access](https://www.webaccessibility.com/)
+Kör testet genom att öppna webbsidan och skriv in applikationens Url.
+
 - [Color Contrast Accessibility Validator](https://color.a11y.com/ )
+Kör testet genom att öppna webbsidan och skriv in applikationens Url.
 
 
 ## Enhetstester
