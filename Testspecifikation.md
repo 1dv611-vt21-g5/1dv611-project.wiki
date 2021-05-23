@@ -49,6 +49,8 @@ Kör tested för den deployade versionen genom [denna länk](https://tools.pingd
 
 ## Tillgänglighets testning
 
+Testerna i denna kategori testar för tillfället enbart de sidor som går att komma åt utan att vara inloggad.
+
 #### Tillgänglighet
 
 Tillgängligheten testas genom utforskande testning och stöter utvecklaren på problem så åtgärdas det genast. Det finns även några testverktyg online som ska analysera appen automatiskt.
