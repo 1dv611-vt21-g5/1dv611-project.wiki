@@ -81,11 +81,20 @@ En [Postman](https://www.postman.com/)-kollektion finns tillgänglig i [/backend
 För att köra testerna, öppna kollektionen i Postman, visa mer info om kollektionen och kör "Run".
 
 ## Säkerhetstester
+#### Manuella tester
 En del manuella tester körs medvetet med fel inloggningsuppgifter eller annan felaktig data för att se om applikationen är säker.
+
+#### Postman 
 I [postman-kollektionen i test-mappen](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test) finns det test som försöker komma åt data utan att vara inloggade. Dessa ska ge statusar som indikerar på fel.
 Krav [#k1](https://docs.google.com/spreadsheets/d/19xX8tXiYOTDOwSeemugj4Iogj-kpo5KJi4Ee8MK8spQ/edit#gid=684762344&range=6:6) testas.
 
 För att köra postman-testerna, öppna kollektionen i Postman, visa mer info om kollektionen och kör "Run".
+
+#### SSL-test
+2 deltest testar så att SSL-certifikatet fungerar korrekt. Ett online verktyg som heter [SSL server test](https://www.ssllabs.com/ssltes) av Qualys används för att underlätta granskningen. Här kan testet köras: 
+[Kör SSL testet](https://www.ssllabs.com/ssltest/analyze.html?d=ysocial.netlify.app)
+
+
 
 # Åtgärder / Strategier
 
