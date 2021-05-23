@@ -49,7 +49,11 @@ Kör tested för den deployade versionen genom [denna länk](https://tools.pingd
 
 ## Tillgänglighets testning
 
-Verktyg online
+Tillgängligheten testas genom utforskande testning och stöter utvecklaren på problem så åtgärdas det genast. Det finns även några testverktyg online som ska analysera appen automatiskt.
+
+- [Web Accessibility by Level Access](https://www.webaccessibility.com/)
+- [Color Contrast Accessibility Validator](https://color.a11y.com/ )
+
 
 ## Enhetstester
 Automatiska enhetstester skapas med testramverket [Jest](https://jestjs.io/). Det är mycket praktiskt att skapa denna automatisering då det går fort att testa appen vid ändringar. Vilka krav som testas specificeras i test-rapporten.
