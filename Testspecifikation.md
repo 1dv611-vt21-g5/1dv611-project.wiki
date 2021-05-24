@@ -21,6 +21,37 @@ Olika metoder har valts för att testa de olika kraven och delarna i appen. Här
 ## Utforskande testning (exploratory)
 Denna metod användas fortlöpande under utvecklandet. Varje gång ändringar sker testas dessa nya funktionaliteter och fel kan hittas genom att bara köra appen och använda den. Det finns ingen log för dessa tester utan problemen åtgärdas genast eller, om det inte är en bug utan en implementation som saknas, så blir det en issue i backlogen.
 
+## Enhetstester
+Automatiska enhetstester skapas med testramverket [Jest](https://jestjs.io/). Det är mycket praktiskt att skapa denna automatisering då det går fort att testa appen vid ändringar. Vilka krav som testas specificeras i test-rapporten.
+
+I och med applikationens komplexitet och uppbyggnad så är det svårt att testa på "funktions-nivå". De enhetstester som finns testar det saker som är kopplade till de vanligaste use-casen. Hade utvecklings-teamet byggt appen från start hade den varit mer test-vänlig på låg nivå men i och med att den är uppbyggd och baserad på Yggios exempel applikation samt att den använder Yggios modul _yggio-connect_ blir det svårt att testa delar av koden.
+Även om målet är att ha många automatiska tester så är det inte möjligt att testa på önskade sätt i detta fall. 
+
+**Backend**
+Tester finns tillgängliga i [/backend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test).
+
+**Frontend:**
+Tester finns tillgängliga i [/frontend/tests](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/frontend/tests).
+
+#### Köra Enhetstester
+**backend**
+1. I en terminal, ställ dig i katalogen /backend/test
+2. kör `npm run test  `
+
+**frontend**
+1. I en terminal, ställ dig i katalogen /frontend/tests
+2. kör `npm run test  `
+
+
+
+## Manuella tester
+De manuella testerna är till för att testa de funktionella kraven med "hög" och "medel" prioritet, förutom krav #f31 som testas genom utforskande testning.
+
+[De manuella testerna](https://docs.google.com/document/d/1Sj7wGXmEPzfLWcVRAHK9yTHsFLTwCTUrTu0QWLPHYBc/edit?usp=sharing)
+
+För att köra de manuella testerna, följ teststegen i det länkade dokumentet.
+
+
 ## Belastningstest
 Belastningstest kommer att köras genom att använda verktygen Apache Bench på främst Linux eller Mac. Kravet [#k6](https://docs.google.com/spreadsheets/d/19xX8tXiYOTDOwSeemugj4Iogj-kpo5KJi4Ee8MK8spQ/edit#gid=684762344&range=11:11) testar främst men även [#k3](https://docs.google.com/spreadsheets/d/19xX8tXiYOTDOwSeemugj4Iogj-kpo5KJi4Ee8MK8spQ/edit#gid=684762344&range=9:9) täcks in.
 
@@ -68,31 +99,6 @@ Kör testet genom att öppna webbsidan och skriv in applikationens Url. Målet �
 
 Testet körs genom att skriva in applikationens URL i verktyget. Målet är att testet ska visa att sidan är mobil-anpassad, även om det kan finnas förbättringsförslag.
 
-## Enhetstester
-Automatiska enhetstester skapas med testramverket [Jest](https://jestjs.io/). Det är mycket praktiskt att skapa denna automatisering då det går fort att testa appen vid ändringar. Vilka krav som testas specificeras i test-rapporten.
-
-**Backend**
-Tester finns tillgängliga i [/backend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test).
-
-**Frontend:**
-Tester finns tillgängliga i [/frontend/tests](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/frontend/tests).
-
-#### Köra Enhetstester
-**backend**
-1. I en terminal, ställ dig i katalogen /backend/test
-2. kör `npm run test  `
-
-**frontend**
-1. I en terminal, ställ dig i katalogen /frontend/tests
-2. kör `npm run test  `
-
-## Manuella tester
-De manuella testerna är till för att testa de funktionella kraven med "hög" och "medel" prioritet, förutom krav #f31 som testas genom utforskande testning.
-
-[De manuella testerna](https://docs.google.com/document/d/1Sj7wGXmEPzfLWcVRAHK9yTHsFLTwCTUrTu0QWLPHYBc/edit?usp=sharing)
-
-För att köra de manuella testerna, följ teststegen i det länkade dokumentet.
-
 ## API-tester
 En del av applikationen kan testas genom att göra anrop till backend API:t. Främst kan Yggios channels uppdateringar simuleras och responsen testas. Krav  [#f10](https://docs.google.com/spreadsheets/d/19xX8tXiYOTDOwSeemugj4Iogj-kpo5KJi4Ee8MK8spQ/edit#gid=1713189078&range=16:16) testas huvudsakligen genom detta test.
 En [Postman](https://www.postman.com/)-kollektion finns tillgänglig i [/backend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test).
@@ -106,8 +112,6 @@ En del manuella tester körs medvetet med fel inloggningsuppgifter eller annan f
 #### SSL-test
 2 deltest testar så att SSL-certifikatet fungerar korrekt. Ett online verktyg som heter [SSL server test](https://www.ssllabs.com/ssltes) av Qualys används för att underlätta granskningen. Här kan testet köras: 
 [Kör SSL testet](https://www.ssllabs.com/ssltest/analyze.html?d=ysocial.netlify.app)
-
-
 
 # Åtgärder / Strategier
 
