@@ -1,0 +1,1 @@
+[Slutrapport i Google Docs](https://docs.google.com/document/d/1UVP10GkPwlKgKKVxpX6iXURt273aVGjIMBYPw288tE8/edit#)
