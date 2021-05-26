@@ -45,7 +45,7 @@ Veckovis avstämningsmöte varje onsdag. Det finns också möjlighet att ställa
 Demo av projektet halvvägs in i projektet samt ca två veckor innan projektets slut.
 
 #### Inom gruppen
-Gruppen använder Slack som diskussionsplattform och planerar arbetet i GitHub Projects. Gruppen har möte på tisdagsförmiddagar där veckans arbete planeras och även ett möte med handledare på tisdagseftermiddagar för att få tips och råd.
+Gruppen använder Slack som diskussionsplattform och planerar arbetet i GitHub Projects. Gruppen har möte varje måndag där veckans arbete planeras och även ett möte med handledare på måndagar för att få tips och råd.
 
 ## Projektorganisation
 
