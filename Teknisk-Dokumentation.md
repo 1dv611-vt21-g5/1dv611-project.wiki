@@ -380,6 +380,7 @@ Samma som ovan :)
 - [GitHub Projects](https://github.com/features/project-management/) - För iterationsplanering
 - [GitHub Wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis) - För dokumentation av projektet
 - [Google Sheets](https://www.google.com/sheets/about/) - För tidsrapportering och tidsplan
+- [Google Docs](https://docs.google.com/) - För dokumentation av projektet
 
 ## Övrigt
 - [Yggio API](https://docs.ygg.io/sdk/#yggio-service-example) - För att få tag på data från Yggio-plattformen
