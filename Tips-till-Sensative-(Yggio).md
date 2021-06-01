@@ -2,4 +2,5 @@
 2. Beskrivningen av "[publisher](https://docs.ygg.io/publisher/)" är lite vag. Svårt att veta vad Object i request body kommer se ut. 
 3. Subscription och channels borde kanske heta samma? 
 4. Refresh-token
-5. Svårt att testa en app som är byggd på yggio exempel-app med unit-tests.
+5. Svårt att testa en app som är byggd på Yggio exempel-app med unit-tests.
+6. Säkerhetsproblem när exempel-appen sparar en app-token i en json-fil. Problematiskt vid driftsättning
