@@ -4,3 +4,4 @@
 4. Refresh-token
 5. Svårt att testa en app som är byggd på Yggio exempel-app med unit-tests.
 6. Säkerhetsproblem när exempel-appen sparar en app-token i en json-fil. Problematiskt vid driftsättning
+7. Driftsättningen görs fördelaktigt på samma på domän för att undvika session/cookies problem, även om det går att lösa 
