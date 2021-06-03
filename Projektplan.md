@@ -22,12 +22,26 @@ Skapa en integration mellan Yggio API och Twitter med hjälp av Zapier. Använda
 
 
 ## Projektets övergripande mål
-1. Integrera Yggios API med Zapier.
-2. Kunna dela data från Yggio med Twitter.
-3. Automatisera delandet av data till Twitter.
+
+Applikationen ska kortfattat uppfylla dessa mål:
+
+1. Integrera Yggios plattform med Zapier.
+2. Kunna dela data från Yggio med Zapier.
+3. Automatisera delandet av data till Zapier.
+
+Mer detaljerade mål för applikationen finns under baskrav i [visionen](https://github.com/1dv611-vt21-g5/1dv611-project/wiki).
+
+Projektet är ett projektarbete i kursen 1dv611 och därför finns det kursmål och projektmål som ska uppnås. Förutom kursmålen är våra mål:
+
+1. Genomföra projektet i sin helhet innan kursens slut
+2. Hålla deadlines och leverera till kund
+3. Ha bra kodkvalité och en väl fungerande applikation med säkerhet och tillgänglighet i åtanke
+4. Ha en bra och tydlig kommunikation inom teamet, med kund och handledare
+
 
 ## Resursplan
 TODO: Förklara lite om resurser från kunden
+Kunden gav oss fria händer när det kommer till val av teknik och verktyg. De tillgängliggjorde deras plattform genom att skapa ett demo-konto och information om deras API samt tillhörande dokumentation. Dessutom fick vi en exempel-app som man kunde bygga vidare på och som redan fungerade. Den hade integrerat Oauth bland annat och kommunikation med deras API, till exempel.  
 
 ## Tidplan för projektet
 Projektets tidsresurs är 20h per person och vecka, vilket innebär 800h totalt efter avslutat projekt.
@@ -36,8 +50,7 @@ Projektets tidsresurs är 20h per person och vecka, vilket innebär 800h totalt 
 - Länk till [iterationsplanerna](https://github.com/1dv611-vt21-g5/1dv611-project/projects) 
 
 ## Storleksuppskattningar av systemet
-Storleksuppskattningar av systemet, t.ex. antal rader kod, antal klasser, antal use cases, antal funktioner, antal sidor etc.
-TODO?
+Det är extremt svårt att uppskatta systemets storlek innan man börjar så vi avvaktar lite mer med denna och ser vad vi kommer fram till. Förhoppningsvis kan vi skatta framtida projekt bättre efter att ha skapat denna applikation.
 
 ## Kommunikationsplan
 #### Mot uppdragsgivare
@@ -59,3 +72,5 @@ Projektet har en projektledare, testansvarig, kund/kravansvarig och en tekniskt 
 **Kund/kravansvarig:** Lisa Veltman Hellinger
 
 **Tekniskt ansvarig:** Filippa Jakobsson
+
+Även om alla har sitt ansvarsområde jobbar alla lite med allt för att få förståelse och försäkra kvalitén på de olika delarna.
