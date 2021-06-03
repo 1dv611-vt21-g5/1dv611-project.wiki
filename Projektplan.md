@@ -40,8 +40,9 @@ Projektet är ett projektarbete i kursen 1dv611 och därför finns det kursmål 
 
 
 ## Resursplan
-TODO: Förklara lite om resurser från kunden
-Kunden gav oss fria händer när det kommer till val av teknik och verktyg. De tillgängliggjorde deras plattform genom att skapa ett demo-konto och information om deras API samt tillhörande dokumentation. Dessutom fick vi en exempel-app som man kunde bygga vidare på och som redan fungerade. Den hade integrerat Oauth bland annat och kommunikation med deras API, till exempel.  
+Kunden gav oss fria händer när det kommer till val av teknik och verktyg. De tillgängliggjorde deras plattform genom att skapa ett demo-konto och information om deras API samt tillhörande dokumentation. Dessutom fick vi en [exempel-app](https://gitlab.com/sensative/yggio-service-example) som man kunde bygga vidare på och som redan fungerade. Den hade integrerat Oauth bland annat och kommunikation med deras API, till exempel.  
+
+
 
 ## Tidplan för projektet
 Projektets tidsresurs är 20h per person och vecka, vilket innebär 800h totalt efter avslutat projekt.
