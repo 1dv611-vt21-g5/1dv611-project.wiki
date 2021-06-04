@@ -2,7 +2,7 @@
 
 # Testplan
 För att komma igång med testning, sammanställs en kravspecifikation där det specificeras vilka områden som behöver testas och godkännas först.
-Testarna kommer inledningsvis att genomför utforskande testning, då man söker problem genom att utforska programmet. Därefter utförs manuella tester tillsammans med automatiska tester, skrivna med hjälp av testramverket [Jest](https://jestjs.io/). Testningen kommer att ske löpande under projektets gång.
+Testarna kommer inledningsvis att genomföra utforskande testning, då man söker problem genom att utforska programmet. Därefter utförs manuella tester tillsammans med automatiska tester, skrivna med hjälp av testramverket [Jest](https://jestjs.io/). Testningen kommer att ske löpande under projektets gång.
 Testerna kommer att dokumenteras och sammanställas i tabeller och i en generell matrix med alla resultat.
 Allt från säkerhet, prestanda och belastning kommer att testas. Dokumentationen utökas löpande.
 
@@ -13,7 +13,7 @@ De viktigaste kraven med hög prioritet testas först, om det är möjligt. De f
 
 # Vad testas EJ
 Projektkraven är inte krav på applikationen i sig så dessa testas ej. Vissa av projektkraven har inflytande på applikationen men dessa krav testas genom att de funktionella kraven testas, så dessa krav täcks också in på så sätt.
-Ingen Beta-testning eller acceptance-testning kommer att utföras på grund av tidsbegränsning men feedback från andra elever, handledare samt kund kommer att fås.
+Ingen Beta-testning eller acceptance-testning kommer att utföras på grund av tidsbegränsning men feedback från andra elever, handledare samt kund kommer att tas emot och utvärderas.
 
 # Testmetoder + guider
 Olika metoder har valts för att testa de olika kraven och delarna i appen. Här listas de olika metoderna, vilka krav som testas och varför de testas med denna metod. 
@@ -24,7 +24,7 @@ Denna metod användas fortlöpande under utvecklandet. Varje gång ändringar sk
 ## Enhetstester
 Automatiska enhetstester skapas med testramverket [Jest](https://jestjs.io/). Det är mycket praktiskt att skapa denna automatisering då det går fort att testa appen vid ändringar. Vilka krav som testas specificeras i test-rapporten.
 
-I och med applikationens komplexitet och uppbyggnad så är det svårt att testa på "funktions-nivå". De enhetstester som finns testar det saker som är kopplade till de vanligaste use-casen. Hade utvecklings-teamet byggt appen från start hade den varit mer test-vänlig på låg nivå men i och med att den är uppbyggd och baserad på Yggios exempel applikation samt att den använder Yggios modul _yggio-connect_ blir det svårt att testa delar av koden.
+I och med applikationens komplexitet och uppbyggnad så är det svårt att testa på "funktions-nivå". De enhetstester som finns testar det saker som är kopplade till de vanligaste use-casen. Hade utvecklings-teamet byggt appen från start hade den varit mer test-vänlig på låg nivå men i och med att den är uppbyggd och baserad på Yggios exempel applikation samt att den använder Yggios modul _yggio-connect_ blir det svårt att testa delar av koden (många beroenden).
 Även om målet är att ha många automatiska tester så är det inte möjligt att testa på önskade sätt i detta fall. 
 
 **Backend**
@@ -100,10 +100,12 @@ Kör testet genom att öppna webbsidan och skriv in applikationens Url. Målet �
 Testet körs genom att skriva in applikationens URL i verktyget. Målet är att testet ska visa att sidan är mobil-anpassad, även om det kan finnas förbättringsförslag.
 
 ## API-tester
-En del av applikationen kan testas genom att göra anrop till backend API:t. Främst kan Yggios channels uppdateringar simuleras och responsen testas. Krav  [#f10](https://docs.google.com/spreadsheets/d/19xX8tXiYOTDOwSeemugj4Iogj-kpo5KJi4Ee8MK8spQ/edit#gid=1713189078&range=16:16) testas huvudsakligen genom detta test.
+Yggios channels uppdateringar simuleras och responsen testas. Krav  [#f10](https://docs.google.com/spreadsheets/d/19xX8tXiYOTDOwSeemugj4Iogj-kpo5KJi4Ee8MK8spQ/edit#gid=1713189078&range=16:16) testas huvudsakligen genom detta test.
 En [Postman](https://www.postman.com/)-kollektion finns tillgänglig i [/backend/test](https://github.com/1dv611-vt21-g5/1dv611-project/tree/master/backend/test).
 
-För att köra testet, öppna kollektionen i Postman, visa mer info om kollektionen och kör "Run".
+För att köra testet (simulera en update), öppna kollektionen i Postman, visa mer info om kollektionen och kör "Run".
+
+Vi hade som mål, till en början, att ha fler API-tester med det var för komplicerat (för den tid vi hade) att skapa testerna med tanke på Oauth och olika sessioner.
 
 ## Säkerhetstester
 #### Manuella tester
