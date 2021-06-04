@@ -48,6 +48,7 @@ Mot slutet av projektet hade vi ytterligare en demo för Sensative, där vi fram
 
 
 ## Länkar
+Fler länkar till andra dokument finns i menyn i Wikin.
 
 [Projektplan](https://github.com/1dv611-vt21-g5/1dv611-project/wiki/Projektplan)
 
